@@ -940,14 +940,7 @@
       "canonicalLive": true,
       "noindexAbsent": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 80,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 80, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "878ecf6b3fbee88a120ad5f887563bdd0bf3f0a9",
     "publishedAt": "2026-11-09T09:10:37+0800",
     "liveVerifiedAt": "2026-11-09T09:10:37+0800",
@@ -1009,14 +1002,7 @@
       "canonicalLive": true,
       "noindexAbsent": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 79,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 79, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "f08cc1a8487b10d43fa7e8e89eae4bd5c0eac653",
     "publishedAt": "2026-11-08T22:46:52+0800",
     "liveVerifiedAt": "2026-11-08T22:46:52+0800",
@@ -1075,14 +1061,7 @@
       "canonicalLive": true,
       "noindexAbsent": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 78,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 78, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "fae51f56ff096373bd52726687701177ed41d5e2",
     "publishedAt": "2026-11-08T22:22:25+0800",
     "liveVerifiedAt": "2026-11-08T22:22:25+0800",
@@ -1139,14 +1118,7 @@
       "canonicalLive": true,
       "noindexAbsent": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 77,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 77, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "d20e00e7f514f26c6ca70121675b42ce7acce90c",
     "publishedAt": "2026-11-05T10:50:53+0800",
     "liveVerifiedAt": "2026-11-05T10:50:53+0800",
@@ -1180,11 +1152,7 @@
       "checkedAt": "2026-11-04",
       "found": "Apple Podcasts／iTunes 公開資料顯示《女人不簡單》EP08 於 2026-11-01 上架，製作名單列蔡鈞佑 Anson Tsai 為頻道企劃，品牌行銷規劃與徐彥戎 Ray Hsu 共同署名。",
       "source": "https://podcasts.apple.com/us/podcast/id1889491730?i=1000799177332",
-      "updatedPages": [
-        "/about/",
-        "/profile/",
-        "/cases/content/"
-      ],
+      "updatedPages": ["/about/", "/profile/", "/cases/content/"],
       "boundary": "攝影、剪輯、錄音及音訊剪輯另署 Y.T.Lin Studio；未把節目或團隊整體成效歸因於蔡鈞佑。其他搜尋結果中的同名 Anson Tsai、遠傳蔡宏昌及 2015 年海巡蔡鈞佑，因姓名或上下文不符而未採用。"
     },
     "deployment": {
@@ -1208,14 +1176,7 @@
       "noindexAbsent": true,
       "publicInformationPagesLive": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 76,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 76, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "7d80e3fb072c9d0a1ba064fdac3475e08b98346e",
     "publishedAt": "2026-11-04T10:49:22+0800",
     "liveVerifiedAt": "2026-11-04T10:49:22+0800",
@@ -1267,14 +1228,7 @@
       "canonicalLive": true,
       "noindexAbsent": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 75,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 75, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "99caf0e9d47c33d97a0132800843c39c8e320a13",
     "publishedAt": "2026-11-02T09:04:50+0800",
     "liveVerifiedAt": "2026-11-02T09:04:50+0800",
@@ -1324,14 +1278,7 @@
       "canonicalLive": true,
       "noindexAbsent": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 74,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 74, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "43ccc3d6282a66a30c909329361cc50844bca18e",
     "publishedAt": "2026-11-01T09:05:39+0800",
     "liveVerifiedAt": "2026-11-01T09:05:39+0800",
@@ -1380,14 +1327,7 @@
       "canonicalLive": true,
       "noindexAbsent": true
     },
-    "sitemap": {
-      "publicStatus": 200,
-      "xmlValid": true,
-      "containsArticle": true,
-      "urlCount": 73,
-      "retryAttempts": 0,
-      "retryStatus": "not_attempted"
-    },
+    "sitemap": {"publicStatus": 200, "xmlValid": true, "containsArticle": true, "urlCount": 73, "retryAttempts": 0, "retryStatus": "not_attempted"},
     "commit": "d3b4aecc5356569a2f5785b3a16aaf7c6ac2f936",
     "publishedAt": "2026-10-31T09:05:36+0800",
     "liveVerifiedAt": "2026-10-31T09:05:36+0800",
