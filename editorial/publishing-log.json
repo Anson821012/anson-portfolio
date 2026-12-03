@@ -1487,6 +1487,7 @@
       "run": "https://github.com/Anson821012/anson-portfolio/actions/runs/35169317746"
     },
     "indexing": "not_indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "indexRequestDate": "2026-09-17",
     "indexRequestAttempts": 1,
     "validation": {
@@ -1518,7 +1519,7 @@
     "followUp": "2026-09-21 已檢查仍未收錄；原申請已接受，不重複申請。",
     "verifiedAt": "2026-09-17T09:14:14+08:00",
     "indexingVerifiedAt": "2026-09-21T09:47:34.366973+08:00",
-    "indexingEvidence": "Search Console 仍顯示「網址不在 Google 服務中」「Google 無法辨識的網址」，上次檢索時間不適用。原申請已接受，本次只讀取狀態。"
+    "indexingEvidence": "Search Console 仍顯示「網址不在 Google 服務中」「Google 無法辨識的網址」，上次檢索時間不適用。原申請已接受，本次只讀取狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。"
   },
   {
     "date": "2026-09-18",
@@ -1527,7 +1528,9 @@
     "title": "大家都知道要做，為什麼最後沒有人做？",
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingEvidence": "2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/tasks/",
       "Anson 在本任務提供的麻煩整理所工作理念"
@@ -1583,7 +1586,8 @@
     "title": "評鑑資料整理好了，為什麼還是找不到？",
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/docs/",
       "portfolio.js 的 docs 公開功能與核對範圍"
@@ -1617,7 +1621,7 @@
     "indexRequestDate": "2026-09-20",
     "indexRequestAttempts": 1,
     "indexingVerifiedAt": "2026-09-20T09:05:05.693165+08:00",
-    "indexingEvidence": "Google Search Console 顯示網址不在 Google 服務中、Google 無法辨識的網址；9/19 未申請，9/20 續辦首次申請。",
+    "indexingEvidence": "Google Search Console 顯示網址不在 Google 服務中、Google 無法辨識的網址；9/19 未申請，9/20 續辦首次申請。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "indexRequestEvidence": "Google Search Console 顯示「已要求建立索引」，網址已加入優先檢索佇列。",
     "verifiedAt": "2026-09-20T09:06:34.356827+08:00",
     "followUp": "2026-09-20 補核對正式發布並完成首次索引申請；已接受，尚未收錄，之後只檢查狀態。"
@@ -1629,7 +1633,8 @@
     "title": "品牌想做 IP，先想角色還是先想用途？",
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/quiz/",
       "portfolio.js 的 quiz 公開功能與核對範圍"
@@ -1677,7 +1682,7 @@
     "indexRequestDate": "2026-09-20",
     "indexRequestAttempts": 1,
     "indexingVerifiedAt": "2026-09-20T09:10:55.267014+08:00",
-    "indexingEvidence": "Google Search Console 顯示網址不在 Google 服務中、Google 無法辨識的網址。",
+    "indexingEvidence": "Google Search Console 顯示網址不在 Google 服務中、Google 無法辨識的網址。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "indexRequestEvidence": "Google Search Console 顯示「已要求建立索引」，網址已加入優先檢索佇列。",
     "verifiedAt": "2026-09-20T09:12:03.794282+08:00",
     "followUp": "已發布且索引申請已接受，尚未確認收錄；之後只檢查索引狀態。Sitemap 於 2026-09-20 已重試一次，公開 XML 可讀且含新文，Google 列表仍為無法擷取，當日不再提交。"
@@ -1689,7 +1694,8 @@
     "title": "這件工作需要 AI，還是一個固定規則就夠？",
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/menu/",
       "portfolio.js 的 menu 公開功能與核對範圍"
@@ -1739,7 +1745,7 @@
     "indexRequestDate": "2026-09-21",
     "indexRequestAttempts": 1,
     "indexingVerifiedAt": "2026-09-21T09:49:36.147886+08:00",
-    "indexingEvidence": "Google Search Console 顯示「網址不在 Google 服務中」「Google 無法辨識的網址」。",
+    "indexingEvidence": "Google Search Console 顯示「網址不在 Google 服務中」「Google 無法辨識的網址」。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "indexRequestEvidence": "Google Search Console 顯示「已要求建立索引」，網址已加入優先檢索佇列。",
     "indexRequestAcceptedAt": "2026-09-21T09:50:30.619980+08:00",
     "followUp": "已發布且索引申請已接受，尚未確認收錄；之後只檢查索引狀態。Sitemap 於 2026-09-21 已重試一次，公開 XML 可讀且含新文，Google 列表仍為無法擷取，當日不再提交。"
@@ -1807,7 +1813,8 @@
     "title": "一份讓執行者看得懂的活動企劃，要寫什麼？",
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/content/",
       "portfolio.js 的 content 公開功能與核對範圍"
@@ -1852,7 +1859,7 @@
     },
     "indexRequestAttempts": 1,
     "indexingVerifiedAt": "2026-09-23T09:08:00+08:00",
-    "indexingEvidence": "Google Search Console 顯示「網址不在 Google 服務中」「Google 無法辨識的網址」，並提供「要求建立索引」按鈕。",
+    "indexingEvidence": "Google Search Console 顯示「網址不在 Google 服務中」「Google 無法辨識的網址」，並提供「要求建立索引」按鈕。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "followUp": "Google 已接受一次建立索引要求並加入優先檢索佇列；目前仍未確認實際收錄，後續由 Search Console 再檢查。",
     "indexRequestDate": "2026-09-23",
     "indexRequestStartedAt": "2026-09-23T11:49:11+08:00",
@@ -1917,7 +1924,8 @@
     "title": "品牌很用心，顧客為什麼不一定看得見？",
     "publication": "published",
     "indexRequest": "accepted",
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/quiz/",
       "portfolio.js 的 quiz 公開功能、動機與範圍"
@@ -1961,7 +1969,7 @@
     "indexRequestAttempts": 1,
     "indexRequestAcceptedAt": "2026-09-25T13:43:15+08:00",
     "indexingVerifiedAt": "2026-09-25T13:43:15+08:00",
-    "indexingEvidence": "Google Search Console 顯示「已要求建立索引」與「已將網址加入優先檢索佇列」。目前尚未編入索引。",
+    "indexingEvidence": "Google Search Console 顯示「已要求建立索引」與「已將網址加入優先檢索佇列」。目前尚未編入索引。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "followUp": "文章、首頁入口、筆記入口與 Sitemap 已公開；索引要求已由 Google 接受。等待 Google 後續檢索與收錄，不重複送出。"
   },
   {
@@ -2236,7 +2244,8 @@
     "title": "一段訪談，怎麼變成文章、短影音與社群貼文？",
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/content/"
     ],
@@ -2284,7 +2293,7 @@
       "submissionEvidence": "已成功提交 Sitemap；提交日期更新為 2026年10月1日，但表格狀態仍為無法擷取",
       "verifiedAt": "2026-10-01T09:12:04.031087+08:00"
     },
-    "indexingEvidence": "Google Search Console：網址不在 Google 服務中；Google 無法辨識的網址",
+    "indexingEvidence": "Google Search Console：網址不在 Google 服務中；Google 無法辨識的網址 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "indexRequestAttemptAt": "2026-10-01T09:12:04.031087+08:00",
     "indexRequestAcceptedAt": "2026-10-01T09:13:48.949883+08:00",
     "indexRequestEvidence": "已要求建立索引；已將網址加入優先檢索佇列",
@@ -2298,7 +2307,9 @@
     "publication": "published",
     "indexRequest": "accepted",
     "indexRequestAttempts": 1,
-    "indexing": "requested_not_yet_indexed",
+    "indexing": "indexed",
+    "indexingEvidence": "2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/payroll/"
     ],
@@ -2344,7 +2355,7 @@
     "indexRequestAttemptedAt": "2026-10-02T14:41:12.034607+08:00",
     "indexRequestedAt": "2026-10-02T14:42:50.937238+08:00",
     "indexRequestEvidence": "Google Search Console displayed 已要求建立索引 and 已將網址加入優先檢索佇列",
-    "notes": "Article published and live verified; Search Console accepted one indexing request. Actual inclusion in Google index is not yet confirmed."
+    "notes": "Article published and live verified; Search Console accepted one indexing request. Actual inclusion in Google index is not yet confirmed. 2026-12-03 已在 Search Console 確認收錄。"
   },
   {
     "date": "2026-10-03",
@@ -2354,7 +2365,8 @@
     "publication": "published",
     "indexRequest": "accepted",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/tasks/"
     ],
@@ -2396,10 +2408,10 @@
       "gscDiscoveredPages": 0
     },
     "indexRequestAttemptedAt": "2026-10-03T09:13:57.981897+08:00",
-    "indexingEvidence": "Google Search Console: 網頁未編入索引：Google 無法辨識的網址",
+    "indexingEvidence": "Google Search Console: 網頁未編入索引：Google 無法辨識的網址 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "indexRequestedAt": "2026-10-03T09:15:04.868456+08:00",
     "indexRequestEvidence": "Google Search Console displayed 已要求建立索引 and 已將網址加入優先檢索佇列",
-    "notes": "Article deployed and live verified. Google accepted one indexing request; actual inclusion is not confirmed. Public sitemap is valid and includes 43 URLs; today one resubmission was accepted but GSC still reports 無法擷取."
+    "notes": "Article deployed and live verified. Google accepted one indexing request; actual inclusion is not confirmed. Public sitemap is valid and includes 43 URLs; today one resubmission was accepted but GSC still reports 無法擷取. 2026-12-03 已在 Search Console 確認收錄。"
   },
   {
     "date": "2026-10-04",
@@ -2456,7 +2468,9 @@
     "publication": "published",
     "indexRequest": "accepted",
     "indexRequestAttempts": 1,
-    "indexing": "requested_not_yet_indexed",
+    "indexing": "indexed",
+    "indexingEvidence": "2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/menu/"
     ],
@@ -2496,7 +2510,7 @@
     "indexRequestAttemptedAt": "2026-10-05T10:56:14+08:00",
     "indexRequestAcceptedAt": "2026-10-05T10:56:14+08:00",
     "indexRequestEvidence": "Google Search Console displayed 已要求建立索引 and 已將網址加入優先檢索佇列",
-    "notes": "Article deployed and live verified. Public sitemap is valid and includes the new article. Google accepted one indexing request; actual inclusion in Google search is not yet confirmed."
+    "notes": "Article deployed and live verified. Public sitemap is valid and includes the new article. Google accepted one indexing request; actual inclusion in Google search is not yet confirmed. 2026-12-03 已在 Search Console 確認收錄。"
   },
   {
     "date": "2026-10-06",
@@ -2604,7 +2618,8 @@
     "publication": "published",
     "indexRequest": "accepted",
     "indexRequestAttempts": 1,
-    "indexing": "requested_not_yet_indexed",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
     "sources": [
       "https://anson821012.github.io/anson-portfolio/cases/content/"
     ],
@@ -2639,9 +2654,9 @@
       "retryAttempts": 0,
       "retryStatus": "not_attempted"
     },
-    "notes": "文章已部署並完成正式站、首頁、筆記入口與 Sitemap 驗證；Google 已接受一次索引要求並加入優先檢索佇列，目前仍未確認收錄。",
+    "notes": "文章已部署並完成正式站、首頁、筆記入口與 Sitemap 驗證；Google 已接受一次索引要求並加入優先檢索佇列，目前仍未確認收錄。 2026-12-03 已在 Search Console 確認收錄。",
     "indexInspectionAt": "2026-10-08T10:01:43+08:00",
-    "indexingEvidence": "Google Search Console：網址不在 Google 服務中；網頁未編入索引，Google 無法辨識的網址。",
+    "indexingEvidence": "Google Search Console：網址不在 Google 服務中；網頁未編入索引，Google 無法辨識的網址。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "indexRequestReadyAt": "2026-10-08T10:01:43+08:00",
     "indexRequestAttemptedAt": "2026-10-08T12:33:15+08:00",
     "indexRequestAcceptedAt": "2026-10-08T12:33:15+08:00",
@@ -3052,8 +3067,9 @@
     "indexRequest": "accepted",
     "indexRequestAttempts": 1,
     "indexRequestSubmittedAt": "2026-10-21T19:36:42+08:00",
-    "indexing": "not_indexed",
-    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，畫面明確顯示『已要求建立索引』。",
+    "indexing": "indexed",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
+    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，畫面明確顯示『已要求建立索引』。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁已編入索引」。本輪查驗索引狀態。",
     "sources": [
       "https://support.google.com/analytics/answer/12923437",
       "https://support.google.com/analytics/answer/14731736",
@@ -3098,7 +3114,7 @@
       "retryAttempts": 0,
       "retryStatus": "not_attempted"
     },
-    "notes": "文章與 26 頁 PDF 已部署，正式文章、PDF、首頁、筆記入口及 Sitemap 均已驗證。Search Console 已檢查並只送出一次索引要求，Google 明確顯示『已要求建立索引』；目前仍未收錄。已申請不代表已收錄，也不保證大量曝光。"
+    "notes": "文章與 26 頁 PDF 已部署，正式文章、PDF、首頁、筆記入口及 Sitemap 均已驗證。Search Console 已檢查並只送出一次索引要求，Google 明確顯示『已要求建立索引』；目前仍未收錄。已申請不代表已收錄，也不保證大量曝光。 2026-12-03 已在 Search Console 確認收錄。"
   },
   {
     "date": "2026-10-22",
@@ -3444,7 +3460,8 @@
     "indexRequestAttempts": 1,
     "indexRequestSubmittedAt": "2026-10-29T09:18:00+08:00",
     "indexing": "not_indexed",
-    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項明確進入『再次提出要求』狀態。",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
+    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項明確進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。",
     "sources": [
       "https://www.ama.org/topics/marketing-strategy/",
       "https://support.google.com/analytics/answer/12571843",
@@ -3500,7 +3517,8 @@
     "indexRequestAttempts": 1,
     "indexRequestSubmittedAt": "2026-10-30T11:00:00+08:00",
     "indexing": "not_indexed",
-    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項進入『再次提出要求』狀態。",
+    "indexingCheckedAt": "2026-12-03T10:24+08:00",
+    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。",
     "sources": [
       "https://www.ama.org/marketing-news/the-four-ps-of-marketing/",
       "https://www.ama.org/marketing-news/how-to-develop-an-effective-marketing-strategy/",
