@@ -69,7 +69,19 @@
       "containsArticle": true,
       "urlCount": 92,
       "retryAttempts": 0,
-      "retryStatus": "not_attempted"
+      "retryStatus": "not_attempted",
+      "lastSearchConsoleCheck": {
+        "checkedAt": "2026-12-06T10:27+08:00",
+        "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+        "publicStatus": 200,
+        "xmlValid": true,
+        "urlCount": 92,
+        "referencedByRootSitemap": true,
+        "googleStatus": "could_not_fetch",
+        "retryAttempts": 1,
+        "retryStatus": "accepted",
+        "googleEvidence": "Search Console 顯示「已成功提交 Sitemap」，報表更新提交日期為 2026年12月6日，擷取狀態仍為「無法擷取」。"
+      }
     },
     "commit": "67d9fb3d1a2fb8f485607de76e69fef000e5bdff",
     "publishedAt": "2026-11-23T09:07:58+0800",
@@ -1487,7 +1499,7 @@
       "run": "https://github.com/Anson821012/anson-portfolio/actions/runs/35169317746"
     },
     "indexing": "not_indexed",
-    "indexingCheckedAt": "2026-12-03T10:24+08:00",
+    "indexingCheckedAt": "2026-12-06T10:27+08:00",
     "indexRequestDate": "2026-09-17",
     "indexRequestAttempts": 1,
     "validation": {
@@ -1519,7 +1531,7 @@
     "followUp": "2026-09-21 已檢查仍未收錄；原申請已接受，不重複申請。",
     "verifiedAt": "2026-09-17T09:14:14+08:00",
     "indexingVerifiedAt": "2026-09-21T09:47:34.366973+08:00",
-    "indexingEvidence": "Search Console 仍顯示「網址不在 Google 服務中」「Google 無法辨識的網址」，上次檢索時間不適用。原申請已接受，本次只讀取狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。"
+    "indexingEvidence": "Search Console 仍顯示「網址不在 Google 服務中」「Google 無法辨識的網址」，上次檢索時間不適用。原申請已接受，本次只讀取狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。 2026-12-06 在 Search Console 複查，仍顯示「Google 無法辨識的網址」，也未偵測到參照 Sitemap。正式頁面可讀、canonical 正確且無 noindex，公開 Sitemap 包含本文。本次僅查驗索引狀態。"
   },
   {
     "date": "2026-09-18",
@@ -3460,8 +3472,8 @@
     "indexRequestAttempts": 1,
     "indexRequestSubmittedAt": "2026-10-29T09:18:00+08:00",
     "indexing": "not_indexed",
-    "indexingCheckedAt": "2026-12-03T10:24+08:00",
-    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項明確進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。",
+    "indexingCheckedAt": "2026-12-06T10:27+08:00",
+    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項明確進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。 2026-12-06 在 Search Console 複查，仍顯示「Google 無法辨識的網址」，也未偵測到參照 Sitemap。正式頁面可讀、canonical 正確且無 noindex，公開 Sitemap 包含本文。本次僅查驗索引狀態。",
     "sources": [
       "https://www.ama.org/topics/marketing-strategy/",
       "https://support.google.com/analytics/answer/12571843",
@@ -3517,8 +3529,8 @@
     "indexRequestAttempts": 1,
     "indexRequestSubmittedAt": "2026-10-30T11:00:00+08:00",
     "indexing": "not_indexed",
-    "indexingCheckedAt": "2026-12-03T10:24+08:00",
-    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。",
+    "indexingCheckedAt": "2026-12-06T10:27+08:00",
+    "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。 2026-12-06 在 Search Console 複查，仍顯示「Google 無法辨識的網址」，也未偵測到參照 Sitemap。正式頁面可讀、canonical 正確且無 noindex，公開 Sitemap 包含本文。本次僅查驗索引狀態。",
     "sources": [
       "https://www.ama.org/marketing-news/the-four-ps-of-marketing/",
       "https://www.ama.org/marketing-news/how-to-develop-an-effective-marketing-strategy/",
