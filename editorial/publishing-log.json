@@ -80,8 +80,8 @@
         "googleStatus": "could_not_fetch",
         "retryAttempts": 1,
         "retryStatus": "accepted",
-        "lastStatusCheckAt": "2026-12-07T11:28+08:00",
-        "lastStatusCheckEvidence": "Search Console 的提交日期仍為 2026年12月6日，狀態為無法擷取。12/07 公開 Sitemap HTTP 200、XML 有效且包含 92 筆網址。本輪只查驗。",
+        "lastStatusCheckAt": "2026-12-08T11:07+08:00",
+        "lastStatusCheckEvidence": "Search Console 的提交日期仍為 2026年12月6日，狀態為無法擷取。12/08 公開 Sitemap HTTP 200、XML 有效且包含 92 筆網址。本輪只查驗。",
         "googleEvidence": "Search Console 顯示「已成功提交 Sitemap」，報表更新提交日期為 2026年12月6日，擷取狀態仍為「無法擷取」。"
       }
     },
@@ -1501,7 +1501,7 @@
       "run": "https://github.com/Anson821012/anson-portfolio/actions/runs/35169317746"
     },
     "indexing": "not_indexed",
-    "indexingCheckedAt": "2026-12-07T11:28+08:00",
+    "indexingCheckedAt": "2026-12-08T11:07+08:00",
     "indexRequestDate": "2026-09-17",
     "indexRequestAttempts": 1,
     "validation": {
@@ -3474,7 +3474,7 @@
     "indexRequestAttempts": 1,
     "indexRequestSubmittedAt": "2026-10-29T09:18:00+08:00",
     "indexing": "not_indexed",
-    "indexingCheckedAt": "2026-12-07T11:28+08:00",
+    "indexingCheckedAt": "2026-12-08T11:07+08:00",
     "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項明確進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。 2026-12-06 在 Search Console 複查，仍顯示「Google 無法辨識的網址」，也未偵測到參照 Sitemap。正式頁面可讀、canonical 正確且無 noindex，公開 Sitemap 包含本文。本次僅查驗索引狀態。",
     "sources": [
       "https://www.ama.org/topics/marketing-strategy/",
@@ -3531,7 +3531,7 @@
     "indexRequestAttempts": 1,
     "indexRequestSubmittedAt": "2026-10-30T11:00:00+08:00",
     "indexing": "not_indexed",
-    "indexingCheckedAt": "2026-12-07T11:28+08:00",
+    "indexingCheckedAt": "2026-12-08T11:07+08:00",
     "indexingEvidence": "Google Search Console 在 yo30437@gmail.com、https://anson821012.github.io/anson-portfolio/ 資源中顯示：網址不在 Google 服務中，網頁未編入索引，Google 無法辨識的網址；送出一次要求後，索引控制項進入『再次提出要求』狀態。 2026-12-03 於既有 Search Console 資源逐篇核對正式網址，顯示「網頁未編入索引：Google 無法辨識的網址」。本輪查驗索引狀態。 2026-12-06 在 Search Console 複查，仍顯示「Google 無法辨識的網址」，也未偵測到參照 Sitemap。正式頁面可讀、canonical 正確且無 noindex，公開 Sitemap 包含本文。本次僅查驗索引狀態。",
     "sources": [
       "https://www.ama.org/marketing-news/the-four-ps-of-marketing/",
