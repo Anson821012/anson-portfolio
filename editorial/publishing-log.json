@@ -4,10 +4,10 @@
     "topicId": "short-video-script-30-second-template",
     "url": "https://anson821012.github.io/anson-portfolio/notes/short-video-script-30-second-template/",
     "title": "短影音腳本怎麼寫？30 秒分鏡模板與口播範例",
-    "publication": "pending_deployment",
-    "indexRequest": "not_attempted",
-    "indexRequestAttempts": 0,
-    "indexing": "not_checked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed",
     "sources": [
       "https://www.w3.org/WAI/media/av/planning/",
       "https://www.w3.org/WAI/media/av/captions/",
@@ -39,7 +39,48 @@
       "boundary": "確認的是該集 Apple Podcasts 公開署名。未找到可核對的 EP09 YouTube 資訊欄。LinkedIn 公開檔案未能讀取，姓名相近的公開名錄缺少品牌或作品連結，未採用。福韻公開署名與既有收錄比對後未新增手動署名文章。"
     },
     "deployment": {
-      "status": "pending"
+      "status": "success",
+      "workflowRunId": 48201762242,
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/48201762242",
+      "headSha": "bbb02a67ab905009b4f92aafdad2b8442d004cd0",
+      "pagesDeployment": "success",
+      "workflowConclusion": "success",
+      "sourceRefresh": "Workflow succeeded without triggering the source failure step."
+    },
+    "publishedAt": "2026-12-09T09:06:15+08:00",
+    "liveVerifiedAt": "2026-12-09T09:10+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/short-video-script-30-second-template/",
+    "commit": "bbb02a67ab905009b4f92aafdad2b8442d004cd0",
+    "indexRequestResultRecordedAt": "2026-12-09T09:10+08:00",
+    "indexingCheckedAt": "2026-12-09T09:10+08:00",
+    "indexingEvidence": "同一資源於要求前顯示「網址不在 Google 服務中」和「Google 無法辨識的網址」。提出一次要求後，Google 顯示「已要求建立索引」及「已將網址加入優先檢索佇列」。",
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "pageChecks": "本機與正式環境均核對 canonical、robots、HTML、文章結構化資料、可見 FAQ、相關連結、首頁與筆記入口、主幹雙向連結、五個公開署名頁，以及含文章網址的 XML。",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true
+    },
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 93,
+      "referencedByRootSitemap": true,
+      "retryAttempts": 1,
+      "retryStatus": "accepted",
+      "retryRecordedAt": "2026-12-09T09:10+08:00",
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-09T09:10+08:00",
+      "googleEvidence": "核對 Google 項目網址與公開 Sitemap 一致。上次提交 2026-12-06，本輪更新 Sitemap 後重試一次。Google 顯示「已成功提交 Sitemap」，表格更新提交日期為 2026-12-09，狀態仍顯示「無法擷取」。"
     }
   },
   {
