@@ -43,6 +43,94 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "short-video-script-30-second-template",
+    "title": "短影音腳本怎麼寫？30 秒分鏡模板與口播範例",
+    "category": "社群與內容行銷",
+    "published": "2026-12-09",
+    "modified": "2026-12-09",
+    "topicId": "short-video-script-30-second-template",
+    "aiAssisted": true,
+    "description": "短影音腳本怎麼寫？用 30 秒分鏡模板拆出時間、畫面、口播和螢幕文字。附推車寬度實拍練習、拍前清單與靜音試看片的方法。",
+    "answer": "先挑一個觀眾正在遇到的問題，把短影音腳本分成時間、畫面、口播和螢幕文字四欄。用 30 秒試排四段：帶出問題、做給人看、說明怎麼判斷、留一個下一步。初稿寫完就照著念一次，再確認關鍵動作和字幕都有時間看清楚。",
+    "sections": [
+      [
+        "先決定這支片要幫誰解決哪個問題",
+        "店裡想拍一支收納推車介紹。輪子、材質和層架都有話講，顧客卻可能只想知道一件事：它推得進我家廚房嗎？先把這題寫在腳本最上面，其他賣點另外留給規格頁或下一支影片。",
+        "拍前可以先填兩句。「這支拍給＿＿，他正在＿＿。」「看完他能＿＿，我會拍到＿＿給他看。」如果第二句填不出明確的動作或證據，先找一個能在鏡頭前示範的小問題。"
+      ],
+      [
+        "把四個欄位交給拍攝和剪輯",
+        "空白模板可以直接複製。「時間＿＿到＿＿秒｜畫面＿＿｜口播＿＿｜螢幕文字＿＿」。畫面欄寫到接手的人知道要拍什麼，例如「捲尺拉過門框最窄處，拍清楚兩端」，比「廚房特寫」好用。",
+        "螢幕文字可以放尺寸、單位或下一步。字幕另跟著實際口播校對。W3C 的影音無障礙指引建議在規劃時就考慮使用者如何取得資訊，字幕要跟聲音同步，並涵蓋理解內容所需的說話及其他聲音。本文的時間分配是寫稿練習，可以按動作需要調整。"
+      ],
+      [
+        "30 秒示範：推車能不能過門？",
+        "以下是用假設尺寸設計的試拍練習。道具只要一台推車、一扇門和一把捲尺。測門寬時把門開到平常會開的位置，測推車時把突出的輪子和把手一起算進去。",
+        "0–4 秒｜畫面：推車停在廚房門口。口播：「這台推車過得了你家廚房門嗎？」螢幕文字：「先量兩個地方」。",
+        "4–16 秒｜畫面：各給捲尺兩個端點一個清楚的鏡頭。口播：「先量門開著時最窄的地方，再量推車最寬的地方。」螢幕文字：「門寬 54 公分／車寬 48 公分」。",
+        "16–24 秒｜畫面：示意推車直走，再切到門後需要轉彎的角度。口播：「直著過，寬度總共多六公分。如果進門還要轉，先留出轉彎空間。」螢幕文字：「54 − 48＝6 公分｜轉角、門檻另外確認」。",
+        "24–30 秒｜畫面：在紙上記下自家門寬。口播：「把你家最窄的門寬記下來，再去對照商品規格。」螢幕文字：「記下門寬，對照規格」。實際發布時用真實尺寸，並確認規格頁能找到這台推車的最大外寬。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "開拍前，我會先把捲尺那一幕比畫一次。如果十幾秒只夠拍到一個數字，就砍掉前面的產品介紹，留時間給觀眾看清楚捲尺從哪裡量到哪裡。硬把每個賣點塞進去，最後可能只剩主持人很喘。",
+        "初剪好後，請一位沒看過腳本的同事靜音看一次。問他「你看到在量哪裡？」和「如果你也想買，回家先做什麼？」若他把六公分看成單邊餘裕，就修字卡或鏡頭。上線後仍有人反覆問同一件事，也值得回頭檢查影片和規格頁哪一段沒說清楚。",
+        "公開的內容整合案例裡有文章編輯、頻道企劃和跨平台素材的分工。寫一支短片時，我也會先把它要回答的問題定下來，再決定把哪些細節放到後面的頁面。你現在卡住的是第一句、要拍的畫面，還是看完要請人做什麼？"
+      ]
+    ],
+    "takeaways": [
+      "動筆前寫清楚觀眾正在遇到的問題，以及看完要做的一個動作。",
+      "把時間、畫面、口播和螢幕文字放在同一份腳本，留時間給關鍵資訊。",
+      "試念口播、用手機靜音試看，再自己走一次影片指向的下一步。"
+    ],
+    "faq": [
+      [
+        "短影音腳本一定要寫滿 30 秒嗎？",
+        "30 秒可以當作練習長度。句子太趕就先刪掉次要賣點。示範有必要多停幾秒時，讓觀眾有時間看清楚再進到下一段。"
+      ],
+      [
+        "寫完腳本需要另外畫分鏡圖嗎？",
+        "簡單口播或桌上示範，用文字交代拍什麼通常就夠。如果有切換角度、道具移動或多人入鏡，可以補畫容易拍錯的幾個鏡頭。"
+      ],
+      [
+        "口播、字幕和螢幕文字要寫一樣嗎？",
+        "字幕跟著最後錄下來的聲音，並保留理解內容所需的聲音資訊。螢幕文字可以另外標示單位、數字或下一步。擺放時確認它們彼此沒有遮到，也沒有蓋住畫面證據。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "W3C WAI｜影音無障礙規劃（2026-12-09 查核）",
+        "url": "https://www.w3.org/WAI/media/av/planning/"
+      },
+      {
+        "title": "W3C WAI｜字幕與聲音資訊（2026-12-09 查核）",
+        "url": "https://www.w3.org/WAI/media/av/captions/"
+      },
+      {
+        "title": "主幹閱讀｜內容行銷是什麼？",
+        "url": "../what-is-content-marketing-audience-value-next-step/"
+      },
+      {
+        "title": "延伸｜拍 YouTube 之前要想清楚的六個問題",
+        "url": "../youtube-planning-six-questions-before-filming/"
+      },
+      {
+        "title": "延伸｜一段訪談怎麼延伸成不同內容？",
+        "url": "../interview-reuse-with-context/"
+      },
+      {
+        "title": "內容編輯、YouTube 企劃與跨平台整合案例",
+        "url": "../../cases/content/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "content"
+  },
+  {
     slug:'marketing-copywriting-five-fields-audience-situation-action',
     title:'行銷文案怎麼寫？先用 5 個欄位說清楚對象、情境與下一步',
     category:'社群與內容行銷',
@@ -148,6 +236,7 @@ export const notes = [
       {title:'Australian Government business.gov.au：Develop your digital strategy（2026-11-22 查核）',url:'https://business.gov.au/online-and-digital/develop-your-digital-strategy'},
       {title:'Google Search Central：Creating helpful, reliable, people-first content（2026-11-22 查核）',url:'https://developers.google.com/search/docs/fundamentals/creating-helpful-content'},
       {title:'下一步：用 5 個欄位寫行銷文案',url:'../marketing-copywriting-five-fields-audience-situation-action/'},
+      {title:'實作｜30 秒短影音分鏡模板與口播範例',url:'../short-video-script-30-second-template/'},
       {title:'延伸：社群內容月曆怎麼排？',url:'../social-media-content-calendar-four-content-types/'},
       {title:'延伸：從顧客問題整理內容題目',url:'../content-from-customer-questions/'},
       {title:'延伸：內容行銷成效的 4 層指標',url:'../content-marketing-performance-four-levels/'},
