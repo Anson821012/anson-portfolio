@@ -52,8 +52,8 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/short-video-script-30-second-template/",
     "commit": "bbb02a67ab905009b4f92aafdad2b8442d004cd0",
     "indexRequestResultRecordedAt": "2026-12-09T09:10+08:00",
-    "indexingCheckedAt": "2026-12-10T11:00+08:00",
-    "indexingEvidence": "同一資源於要求前顯示「網址不在 Google 服務中」和「Google 無法辨識的網址」。提出一次要求後，Google 顯示「已要求建立索引」及「已將網址加入優先檢索佇列」。 12/10 續查仍顯示「Google 無法辨識的網址」，尚未收錄，沿用已接受的一次索引申請。",
+    "indexingCheckedAt": "2026-12-11T10:50+08:00",
+    "indexingEvidence": "同一資源於要求前顯示「網址不在 Google 服務中」和「Google 無法辨識的網址」。提出一次要求後，Google 顯示「已要求建立索引」及「已將網址加入優先檢索佇列」。 12/10 續查仍顯示「Google 無法辨識的網址」，尚未收錄，沿用已接受的一次索引申請。 12/11 核對相同正式網址，仍顯示「Google 無法辨識的網址」。",
     "validation": {
       "pythonTests": "19 passed",
       "nodeTests": "29 passed",
@@ -81,8 +81,8 @@
       "googleStatus": "could_not_fetch",
       "googleCheckedAt": "2026-12-09T09:10+08:00",
       "googleEvidence": "核對 Google 項目網址與公開 Sitemap 一致。上次提交 2026-12-06，本輪更新 Sitemap 後重試一次。Google 顯示「已成功提交 Sitemap」，表格更新提交日期為 2026-12-09，狀態仍顯示「無法擷取」。",
-      "lastStatusCheckAt": "2026-12-10T11:00+08:00",
-      "lastStatusCheckEvidence": "公開 Sitemap HTTP 200、XML 有效，93 筆且包含文章。Search Console 表格仍顯示 12/09 提交、無法擷取。10:30 後僅續查。"
+      "lastStatusCheckAt": "2026-12-11T10:50+08:00",
+      "lastStatusCheckEvidence": "12/11 公開 Sitemap HTTP 200、XML 有效，93 筆且包含文章。Search Console 仍顯示 12/09 提交、無法擷取。"
     }
   },
   {
