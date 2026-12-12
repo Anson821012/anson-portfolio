@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-12",
+    "topicId": "seo-sitemap",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/sitemap-fetch-troubleshooting/",
+    "title": "Sitemap 無法擷取怎麼辦？用三個地方檢查網站地圖",
+    "publication": "pending_deployment",
+    "indexRequest": "not_attempted",
+    "indexRequestAttempts": 0,
+    "indexing": "not_checked",
+    "sources": [
+      "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview?hl=zh-tw",
+      "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-tw",
+      "https://support.google.com/webmasters/answer/7451001?hl=zh-Hant",
+      "https://support.google.com/webmasters/answer/9012289?hl=zh-Hant",
+      "https://anson821012.github.io/anson-portfolio/sitemap.xml"
+    ],
+    "sourcesCheckedAt": "2026-12-12",
+    "aiAssisted": true,
+    "editorialNotes": "文章專注 Sitemap 檔案層級的排查，與既有網頁未收錄的完整流程分工並雙向連結。原創練習使用麻煩整理所同日公開 XML 與 Search Console 實測狀態，不推測 Google 未擷取的原因。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-12",
+      "source": "全站 68 篇筆記、題庫與行銷搜尋計畫、公開搜尋結果、Search Console 網頁搜尋最近三個月",
+      "finding": "比對既有 SEO 入門及網站找不到頁面的 Sitemap 段落。原頁處理頁面收錄全流程，新文處理 Sitemap 檔案層級，無相同主題專頁。2026/09/15–12/09 資源總點擊 16 次、曝光 990 次，38 條可見查詢未出現 Sitemap、網站地圖或無法擷取相關詞。公開搜尋可見同類排查意圖，屬需求假設。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-12",
+      "found": "已比對 EP09 與網站個人公開資料。首頁、關於、成果、合作摘要及內容案例已收錄 Apple Podcasts EP09 證據，正式署名資料同步已包含 11/20 的文章。LinkedIn 近期動態可確認既有跨管道取貨改期貼文。未發現未收錄且具可核對日期、角色與公開來源的新證據。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news",
+        "https://podcasts.apple.com/tw/podcast/ep09-%E6%8A%B1%E5%AF%B6%E5%AF%B6%E6%8A%B1%E5%88%B0%E8%85%B0%E7%97%9B-%E6%89%8B%E9%BA%BB-%E5%AA%BD%E5%AA%BD%E6%89%8B-%E8%85%95%E9%9A%A7%E9%81%93%E8%88%87%E5%AD%A9%E5%AD%90-o-%E5%9E%8B%E8%85%BF%E4%B8%80%E6%AC%A1%E8%81%8A-ft-%E6%95%8F%E7%9B%9B%E7%B6%9C%E5%90%88%E9%86%AB%E9%99%A2-%E6%9E%97%E6%AE%BF%E9%96%94%E9%86%AB%E5%B8%AB/id1889491730?i=1000805003097",
+        "https://www.linkedin.com/feed/update/urn:li:activity:7533372675797397504/",
+        "https://www.1111.com.tw/corp/73136378/?agent=newsWeb"
+      ],
+      "updatedPages": [],
+      "boundary": "同名、相似公司名稱及未能驗證的 YouTube 搜尋結果排除。1111 聯絡人欄位已收錄其所示角色。"
+    },
+    "deployment": {
+      "status": "pending"
+    },
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "diagnosisBeforePublication": {
+        "checkedAt": "2026-12-12T09:03:12+08:00",
+        "publicStatus": 200,
+        "xmlValid": true,
+        "urlCount": 93,
+        "googleLiveFetch": "success",
+        "googleLiveCrawlAllowed": true,
+        "googleReportSubmittedOn": "2026-12-09",
+        "googleReportStatus": "could_not_fetch"
+      },
+      "retryAttempts": 0,
+      "retryStatus": "not_attempted"
+    }
+  },
+  {
     "date": "2026-12-09",
     "topicId": "short-video-script-30-second-template",
     "url": "https://anson821012.github.io/anson-portfolio/notes/short-video-script-30-second-template/",

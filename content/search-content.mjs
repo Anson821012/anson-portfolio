@@ -43,6 +43,104 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "sitemap-fetch-troubleshooting",
+    "title": "Sitemap 無法擷取怎麼辦？用三個地方檢查網站地圖",
+    "category": "SEO、網站與流量",
+    "published": "2026-12-12",
+    "modified": "2026-12-12",
+    "topicId": "seo-sitemap",
+    "aiAssisted": true,
+    "description": "Search Console 顯示 Sitemap 無法擷取？分別核對公開 XML、Google 即時測試與 Sitemap 報表，附真實查核例子和紀錄格式。",
+    "answer": "Search Console 顯示 Sitemap 無法擷取時，先打開報表中的完整網址，確認讀到公開的 XML 網址清單。接著拿同一個 Sitemap 網址做 Google 即時測試，查看網頁擷取是否成功。最後回報表核對最近提交與讀取狀態。要知道某篇文章有沒有收錄，再檢查那篇文章的網址。",
+    "sections": [
+      [
+        "先弄清楚你在檢查哪一種地圖",
+        "網站導覽讓人找到服務、文章和聯絡方式，通常只列常用入口。XML Sitemap 則把希望搜尋引擎發現的正式網址列成檔案，可以包含沒放上主選單、但有站內連結的文章。小站若能從首頁一路點到重要頁面，Google 通常也能透過這些連結找到內容。",
+        "兩個地方各有工作。讀者看完案例找不到服務頁，先補一條好懂的站內連結。新文章明明有入口卻漏出現在 XML 清單，就回頭查網站產出的檔案。"
+      ],
+      [
+        "第一處｜瀏覽器打開的是哪個檔案？",
+        "從 Search Console 的 Sitemap 詳情複製完整網址，用無痕視窗開啟。如果網站在子目錄，網址要保留那段路徑。不同網址可能都叫 sitemap.xml，一個管整個網域，另一個才列出這個網站的文章。",
+        "能開啟後看內容。單份 XML 常見根標籤是「urlset」，其中每頁的完整網址放在「loc」。若開到的是「sitemapindex」，它列的是子 Sitemap，還要往下點到實際的清單。若看到登入、錯誤畫面或網站首頁，先修檔案的發布路徑。即使回應顯示 200，也值得確認拿到的是預期的內容。",
+        "抽查兩個網址：一篇剛發的文章和一篇原本能讀的舊文。確認清單用的是正式網址，包含正確的網域與路徑。若有「lastmod」，填重要內容實際更新的日期。每天重新建置網站時，舊文的日期可以照原樣保留。"
+      ],
+      [
+        "第二處｜Google 即時測試能不能擷取？",
+        "把同一個 Sitemap 的完整網址貼進 Search Console 的「網址檢查」，點「測試線上網址」，展開「網頁可用性」，看是否允許檢索，以及網頁擷取有沒有成功。透過這個報表提交 Sitemap 需要該資源的擁有者權限。資料查核日期為 2026 年 12 月 12 日。",
+        "如果檔案在瀏覽器可讀，即時測試卻失敗，先讀 Google 顯示的原因。像是 robots.txt 封鎖、檔案不存在或主機無法連線，要排查的地方都不同。先把測試時間和錯誤記下來，交給能修網站的人會比較快。"
+      ],
+      [
+        "第三處｜報表記錄的是哪一次結果？",
+        "12 月 12 日上午，我核對麻煩整理所的公開 XML。檔案可讀，也列出最近發布的短影音腳本文章。Google 的即時測試顯示網頁擷取成功，同一時間，Sitemap 報表的 12 月 9 日提交仍顯示「無法擷取」。這是兩個工具各自顯示的結果，原因還要等報表或進一步診斷確認。",
+        "如果你想確認的是某篇文章有沒有收錄，在網址檢查工具貼入文章網址，讀「Google 索引」的結果。Sitemap 報表即使顯示成功，也只能確認 Google 已讀取並處理這份清單，每一頁還有自己的檢查結果。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "我會把查核交給接手的人也能重做。記錄可以只用一行：「查核時間＿＿｜檔案網址＿＿｜公開檔案＿＿｜Google 即時擷取＿＿｜報表日期和狀態＿＿｜抽查文章及收錄結果＿＿」。每次先補有新證據的欄位，下一位同事比較容易判斷要去修檔案，還是回來看報表。",
+        "如果只有舊報表卡著，我會先保留當下的擷取證據。若發現最近那篇文章漏在 XML 或找不到站內入口，就先補那一段。網站的內容整合案例裡，文章、影音和服務入口各有用途，查問題也得沿著實際路徑走一遍。你上次遇到「無法擷取」，是先查檔案、查報表，還是直接拿文章網址去試？"
+      ]
+    ],
+    "takeaways": [
+      "從 Search Console 的 Sitemap 詳情複製完整網址，核對公開檔案與實際列出的正式網址。",
+      "用同一個檔案網址測試 Google 即時擷取，再回報表看最近一次的讀取結果。",
+      "要確認特定文章的收錄，請檢查文章網址，並留下查核時間與結果。"
+    ],
+    "faq": [
+      [
+        "小網站一定要有 XML Sitemap 嗎？",
+        "站內連結完整的小網站，Google 通常可以循連結發現重要頁面。如果網站會經常新增內容，XML 清單也可以當成一份能抽查的發布紀錄。"
+      ],
+      [
+        "無痕視窗打得開 Sitemap，為什麼 Search Console 還顯示無法擷取？",
+        "瀏覽器測到的是你當下的存取結果。請用同一個網址做 Google 即時測試，再看 Sitemap 報表的日期與詳細錯誤。兩筆結果的時間與檢查方式不同。"
+      ],
+      [
+        "Sitemap 裡有我的文章，就算 Google 收錄了嗎？",
+        "Sitemap 提供 Google 一個可發現該文章的網址。請在網址檢查工具輸入文章的正式網址，再查看 Google 索引結果。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Google 搜尋中心｜什麼是 Sitemap（2026-12-12 查核）",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview?hl=zh-tw"
+      },
+      {
+        "title": "Google 搜尋中心｜建立與提交 Sitemap（2026-12-12 查核）",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-tw"
+      },
+      {
+        "title": "Search Console 說明｜透過 Sitemap 報告管理 Sitemap（2026-12-12 查核）",
+        "url": "https://support.google.com/webmasters/answer/7451001?hl=zh-Hant"
+      },
+      {
+        "title": "Search Console 說明｜網址檢查工具（2026-12-12 查核）",
+        "url": "https://support.google.com/webmasters/answer/9012289?hl=zh-Hant"
+      },
+      {
+        "title": "麻煩整理所的公開網站地圖",
+        "url": "https://anson821012.github.io/anson-portfolio/sitemap.xml"
+      },
+      {
+        "title": "延伸｜網站上線了，為什麼 Google 還找不到？",
+        "url": "../why-google-cannot-find-new-website/"
+      },
+      {
+        "title": "延伸｜SEO、GEO 是什麼？",
+        "url": "../seo-geo-beginner-guide/"
+      },
+      {
+        "title": "內容編輯、YouTube 企劃與跨平台整合案例",
+        "url": "../../cases/content/"
+      },
+      {
+        "title": "品牌行銷與內容整理服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "content"
+  },
+  {
     "slug": "short-video-script-30-second-template",
     "title": "短影音腳本怎麼寫？30 秒分鏡模板與口播範例",
     "category": "社群與內容行銷",
@@ -1076,6 +1174,7 @@ export const notes = [
       {title:'Google Search Console：URL Inspection Tool（2026-11-04 查核）',url:'https://support.google.com/webmasters/answer/9012289'},
       {title:'Google Search Central：Ask Google to recrawl your URLs（2026-11-04 查核）',url:'https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl'},
       {title:'Google Search Central：Sitemaps overview（2026-11-04 查核）',url:'https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview'},
+      {title:'實作｜Sitemap 無法擷取時怎麼查',url:'../sitemap-fetch-troubleshooting/'},
       {title:'Google Search Essentials：Technical requirements（2026-11-04 查核）',url:'https://developers.google.com/search/docs/essentials/technical'},
       {title:'先從搜尋意圖把問題回答清楚',url:'../keywords-answer-search-intent/'},
       {title:'SEO、AEO、GEO 新手分工指南',url:'../seo-geo-beginner-guide/'},

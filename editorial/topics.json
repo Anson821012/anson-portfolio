@@ -803,11 +803,21 @@
   {
     "id": "seo-sitemap",
     "pillar": "SEO AEO GEO 與網站",
-    "title": "網站地圖有什麼用，和導覽列差在哪？",
-    "angle": "發現網址與讀者使用；查官方文件",
-    "service": "ai-integration",
+    "title": "Sitemap 無法擷取怎麼辦？用三個地方檢查網站地圖",
+    "angle": "獨立檢查網站地圖的公開檔案、Google 即時測試與報表結果，提供可依樣記錄的實作。",
+    "service": "brand-marketing",
     "case": "content",
-    "status": "planned"
+    "status": "published",
+    "priority": "search-long-tail",
+    "targetQueries": [
+      "Sitemap 無法擷取",
+      "網站地圖",
+      "sitemap.xml",
+      "Search Console",
+      "Sitemap 即時測試"
+    ],
+    "published": "2026-12-12",
+    "slug": "sitemap-fetch-troubleshooting"
   },
   {
     "id": "seo-old-content",
