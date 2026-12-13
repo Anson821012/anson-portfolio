@@ -43,6 +43,95 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "promotion-copywriting-offer-conditions-redemption",
+    "title": "促銷文案怎麼寫？把優惠條件和兌換方式說清楚",
+    "category": "品牌行銷",
+    "published": "2026-12-13",
+    "modified": "2026-12-13",
+    "topicId": "campaign-message",
+    "aiAssisted": true,
+    "description": "促銷文案怎麼寫？用文具店範例整理優惠品項、適用條件、日期和兌換方式，再用三個情境檢查貼文、活動頁與門市能否接上。",
+    "answer": "促銷文案第一眼就要說清楚顧客能拿到什麼、哪些人或品項適用、優惠到何時，以及去哪裡、怎麼兌換。先請現場同事試走一次，再確認貼文、活動頁和櫃檯都照同一份條件。額滿、售完或提早結束時，也要有人更新顧客看得到的地方。",
+    "sections": [
+      [
+        "想一想顧客到櫃檯會問什麼",
+        "假設週六要做一檔手帳補給活動。貼文很醒目，只寫「手帳用品超值組，週六限定！」看到的人可能想買，也可能開始猜：我只需要補充包，可以用嗎？我下班才過去，還來得及嗎？這兩個問題答完，顧客才知道要不要特地跑一趟。",
+        "寫之前先跟負責的人對齊四件事。第一是拿到什麼，包含品項、規格和金額。第二是適用條件，包含指定款、購買門檻或每人限購。第三是起訖時間和地點。第四是做哪個動作能拿到優惠，例如到櫃檯出示貼文。會影響一趟行程的條件，放在顧客決定出門之前看得到的地方。"
+      ],
+      [
+        "一則文具店貼文可以怎麼寫",
+        "以下是虛構文具店的練習。先寫「週六手帳補給組 320 元。含 A5 方格補充包 1 包、指定款紙膠帶 1 卷。」下一段接「12/19（六）13:00–18:00 到門市櫃檯出示這則貼文。每人限購 1 組，現場共 20 組，售完就結束。出門前可看活動頁確認是否已售完。」",
+        "圖卡空間只夠放三行時，我會留下「手帳補給組 320 元」「12/19 13:00–18:00」「到門市出示貼文，指定款｜限量 20 組」。內文補品項與限購，活動頁用照片標明指定款，門市把可兌換的款式放在一起。顧客在貨架前少猜一次，櫃檯也少解釋一次。"
+      ],
+      [
+        "發布前請同事用三種情況試走一次",
+        "請一位沒參與寫稿的同事，只看顧客會看到的頁面。問他 18:10 到店能不能兌換、任選一卷紙膠帶行不行、售完以後出門前去哪裡確認。前兩題應該都能直接從文案回答。第三題需要打開活動頁，找到看得懂的供應狀態。",
+        "接著請門市實際說一遍。這個範例可以由櫃檯每兌換一組就在同一張清單登記。最後一組結帳後，當班的人先把活動頁標成「已售完」，再更新原貼文能更新的地方。若沒有安排當班人更新，就把出門前的確認方式改成有人能接的門市電話，說清楚可詢問的時間。"
+      ],
+      [
+        "用白話把會改變決定的資訊排前面",
+        "澳洲政府的白話寫作指南建議把最重要的資訊放在前面，讓讀者掃讀也找得到下一步。英國政府的內容指南從讀者要完成的任務出發，也建議用既有資料和詢問紀錄找出真正卡住的地方。我會拿這兩個原則回看活動當天的提問，並把最常讓人卡住的條件往前移。",
+        "在公開的內容編輯、YouTube 企劃與跨平台整合案例裡，同一個主題會依社群、文章與影音調整篇幅。促銷也可以各自寫得適合版面，同時從同一份品項、價格、時間與兌換條件出發。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "發文前我會先看顧客最容易白跑的那一步。這個例子是到店時間和現場數量，先講清楚什麼時候能領，再決定誰負責更新售完。活動結束後，留三個數字就能開始回看：有幾組完成兌換、有幾次詢問適用條件、有幾次到店後才發現不能兌換。把重複的問題抄回下次的草稿，通常就知道第一段還缺哪一句。",
+        "如果有人只看到你們的促銷圖就出門，到了櫃檯，他最可能在哪一個條件上踩空？"
+      ]
+    ],
+    "takeaways": [
+      "先整理優惠品項、金額、適用條件、時間地點與兌換動作。",
+      "請沒參與寫稿的同事試答晚到、選錯品項和售完三個情境。",
+      "確認更新資訊的人與位置，活動後用實際詢問與兌換紀錄修正。"
+    ],
+    "faq": [
+      [
+        "促銷圖卡一定要把全部條件都寫進去嗎？",
+        "優先保留會改變顧客決定的品項、時間、領取方式和主要限制。細節可放同一則內文或有明確連結的活動頁，讓顧客決定購買或出門前看得到。"
+      ],
+      [
+        "促銷文案可以寫限量嗎？",
+        "有明確可供應的數量或名額，而且有人能統計時，可以寫出實際數量及售完後去哪裡確認。這樣門市、客服和顧客才有同一個依據。"
+      ],
+      [
+        "原貼文仍有人看到，優惠已售完怎麼辦？",
+        "先更新顧客能直接找到的活動頁，標明已售完。再請負責的人更新原貼文與現場說明，並同步客服。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "澳洲政府 Style Manual｜白話寫作指南（2026-12-13 查核）",
+        "url": "https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language"
+      },
+      {
+        "title": "GOV.UK 內容指南｜辨識讀者需求（2026-12-13 查核）",
+        "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/"
+      },
+      {
+        "title": "先做整體提案｜行銷 4P 是什麼？",
+        "url": "../marketing-4p-beginner-guide/"
+      },
+      {
+        "title": "從空白開始｜用 5 個欄位寫行銷文案",
+        "url": "../marketing-copywriting-five-fields-audience-situation-action/"
+      },
+      {
+        "title": "準備活動頁｜廣告承接頁的 7 個重點",
+        "url": "../landing-page-ad-click-seven-checkpoints/"
+      },
+      {
+        "title": "內容編輯、YouTube 企劃與跨平台整合案例",
+        "url": "../../cases/content/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "content"
+  },
+  {
     "slug": "sitemap-fetch-troubleshooting",
     "title": "Sitemap 無法擷取怎麼辦？用三個地方檢查網站地圖",
     "category": "SEO、網站與流量",
@@ -276,6 +365,7 @@ export const notes = [
       {title:'Australian Government business.gov.au：Develop your marketing plan（2026-11-23 查核）',url:'https://business.gov.au/planning/business-plans/develop-your-marketing-plan'},
       {title:'GOV.UK Content and Publishing：Identify user needs（2026-11-23 查核）',url:'https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/'},
       {title:'Australian Government Style Manual：Quick guide to plain language（2026-11-23 查核）',url:'https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language'},
+      {title:'門市促銷實作｜優惠條件與兌換範例',url:'../promotion-copywriting-offer-conditions-redemption/'},
       {title:'主幹閱讀：內容行銷是什麼？',url:'../what-is-content-marketing-audience-value-next-step/'},
       {title:'延伸：價值主張的 4 個欄位',url:'../value-proposition-four-fields-customer-choice/'},
       {title:'延伸：社群內容月曆怎麼排？',url:'../social-media-content-calendar-four-content-types/'},
@@ -1411,6 +1501,7 @@ export const notes = [
       {title:'American Marketing Association：Marketing Frameworks 與 7P（2026-10-30 查核）',url:'https://www.ama.org/marketing-news/what-are-marketing-frameworks/'},
       {title:'延伸閱讀：行銷是什麼？',url:'../what-is-marketing-beginner-guide/'},
       {title:'延伸閱讀：行銷策略怎麼做？',url:'../marketing-strategy-seven-steps/'},
+      {title:'推廣實作｜促銷文案的優惠條件與兌換方式',url:'../promotion-copywriting-offer-conditions-redemption/'},
       {title:'下一步：STP 市場區隔、目標客群與定位',url:'../stp-segmentation-targeting-positioning-guide/'},
       {title:'福韻品牌內容與跨平台整合：公開參與範圍',url:'../../cases/content/'}
     ],

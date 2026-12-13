@@ -3,6 +3,7 @@ export const identityName = '蔡鈞佑 Anson Tsai';
 export const identityDescription = '蔡鈞佑 Anson Tsai 是麻煩整理所的 AI 與品牌營運整合者，協助中小企業從品牌行銷、SOP、資料與工作流程出發，規劃適合日常使用的 AI 轉型與數位工具。';
 export const blogTitle = '蔡鈞佑 Anson Tsai 的 AI 轉型與品牌整理筆記';
 export const pageFields = {
+  "notes/promotion-copywriting-offer-conditions-redemption/": {"seoTitle": "促銷文案怎麼寫？優惠條件、兌換方式與範例｜蔡鈞佑 Anson Tsai", "description": "促銷文案怎麼寫？用文具店範例整理優惠品項、適用條件、日期和兌換方式，再用三個情境檢查貼文、活動頁與門市能否接上。", "tags": ["促銷文案", "促銷文案範例", "優惠條件", "優惠兌換方式", "活動文案"]},
   "notes/sitemap-fetch-troubleshooting/": {"seoTitle": "Sitemap 無法擷取怎麼辦？網站地圖檢查｜蔡鈞佑 Anson Tsai", "description": "Search Console 顯示 Sitemap 無法擷取？分別核對公開 XML、Google 即時測試與 Sitemap 報表，附真實查核例子和紀錄格式。", "tags": ["Sitemap 無法擷取", "網站地圖", "sitemap.xml", "Search Console", "Sitemap 即時測試"]},
   "notes/short-video-script-30-second-template/": {"seoTitle": "短影音腳本怎麼寫？30 秒分鏡模板與口播範例｜蔡鈞佑 Anson Tsai", "description": "短影音腳本怎麼寫？用 30 秒分鏡模板拆出時間、畫面、口播和螢幕文字。附推車寬度實拍練習、拍前清單與靜音試看片的方法。", "tags": ["短影音腳本", "30 秒短影音", "分鏡模板", "口播範例", "短影音企劃"]},
   "notes/marketing-copywriting-five-fields-audience-situation-action/": {"seoTitle": "行銷文案怎麼寫？5 個欄位、模板與範例｜蔡鈞佑 Anson Tsai", "description": "行銷文案怎麼寫？用對象與情境、任務、價值、證據與限制、下一步 5 個欄位，附白話模板、假設範例與發布前檢查。", "tags": ["行銷文案", "行銷文案怎麼寫", "文案範例", "文案模板", "CTA"]},

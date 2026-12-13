@@ -626,11 +626,19 @@
   {
     "id": "campaign-message",
     "pillar": "活動與企劃",
-    "title": "促銷文案除了折扣，還能說清楚什麼？",
-    "angle": "適用對象、條件與選擇理由",
+    "title": "促銷文案怎麼寫？把優惠條件和兌換方式說清楚",
+    "angle": "讓顧客出門前看懂優惠條件，讓活動頁與門市接得住兌換和售完通知",
     "service": "brand-marketing",
     "case": "content",
-    "status": "planned"
+    "status": "published",
+    "priority": "search-long-tail",
+    "published": "2026-12-13",
+    "slug": "promotion-copywriting-offer-conditions-redemption",
+    "targetQueries": [
+      "促銷文案怎麼寫",
+      "促銷文案範例",
+      "優惠活動文案"
+    ]
   },
   {
     "id": "event-retrospective",

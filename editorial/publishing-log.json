@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-13",
+    "topicId": "campaign-message",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/promotion-copywriting-offer-conditions-redemption/",
+    "title": "促銷文案怎麼寫？把優惠條件和兌換方式說清楚",
+    "publication": "pending_deployment",
+    "indexRequest": "pending_deployment",
+    "indexRequestAttempts": 0,
+    "indexing": "unchecked",
+    "sources": [
+      "https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language",
+      "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
+      "https://anson821012.github.io/anson-portfolio/cases/content/"
+    ],
+    "sourcesCheckedAt": "2026-12-13",
+    "aiAssisted": true,
+    "editorialNotes": "原創虛構文具店案例，示範版面拆法及晚到、選錯品項和售完試走。金額、日期、數量皆為練習條件，並非真實促銷。與行銷 4P、5 欄位文案教學雙向連結。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-13",
+      "source": "全站筆記與行銷搜尋計畫、公開繁中搜尋結果、Search Console 網頁（文字）搜尋 2026-09-15 至 2026-12-10",
+      "clicks": 16,
+      "impressions": 1000,
+      "visibleQueriesReviewed": 38,
+      "classification": "需求假設",
+      "finding": "行銷文案查詢有 1 次曝光、0 次點擊。可見查詢中無促銷文案、優惠、折扣或活動文案相關詞。既有行銷文案整理通用的對象、情境與行動。活動企劃相關頁服務團隊執行與交接。本篇專注顧客要看見的優惠條件、兌換與售完更新，無相同搜尋意圖頁。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-13",
+      "found": "比對福韻官網最新動態、LinkedIn 近期本人貼文及《女人不簡單》公開單集。最新可確認的 EP09 由首頁、about、growth、profile 與 cases/content 既已收錄。公開署名同步暫讀上一份 11/20 署名快照，會隨本次工作流程重新同步。未找到具備日期、角色與來源的新資料。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news",
+        "https://www.linkedin.com/feed/update/urn:li:activity:7533372675797397504/",
+        "https://podcasts.apple.com/tw/podcast/ep09-%E6%8A%B1%E5%AF%B6%E5%AF%B6%E6%8A%B1%E5%88%B0%E8%85%B0%E7%97%9B-%E6%89%8B%E9%BA%BB-%E5%AA%BD%E5%AA%BD%E6%89%8B-%E8%85%95%E9%9A%A7%E9%81%93%E8%88%87%E5%AD%A9%E5%AD%90-o-%E5%9E%8B%E8%85%BF%E4%B8%80%E6%AC%A1%E8%81%8A-ft-%E6%95%8F%E7%9B%9B%E7%B6%9C%E5%90%88%E9%86%AB%E9%99%A2-%E6%9E%97%E6%AE%BF%E9%96%94%E9%86%AB%E5%B8%AB/id1889491730?i=1000805003097",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [],
+      "boundary": "與麻煩整理所、福韻及作品沒有可核對關聯的姓名相近或同名結果不採用，未找到可核對的更新 YouTube 署名或比 EP09 新的公開單集。"
+    },
+    "deployment": {
+      "status": "pending"
+    }
+  },
+  {
     "date": "2026-12-12",
     "topicId": "seo-sitemap",
     "url": "https://anson821012.github.io/anson-portfolio/notes/sitemap-fetch-troubleshooting/",
