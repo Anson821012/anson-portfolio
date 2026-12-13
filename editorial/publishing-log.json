@@ -4,10 +4,10 @@
     "topicId": "campaign-message",
     "url": "https://anson821012.github.io/anson-portfolio/notes/promotion-copywriting-offer-conditions-redemption/",
     "title": "促銷文案怎麼寫？把優惠條件和兌換方式說清楚",
-    "publication": "pending_deployment",
-    "indexRequest": "pending_deployment",
-    "indexRequestAttempts": 0,
-    "indexing": "unchecked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed",
     "sources": [
       "https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language",
       "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
@@ -35,10 +35,67 @@
         "https://anson821012.github.io/anson-portfolio/data/content.json"
       ],
       "updatedPages": [],
-      "boundary": "與麻煩整理所、福韻及作品沒有可核對關聯的姓名相近或同名結果不採用，未找到可核對的更新 YouTube 署名或比 EP09 新的公開單集。"
+      "boundary": "與麻煩整理所、福韻及作品沒有可核對關聯的姓名相近或同名結果不採用，未找到可核對的更新 YouTube 署名或比 EP09 新的公開單集。",
+      "automaticSourceStatus": {
+        "status": "error",
+        "last_success": "2026-12-12T01:08:51.953382+00:00",
+        "last_attempt": "2026-12-13T01:12:04.666417+00:00",
+        "latestBylineDate": "2026-11-20"
+      },
+      "manualBylineAudit": "本機只讀掃描 6 個公開分類並核對最近 12 筆署名，最新日期為 2026-11-20，與上一份公開快照逐一比對，沒有新增作品網址。"
     },
     "deployment": {
-      "status": "pending"
+      "status": "success",
+      "workflowRunId": 49049587387,
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/49049587387/attempts/2",
+      "headSha": "29da89533979e9dd631e5ff7ba6a028745a434fa",
+      "pagesDeployment": "success",
+      "workflowConclusion": "failure",
+      "workflowAttempt": 2,
+      "sourceRefresh": {
+        "content": "error",
+        "search": "ok",
+        "revenue": "ok",
+        "contentDetails": "首次同步回傳 URLError。重跑同一提交後仍有 TimeoutError，網站持續顯示上一份成功快照。搜尋及公開彙總資料同步正常。"
+      },
+      "firstAttempt": {
+        "pagesDeployment": "success",
+        "workflowConclusion": "failure",
+        "sourceRefreshError": "URLError"
+      },
+      "retryCompletedAt": "2026-12-13T09:12:51+08:00"
+    },
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 95,
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-13T09:10+08:00",
+      "retryAttempts": 0,
+      "googleEvidence": "Search Console 的 12/12 提交仍顯示「無法擷取」，探索網頁數為 0。12/12 Google 即時擷取成功且已受理一次 Sitemap 重試。今日公開 XML 可讀且含新文章，報表仍無變化，未再次提交。"
+    },
+    "publishedAt": "2026-12-13T09:10:56+08:00",
+    "liveVerifiedAt": "2026-12-13T09:12+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/promotion-copywriting-offer-conditions-redemption/",
+    "commit": "29da89533979e9dd631e5ff7ba6a028745a434fa",
+    "indexRequestResultRecordedAt": "2026-12-13T09:12+08:00",
+    "indexingCheckedAt": "2026-12-13T09:12+08:00",
+    "indexingEvidence": "Search Console 正式網址在申請前顯示「網址不在 Google 服務中」與「Google 無法辨識的網址」。提交一次後出現「已要求建立索引」和「已將網址加入優先檢索佇列」。",
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "pageChecks": "HTTP 200、正式網址、canonical、SEO 欄位、無 noindex、可讀內文、可見 FAQ、首頁與筆記入口、5 條相關站內連結、兩條雙向延伸閱讀及舊文日期均已核對。",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true
     }
   },
   {
@@ -49,7 +106,7 @@
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed",
+    "indexing": "indexed",
     "sources": [
       "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview?hl=zh-tw",
       "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-tw",
@@ -120,8 +177,8 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/sitemap-fetch-troubleshooting/",
     "commit": "a03261a78ffd75a59051f63845a4386287c9b899",
     "indexRequestResultRecordedAt": "2026-12-12T09:10+08:00",
-    "indexingCheckedAt": "2026-12-12T09:10+08:00",
-    "indexingEvidence": "提出一次申請前，文章正式網址顯示「網址不在 Google 服務中」與「Google 無法辨識的網址」。Google 隨後明確顯示「已要求建立索引」，並加入優先檢索佇列。",
+    "indexingCheckedAt": "2026-12-13T09:10+08:00",
+    "indexingEvidence": "提出一次申請前，文章正式網址顯示「網址不在 Google 服務中」與「Google 無法辨識的網址」。Google 隨後明確顯示「已要求建立索引」，並加入優先檢索佇列。 2026-12-13 複查同一正式網址，Search Console 顯示「網址在 Google 服務中」和「網頁已編入索引」。索引申請仍維持 1 次。",
     "validation": {
       "pythonTests": "19 passed",
       "nodeTests": "29 passed",
