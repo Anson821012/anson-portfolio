@@ -4,10 +4,10 @@
     "topicId": "marketing-budget-test-spend-review",
     "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-budget-test-spend-review/",
     "title": "行銷預算怎麼分？用一次小型試跑決定加碼、先修或暫停",
-    "publication": "pending_deployment",
-    "indexRequest": "pending_deployment",
-    "indexRequestAttempts": 0,
-    "indexing": "unchecked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed",
     "sources": [
       "https://business.gov.au/planning/business-plans/develop-your-marketing-plan",
       "https://www.bdc.ca/en/articles-tools/marketing-sales-export/marketing/marketing-budget-cut-not-cut",
@@ -36,10 +36,66 @@
         "https://lnkd.in/p/grUEKaKC"
       ],
       "updatedPages": [],
-      "boundary": "可確認的是福韻文章署名、EP09 頻道企劃及共同品牌行銷規劃；同名或缺少佐證的作品資料未採用。"
+      "boundary": "可確認的是福韻文章署名、EP09 頻道企劃及共同品牌行銷規劃；同名或缺少佐證的作品資料未採用。",
+      "postDeploySourceStatus": {
+        "status": "error",
+        "last_success": "2026-12-13T17:47:16.433760+00:00",
+        "last_attempt": "2026-12-14T02:10:57.668155+00:00",
+        "latestBylineDate": "2026-11-20"
+      }
     },
     "deployment": {
-      "status": "pending"
+      "status": "success",
+      "workflowRunId": 49196440639,
+      "headSha": "20ac8982bf0075a3bafdba22c79f7bd4fc341c3a",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/49196440639/attempts/2",
+      "pagesDeployment": "success",
+      "workflowConclusion": "failure",
+      "workflowAttempt": 2,
+      "sourceRefresh": {
+        "content": "error",
+        "search": "ok",
+        "revenue": "ok"
+      },
+      "firstAttempt": {
+        "pagesDeployment": "success",
+        "workflowConclusion": "failure",
+        "sourceRefreshError": "URLError"
+      },
+      "retryDeploymentAt": "2026-12-14T10:11:50+08:00",
+      "sourceRefreshError": "TimeoutError"
+    },
+    "publishedAt": "2026-12-14T10:10:16+08:00",
+    "liveVerifiedAt": "2026-12-14T10:12:17+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/marketing-budget-test-spend-review/",
+    "commit": "20ac8982bf0075a3bafdba22c79f7bd4fc341c3a",
+    "indexRequestResultRecordedAt": "2026-12-14T10:12:17+08:00",
+    "indexingCheckedAt": "2026-12-14T10:12:17+08:00",
+    "indexingEvidence": "Search Console 正式網址於申請前顯示「網址不在 Google 服務中」和「Google 無法辨識的網址」。提出唯一一次要求後，Google 顯示「已要求建立索引」，確認加入優先檢索佇列。",
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 96,
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-14T10:06+08:00",
+      "retryAttempts": 0,
+      "googleEvidence": "Search Console 12/12 的提交仍顯示「無法擷取」及 0 筆。昨日促銷文章與本篇均在可讀 XML 輸出；12/12 已診斷 Google 即時擷取成功並重試受理。公開檔與錯誤狀態迄今未發現修正項目，本次未重複提交。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "正式網址 HTTP 200、canonical、SEO 欄位、Article 日期、可讀全文與 FAQ、5 條相關站內連結、雙向閱讀入口、舊文章日期和公開 Sitemap 已核對。"
     }
   },
   {
@@ -50,7 +106,7 @@
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed",
+    "indexing": "indexed",
     "sources": [
       "https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language",
       "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
@@ -124,8 +180,8 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/promotion-copywriting-offer-conditions-redemption/",
     "commit": "29da89533979e9dd631e5ff7ba6a028745a434fa",
     "indexRequestResultRecordedAt": "2026-12-13T09:12+08:00",
-    "indexingCheckedAt": "2026-12-13T09:12+08:00",
-    "indexingEvidence": "Search Console 正式網址在申請前顯示「網址不在 Google 服務中」與「Google 無法辨識的網址」。提交一次後出現「已要求建立索引」和「已將網址加入優先檢索佇列」。",
+    "indexingCheckedAt": "2026-12-14T10:06+08:00",
+    "indexingEvidence": "Search Console 正式網址在申請前顯示「網址不在 Google 服務中」與「Google 無法辨識的網址」。提交一次後出現「已要求建立索引」和「已將網址加入優先檢索佇列」。 2026-12-14 重新審查同一網址，Google 顯示「網址在 Google 服務中」及「網頁已編入索引」。索引申請維持 1 次。",
     "validation": {
       "pythonTests": "19 passed",
       "nodeTests": "29 passed",
