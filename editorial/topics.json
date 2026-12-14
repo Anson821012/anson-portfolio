@@ -1,5 +1,22 @@
 [
   {
+    "id": "marketing-budget-test-spend-review",
+    "pillar": "行銷入門與策略",
+    "title": "行銷預算怎麼分？用一次小型試跑決定加碼、先修或暫停",
+    "angle": "用預算上限、已花費與保留額，結合同一批顧客的詢問及預約，決定是否追加。",
+    "service": "brand-marketing",
+    "case": "content",
+    "status": "published",
+    "priority": "search-long-tail",
+    "published": "2026-12-14",
+    "slug": "marketing-budget-test-spend-review",
+    "targetQueries": [
+      "行銷預算",
+      "行銷預算分配",
+      "行銷預算範例"
+    ]
+  },
+  {
     "id": "short-video-script-30-second-template",
     "pillar": "社群與內容行銷",
     "title": "短影音腳本怎麼寫？30 秒分鏡模板與口播範例",

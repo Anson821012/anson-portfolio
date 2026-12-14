@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-14",
+    "topicId": "marketing-budget-test-spend-review",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-budget-test-spend-review/",
+    "title": "行銷預算怎麼分？用一次小型試跑決定加碼、先修或暫停",
+    "publication": "pending_deployment",
+    "indexRequest": "pending_deployment",
+    "indexRequestAttempts": 0,
+    "indexing": "unchecked",
+    "sources": [
+      "https://business.gov.au/planning/business-plans/develop-your-marketing-plan",
+      "https://www.bdc.ca/en/articles-tools/marketing-sales-export/marketing/marketing-budget-cut-not-cut",
+      "https://anson821012.github.io/anson-portfolio/cases/content/"
+    ],
+    "sourcesCheckedAt": "2026-12-14",
+    "aiAssisted": true,
+    "editorialNotes": "陶藝課預算與結果皆為教學假設。具體演練費用拆法、分批啟用、同一批資料的分母、留款重分及停損；不提供平台價格、市場成本或成效保證。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-14",
+      "classification": "需求假設",
+      "source": "全站 70 篇筆記、題庫、行銷搜尋主題規劃、繁中公開搜尋結果及 Search Console 網頁搜尋",
+      "period": "2026-09-15 至 2026-12-11",
+      "clicks": 16,
+      "impressions": 1001,
+      "visibleQueriesReviewed": 38,
+      "finding": "可見查詢未出現行銷預算、行銷費用或試跑相關詞。企劃書已有一段費用欄位，策略主幹談整體方向；本篇提供實際金額分配、確認預約成本練習與下一筆錢的事前條件，並連回兩篇舊文。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-14",
+      "found": "福韻官網 6 個公開分類及最近 12 筆已確認署名重新比對，最新仍為 11/20，網址與網站快照一致。先前自動同步已恢復；成功快照時間 2026-12-13 17:47 UTC。EP09 已在首頁、about、growth、profile、cases/content 及相關 SEO 資料展示。最新 LinkedIn 貼文為本站相關方法分享，沒有新的作品角色或可同步的署名。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news",
+        "https://podcasts.apple.com/tw/podcast/ep09-%E6%8A%B1%E5%AF%B6%E5%AF%B6%E6%8A%B1%E5%88%B0%E8%85%B0%E7%97%9B-%E6%89%8B%E9%BA%BB-%E5%AA%BD%E5%AA%BD%E6%89%8B-%E8%85%95%E9%9A%A7%E9%81%93%E8%88%87%E5%AD%A9%E5%AD%90-o-%E5%9E%8B%E8%85%BF%E4%B8%80%E6%AC%A1%E8%81%8A-ft-%E6%95%8F%E7%9B%9B%E7%B6%9C%E5%90%88%E9%86%AB%E9%99%A2-%E6%9E%97%E6%AE%BF%E9%96%94%E9%86%AB%E5%B8%AB/id1889491730?i=1000805003097",
+        "https://anson821012.github.io/anson-portfolio/data/content.json",
+        "https://lnkd.in/p/grUEKaKC"
+      ],
+      "updatedPages": [],
+      "boundary": "可確認的是福韻文章署名、EP09 頻道企劃及共同品牌行銷規劃；同名或缺少佐證的作品資料未採用。"
+    },
+    "deployment": {
+      "status": "pending"
+    }
+  },
+  {
     "date": "2026-12-13",
     "topicId": "campaign-message",
     "url": "https://anson821012.github.io/anson-portfolio/notes/promotion-copywriting-offer-conditions-redemption/",

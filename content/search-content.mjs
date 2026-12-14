@@ -43,6 +43,95 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "marketing-budget-test-spend-review",
+    "title": "行銷預算怎麼分？用一次小型試跑決定加碼、先修或暫停",
+    "category": "行銷入門與策略",
+    "published": "2026-12-14",
+    "modified": "2026-12-14",
+    "topicId": "marketing-budget-test-spend-review",
+    "aiAssisted": true,
+    "description": "中小企業怎麼分配行銷預算？用陶藝工作室的假設範例分開準備費、試跑費和保留預算，附詢問成本、預約成本與三種追加判斷。",
+    "answer": "先選一項能確認的成果和一條顧客路線。把預算拆成必要準備、第一輪試跑與保留額。每筆費用記清楚要驗證什麼，再用同一批顧客的有效詢問、實際預約和實際支出，決定下一筆錢先花在哪裡。",
+    "sections": [
+      [
+        "先決定這次花錢要回答哪個問題",
+        "假設一家陶藝工作室的週末課常有人問，平日晚間還有空位。這次先測「沒上過陶藝的人，願不願意預約平日晚間體驗」。安排一個入口、一頁介紹和一個預約方式。先寫明課程時段、地點和適合對象，並讓負責回覆的人知道這次有哪些空位。",
+        "澳洲政府的行銷計畫指南，把客群、活動、時程、預算和評估放在同一份計畫裡。加拿大商業發展銀行 BDC 的指南也建議先定經營目標，列出要做的事和各項成本，再追蹤結果。對小團隊，我會把這套做法縮成一張表，留給兩週後的自己看。"
+      ],
+      [
+        "手上有 12,000 元，怎麼排先後",
+        "以下全是虛構練習。第一筆先編 3,000 元，用來整理手機能讀的課程頁、做一張圖、試送一筆假預約。完成後才用第二筆 5,000 元，在一個既有管道測同一個方案。剩餘 4,000 元先留著，等第一輪結束再決定用途。",
+        "每筆都記「預算上限、實付、誰負責、完成後要看到什麼」。如果同事得花兩個晚上整理照片、回訊和處理改期，也把工時獨立寫下來。這樣才看得到，一筆看似省錢的投放，會不會把工作全挪到某個人的晚上。"
+      ],
+      [
+        "詢問成本與預約成本，放在同一批資料裡看",
+        "開始前先說好怎麼算。「有效詢問」是問平日體驗、提供希望的時段，而且留下可回覆方式的不同人。「確認預約」是雙方對好日期和名額，依流程完成登記。用專屬的活動入口或詢問時留下來源，記錄同一批進來的人後續有沒有預約，重複問的人只算一次。",
+        "假設兩週後，準備和試跑共花 8,000 元，這批有 10 位有效詢問，追蹤到其中 4 位確認預約。這輪每件有效詢問成本為 800 元，每筆確認預約成本為 2,000 元，兩個都用 8,000 元來算。這是假設的整輪活動成本，既有人力另外記錄，確認預約後的到場與收入也另記。"
+      ],
+      [
+        "保留的錢該花去哪裡",
+        "如果同一批人集中問錯時段，或一直找不到交通資訊，我會先修介紹頁。有人點進來但表單送不出去，就先暫停入口，修好再重新試送。碰到這兩種情況，追加曝光很難讓眼前的問題少一點。",
+        "如果多數詢問符合對象、預約流程順，而且成本和剩餘名額都在事前寫好的範圍內，我才會考慮從保留額再拿一小部分續跑。資料太少時，可以先延長觀察，用同一口徑回看。至少能知道目前的結果需要補哪個證據。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "我會在第一筆錢出去前，先訂下一次看表的時間，也把能接的名額問清楚。公開的內容整合案例裡，社群、官網內容和顧客下一步各有任務。搬到這個練習裡，我會先讓看見貼文的人找得到課程頁、問得到空位，再決定要花多少把入口做大。",
+        "如果這週只能動用一小筆預算，你比較想拿來修好顧客卡住的那一步，還是驗證一個還沒試過的入口？"
+      ]
+    ],
+    "takeaways": [
+      "先選一個可核對的成果和一條顧客路線，再拆準備費、試跑費與保留預算。",
+      "把實付、投入工時、有效詢問、確認預約及到場分開記，使用同一批來源來比較。",
+      "事前訂回看日期、可接受的成本和能承接的名額，再決定修正、暫停或少量續跑。"
+    ],
+    "faq": [
+      [
+        "行銷預算要占營收多少？",
+        "先從這輪要驗證的事、必要製作成本和目前能承擔的支出估算。拿既有客群、合作管道和可承接名額一起檢查，再決定第一輪費用和保留額。"
+      ],
+      [
+        "行銷預算只需要記廣告費嗎？",
+        "一起記素材、頁面、外包和專案專用工具的實付金額，並另外列團隊工時與後續承接投入。比較渠道前先說清楚是否分攤共同費用。"
+      ],
+      [
+        "什麼時候可以追加行銷預算？",
+        "先確認資料能追蹤、人和方案符合預期，客服及交付也接得住。達到事前設定的成果成本與名額限制後，可以先追加一小部分，持續用同一口徑回看。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "澳洲政府 business.gov.au｜規劃行銷計畫（2026-12-14 查核）",
+        "url": "https://business.gov.au/planning/business-plans/develop-your-marketing-plan"
+      },
+      {
+        "title": "加拿大商業發展銀行 BDC｜規劃行銷預算（2026-12-14 查核）",
+        "url": "https://www.bdc.ca/en/articles-tools/marketing-sales-export/marketing/marketing-budget-cut-not-cut"
+      },
+      {
+        "title": "先定方向｜行銷策略的七個步驟",
+        "url": "../marketing-strategy-seven-steps/"
+      },
+      {
+        "title": "放進企劃｜行銷企劃書的九個欄位",
+        "url": "../marketing-plan-nine-sections-template/"
+      },
+      {
+        "title": "確認計算口徑｜轉換率的白話說明",
+        "url": "../conversion-rate-definition-calculation-guide/"
+      },
+      {
+        "title": "內容編輯、YouTube 企劃與跨平台整合案例",
+        "url": "../../cases/content/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "content"
+  },
+  {
     "slug": "promotion-copywriting-offer-conditions-redemption",
     "title": "促銷文案怎麼寫？把優惠條件和兌換方式說清楚",
     "category": "品牌行銷",
@@ -1324,6 +1413,7 @@ export const notes = [
     ],
     sources:[
       {title:'Australian Government business.gov.au：Develop your marketing plan（2026-11-02 查核）',url:'https://business.gov.au/planning/business-plans/develop-your-marketing-plan'},
+      {title:'展開預算欄位｜小型試跑怎麼分配預算',url:'../marketing-budget-test-spend-review/'},
       {title:'American Marketing Association：Marketing Plan Template（2026-11-02 查核）',url:'https://www.ama.org/toolkits/marketing-plan-presentation/'},
       {title:'U.S. Small Business Administration：Marketing and sales（2026-11-02 查核）',url:'https://www.sba.gov/business-guide/manage-your-business/marketing-sales'},
       {title:'延伸閱讀：行銷策略怎麼做？',url:'../marketing-strategy-seven-steps/'},
@@ -1563,6 +1653,7 @@ export const notes = [
       {title:'下一步：行銷 4P 是什麼？',url:'../marketing-4p-beginner-guide/'},
       {title:'下一步：用 STP 選客群與定位',url:'../stp-segmentation-targeting-positioning-guide/'},
       {title:'下一步：用 SWOT 把條件整理成行動',url:'../swot-analysis-from-four-boxes-to-actions/'},
+      {title:'預算實作｜小型試跑與追加條件',url:'../marketing-budget-test-spend-review/'},
       {title:'把策略寫成可執行的行銷企劃書',url:'../marketing-plan-nine-sections-template/'},
       {title:'福韻品牌內容與跨平台整合：公開參與範圍',url:'../../cases/content/'}
     ],
