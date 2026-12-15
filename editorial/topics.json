@@ -1,5 +1,23 @@
 [
   {
+    "id": "brand-story-real-choice-proof",
+    "pillar": "品牌與目標客群",
+    "title": "品牌故事怎麼寫？先寫一次真實選擇，再找顧客看得見的證據",
+    "angle": "把一次真實決定寫成有現在做法、公開證據和更新邊界的品牌故事",
+    "service": "brand-marketing",
+    "case": "docs",
+    "status": "published",
+    "priority": "search-guide",
+    "published": "2026-12-15",
+    "slug": "brand-story-real-choice-proof",
+    "targetQueries": [
+      "品牌故事",
+      "品牌故事怎麼寫",
+      "品牌故事範例",
+      "品牌故事模板"
+    ]
+  },
+  {
     "id": "marketing-budget-test-spend-review",
     "pillar": "行銷入門與策略",
     "title": "行銷預算怎麼分？用一次小型試跑決定加碼、先修或暫停",

@@ -3,6 +3,7 @@ export const identityName = '蔡鈞佑 Anson Tsai';
 export const identityDescription = '蔡鈞佑 Anson Tsai 是麻煩整理所的 AI 與品牌營運整合者，協助中小企業從品牌行銷、SOP、資料與工作流程出發，規劃適合日常使用的 AI 轉型與數位工具。';
 export const blogTitle = '蔡鈞佑 Anson Tsai 的 AI 轉型與品牌整理筆記';
 export const pageFields = {
+  "notes/brand-story-real-choice-proof/": {"seoTitle": "品牌故事怎麼寫？4 格寫作模板與品牌故事範例｜蔡鈞佑 Anson Tsai", "description": "品牌故事怎麼寫？用修鞋店範例完成一段品牌故事，整理原本的問題、做過的選擇、顧客看見的改變與證據，附官網短版與發布前檢查。", "tags": ["品牌故事", "品牌故事怎麼寫", "品牌故事範例", "品牌故事模板", "品牌文案"]},
   "notes/marketing-budget-test-spend-review/": {"seoTitle": "行銷預算怎麼分配？小型試跑與追加預算範例｜蔡鈞佑 Anson Tsai", "description": "中小企業怎麼分配行銷預算？用陶藝工作室的假設範例分開準備費、試跑費和保留預算，附詢問成本、預約成本與三種追加判斷。", "tags": ["行銷預算", "行銷預算分配", "行銷預算範例", "中小企業行銷", "行銷試跑"]},
   "notes/promotion-copywriting-offer-conditions-redemption/": {"seoTitle": "促銷文案怎麼寫？優惠條件、兌換方式與範例｜蔡鈞佑 Anson Tsai", "description": "促銷文案怎麼寫？用文具店範例整理優惠品項、適用條件、日期和兌換方式，再用三個情境檢查貼文、活動頁與門市能否接上。", "tags": ["促銷文案", "促銷文案範例", "優惠條件", "優惠兌換方式", "活動文案"]},
   "notes/sitemap-fetch-troubleshooting/": {"seoTitle": "Sitemap 無法擷取怎麼辦？網站地圖檢查｜蔡鈞佑 Anson Tsai", "description": "Search Console 顯示 Sitemap 無法擷取？分別核對公開 XML、Google 即時測試與 Sitemap 報表，附真實查核例子和紀錄格式。", "tags": ["Sitemap 無法擷取", "網站地圖", "sitemap.xml", "Search Console", "Sitemap 即時測試"]},

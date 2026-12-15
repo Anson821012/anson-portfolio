@@ -43,6 +43,96 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "brand-story-real-choice-proof",
+    "title": "品牌故事怎麼寫？先寫一次真實選擇，再找顧客看得見的證據",
+    "category": "品牌行銷",
+    "published": "2026-12-15",
+    "modified": "2026-12-15",
+    "topicId": "brand-story-real-choice-proof",
+    "aiAssisted": true,
+    "description": "品牌故事怎麼寫？用修鞋店範例完成一段品牌故事，整理原本的問題、做過的選擇、顧客看見的改變與證據，附官網短版與發布前檢查。",
+    "answer": "品牌故事可以從一件真的發生過、今天仍影響顧客的選擇寫起。先記下以前遇到的問題、團隊做過的決定、顧客會看見的變化，再找一份能核對的公開資料。四格都有答案，就能寫出一段讀者知道為什麼要在意的故事。",
+    "sections": [
+      [
+        "先從顧客會遇到的一件事寫起",
+        "鞋底裂了，你想知道的是送修前能不能先問值不值得修。打開店家網站，如果前面三行都在說「用心對待每一雙鞋」，你可能還是要回去拍照問一次。品牌故事的第一個選擇，可以是把這個顧客的疑問放進去。",
+        "昆士蘭州政府的品牌指南提醒，品牌涉及顧客如何認得和體驗一間公司，說法也需要和日常行動一致。英國政府的內容指南則建議先弄清楚讀者想完成什麼。我會把這兩個提醒放在寫稿前，請同事想一件顧客現在真的做得到的事。"
+      ],
+      [
+        "用四格找到能寫進故事的素材",
+        "第一格寫問題。那時哪一步很麻煩？可以查舊版服務說明、公開留言常見問題或團隊已同意使用的資料。第二格寫選擇。你們實際上改了什麼？找得到變更前後的頁面、表單或流程，就把差異記下來。",
+        "第三格寫現在。換成一位初次來的顧客，會在哪裡遇到這個做法？第四格放證據。放的是看得到的服務步驟、示意單或公開作品，還要留一個更新日期或負責人。有兩條證據時，選讀者最容易看懂的那一條。"
+      ],
+      [
+        "修鞋店範例，一件小事也能寫成一段",
+        "以下是虛構練習。假設店裡以前請客人直接帶鞋到店。有人只是想先問店裡有沒有接他的鞋款，就要把鞋帶去一趟。店家因此在送修頁加上照片初步評估，請客人先傳整雙鞋、鞋底和損壞處。能先說明的部分就先回答，需要現場看的一樣會說清楚。",
+        "把四格接起來，可以寫成「我們把送修的第一步改成先看照片。你可以在出門前先問鞋子大概能怎麼處理。從照片還無法判斷的情況，我們會告訴你為什麼還需要帶鞋來。送修頁有三個拍照角度，拍好就可以先問。」",
+        "放在首頁時，縮成「先拍整雙鞋、鞋底和損壞處，出門前就能先問怎麼修」，下面直接接到送修說明。「關於我們」可以保留以前的流程和怎麼改。官網說好的事，客服回覆也要找得到同一份說明。"
+      ],
+      [
+        "交稿前，請一位沒參與寫稿的同事找證據",
+        "把草稿傳給一位沒參與寫稿的同事，請他只看文章和連結，回答兩題。第一，這間店做過哪個決定？第二，我現在去哪裡驗證或照著做？他如果只記得「這間店很用心」，就在草稿補上那個看得見的動作。",
+        "福韻評鑑與專業資料庫的公開案例裡，前台將資料按用途分類，後台讓維護者辨認目前版本，另有前台顯示與授權查驗的標記。把資料放在讀者找得到的位置，並留下更新方式，讓想確認資訊的讀者知道從哪裡找起。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "我會先挑一個團隊現在還守得住的做法。當初為什麼改，如果查不到紀錄或沒有當事人能確認，就先寫現在怎麼做。日後找到來源，再把當時的來龍去脈補進去。遇到流程已改版，先確認現在客人會看到哪一份說明，再更新故事。",
+        "你們有哪個做久了覺得理所當然的選擇，其實能讓第一次來的顧客少白跑一趟？"
+      ]
+    ],
+    "takeaways": [
+      "把一件品牌選擇整理成四格。問題、選擇、顧客目前看得見的做法、能核對的證據。",
+      "首頁保留顧客能做的一步，關於頁可以說清楚做法怎麼形成。",
+      "發文前請沒參與寫稿的同事找一次證據，流程有改就一起更新故事。"
+    ],
+    "faq": [
+      [
+        "品牌故事一定要從創辦人寫起嗎？",
+        "可以從一項還在使用的服務選擇開始，例如改過的預約方式、保留的材料或新增的檢查步驟。讓讀者知道這個選擇怎麼影響他今天的體驗。"
+      ],
+      [
+        "品牌故事和品牌定位差在哪？",
+        "品牌定位先說清楚希望為誰提供什麼價值。品牌故事則用一段可核對的經過，說明這個價值怎麼出現在實際經營裡。"
+      ],
+      [
+        "品牌故事要放在哪裡？",
+        "首頁用短版，連到顧客可以繼續做的事。關於頁保留背景、選擇和證據。服務頁則留與當下商品或服務有關的那段。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "澳洲昆士蘭州政府 Business Queensland｜商業品牌指南（2026-12-15 查核）",
+        "url": "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/business-branding"
+      },
+      {
+        "title": "GOV.UK 內容指南｜辨識使用者需求（2026-12-15 查核）",
+        "url": "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/"
+      },
+      {
+        "title": "先找想服務的人｜品牌定位怎麼做？",
+        "url": "../brand-positioning-five-questions-positioning-statement/"
+      },
+      {
+        "title": "寫完走一遍｜顧客在哪些小地方認識品牌？",
+        "url": "../brand-image-beyond-logo-touchpoints/"
+      },
+      {
+        "title": "把認真的做法寫給顧客看｜品牌的用心怎麼讓人看見？",
+        "url": "../make-brand-care-visible/"
+      },
+      {
+        "title": "公開作品｜福韻評鑑與專業資料庫",
+        "url": "../../cases/docs/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "docs"
+  },
+  {
     "slug": "marketing-budget-test-spend-review",
     "title": "行銷預算怎麼分？用一次小型試跑決定加碼、先修或暫停",
     "category": "行銷入門與策略",
@@ -967,6 +1057,7 @@ export const notes = [
       {title:'American Marketing Association：Branding 與 Brand Positioning（2026-11-13 查核）',url:'https://www.ama.org/topics/brand-and-branding/'},
       {title:'Business.gov.uk：Creating your business brand（2026-11-13 查核）',url:'https://www.business.gov.uk/support/ideas-planning-strategy/creating-business-brand/'},
       {title:'U.S. Small Business Administration：Market research and competitive analysis（2026-11-13 查核）',url:'https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis'},
+      {title:'把定位寫成故事｜一次真實選擇與它的證據',url:'../brand-story-real-choice-proof/'},
       {title:'下一步：用 4 個欄位寫出價值主張',url:'../value-proposition-four-fields-customer-choice/'},
       {title:'先讀：用 5 個欄位找出目標客群',url:'../target-audience-five-fields-not-everyone/'},
       {title:'延伸閱讀：Persona 人物誌怎麼寫',url:'../persona-six-fields-evidence-based-guide/'},
@@ -2215,7 +2306,8 @@ export const notes = [
       ['小公司應該先整理哪一個品牌接點？','先選最常發生、最容易讓顧客重複詢問，或最接近合作決定的一段。通常可以從服務入口、需求表單、等待通知或交付說明中挑一個開始。'],
       ['需要一次重做整套顧客流程嗎？','不用。先走完一條高頻路徑，修正一個明確卡點，確認團隊做得到、顧客也更容易理解後，再延伸到其他服務與接點。']
     ],
-    sources:[{title:'福韻品牌互動問卷：公開流程、製作動機與適用範圍（2026-10-16 查核）',url:'../../cases/quiz/'}],
+    sources:[{title:'福韻品牌互動問卷：公開流程、製作動機與適用範圍（2026-10-16 查核）',url:'../../cases/quiz/'},
+      {title:'把顧客看得見的做法寫進品牌故事',url:'../brand-story-real-choice-proof/'}],
     service:'brand-marketing',case:'quiz'
   },
   {

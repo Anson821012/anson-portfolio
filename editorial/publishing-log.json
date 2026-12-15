@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-15",
+    "topicId": "brand-story-real-choice-proof",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/brand-story-real-choice-proof/",
+    "title": "品牌故事怎麼寫？先寫一次真實選擇，再找顧客看得見的證據",
+    "publication": "pending_deployment",
+    "indexRequest": "pending_deployment",
+    "indexRequestAttempts": 0,
+    "indexing": "unchecked",
+    "sources": [
+      "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/business-branding",
+      "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
+      "https://anson821012.github.io/anson-portfolio/cases/docs/"
+    ],
+    "sourcesCheckedAt": "2026-12-15",
+    "aiAssisted": true,
+    "editorialNotes": "自寫修鞋店教學情境及四格模板，安排首頁短版、關於頁與服務說明的一致連結。福韻案例只引用公開案例介紹能支持的資料分類、版本與顯示控制。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-15",
+      "classification": "需求假設",
+      "period": "2026-09-15 至 2026-12-12",
+      "clicks": 16,
+      "impressions": 1005,
+      "visibleQueriesReviewed": 38,
+      "finding": "比對全站 71 篇筆記、既有品牌定位、價值主張、品牌形象與關於頁，沒有針對品牌故事寫作、改寫和證據檢查的專頁。公開繁中搜尋有寫法與範例，Search Console 可見查詢沒有品牌故事、品牌定位、品牌形象或品牌文案；不以此推論搜尋量。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-15",
+      "found": "福韻官網 6 分類重新查核，最近 12 筆公開署名與快照一致，最新為 11/20。正式站同步狀態先前已恢復，成功快照為 12/14 07:56 UTC。首頁、about、growth、profile、cases/content、既有 SEO 資料與公開 Sitemap 均比對；EP09 已收錄。本人最新 LinkedIn 為訪談短片審閱方法，沒有新增公開職務或製作署名。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news",
+        "https://podcasts.apple.com/tw/podcast/ep09-%E6%8A%B1%E5%AF%B6%E5%AF%B6%E6%8A%B1%E5%88%B0%E8%85%B0%E7%97%9B-%E6%89%8B%E9%BA%BB-%E5%AA%BD%E5%AA%BD%E6%89%8B-%E8%85%95%E9%9A%A7%E9%81%93%E8%88%87%E5%AD%A9%E5%AD%90-o-%E5%9E%8B%E8%85%BF%E4%B8%80%E6%AC%A1%E8%81%8A-ft-%E6%95%8F%E7%9B%9B%E7%B6%9C%E5%90%88%E9%86%AB%E9%99%A2-%E6%9E%97%E6%AE%BF%E9%96%94%E9%86%AB%E5%B8%AB/id1889491730?i=1000805003097",
+        "https://lnkd.in/p/grUEKaKC",
+        "https://anson821012.github.io/anson-portfolio/data/content.json",
+        "https://anson821012.github.io/anson-portfolio/sitemap.xml"
+      ],
+      "updatedPages": [],
+      "boundary": "同名資料及無法以作品或品牌核對角色與日期的搜尋結果排除，未取得可採用的新 YouTube 製作名單。"
+    },
+    "deployment": {
+      "status": "pending"
+    }
+  },
+  {
     "date": "2026-12-14",
     "topicId": "marketing-budget-test-spend-review",
     "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-budget-test-spend-review/",
