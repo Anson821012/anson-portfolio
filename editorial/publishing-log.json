@@ -4,10 +4,10 @@
     "topicId": "brand-story-real-choice-proof",
     "url": "https://anson821012.github.io/anson-portfolio/notes/brand-story-real-choice-proof/",
     "title": "品牌故事怎麼寫？先寫一次真實選擇，再找顧客看得見的證據",
-    "publication": "pending_deployment",
-    "indexRequest": "pending_deployment",
-    "indexRequestAttempts": 0,
-    "indexing": "unchecked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed",
     "sources": [
       "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/business-branding",
       "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
@@ -36,10 +36,65 @@
         "https://anson821012.github.io/anson-portfolio/sitemap.xml"
       ],
       "updatedPages": [],
-      "boundary": "同名資料及無法以作品或品牌核對角色與日期的搜尋結果排除，未取得可採用的新 YouTube 製作名單。"
+      "boundary": "同名資料及無法以作品或品牌核對角色與日期的搜尋結果排除，未取得可採用的新 YouTube 製作名單。",
+      "postDeploySourceStatus": {
+        "status": "ok",
+        "last_success": "2026-12-15T01:06:26.745148+00:00",
+        "last_attempt": "2026-12-15T01:06:26.745148+00:00",
+        "latestBylineDate": "2026-11-20"
+      }
     },
     "deployment": {
-      "status": "pending"
+      "status": "success",
+      "workflowRunId": 49434956723,
+      "headSha": "4e6be7e96a9088e26ebc4e3bba2259a7756d4517",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/49434956723/attempts/2",
+      "pagesDeployment": "success",
+      "workflowConclusion": "success",
+      "workflowAttempt": 2,
+      "sourceRefresh": {
+        "content": "ok",
+        "search": "ok",
+        "revenue": "ok"
+      },
+      "firstAttempt": {
+        "pagesDeployment": "success",
+        "workflowConclusion": "failure",
+        "sourceRefreshError": "TimeoutError"
+      },
+      "retryDeploymentAt": "2026-12-15T09:07:02+08:00"
+    },
+    "publishedAt": "2026-12-15T09:05:33+08:00",
+    "liveVerifiedAt": "2026-12-15T09:07:30+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/brand-story-real-choice-proof/",
+    "commit": "4e6be7e96a9088e26ebc4e3bba2259a7756d4517",
+    "indexRequestResultRecordedAt": "2026-12-15T09:07:30+08:00",
+    "indexingCheckedAt": "2026-12-15T09:07:30+08:00",
+    "indexingEvidence": "Search Console 顯示正式網址尚未編入索引，Google 無法辨識此網址。提出一次要求後，出現「已要求建立索引」並顯示加入優先檢索佇列。",
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 97,
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-15T09:01+08:00",
+      "retryAttempts": 0,
+      "googleEvidence": "Search Console 12/12 的提交仍顯示「無法擷取」及 0 筆。昨日行銷預算文章與本篇均在可讀 XML 輸出；12/12 已診斷 Google 即時擷取成功並重試受理。公開檔與錯誤狀態迄今未發現修正項目，本次未重複提交。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "正式網址 HTTP 200、canonical、SEO 欄位、Article 日期、可讀全文與 FAQ、5 條相關站內連結、雙向閱讀入口、舊文章日期和公開 Sitemap 已核對。"
     }
   },
   {
@@ -50,7 +105,7 @@
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed",
+    "indexing": "indexed",
     "sources": [
       "https://business.gov.au/planning/business-plans/develop-your-marketing-plan",
       "https://www.bdc.ca/en/articles-tools/marketing-sales-export/marketing/marketing-budget-cut-not-cut",
@@ -113,8 +168,8 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/marketing-budget-test-spend-review/",
     "commit": "20ac8982bf0075a3bafdba22c79f7bd4fc341c3a",
     "indexRequestResultRecordedAt": "2026-12-14T10:12:17+08:00",
-    "indexingCheckedAt": "2026-12-14T10:12:17+08:00",
-    "indexingEvidence": "Search Console 正式網址於申請前顯示「網址不在 Google 服務中」和「Google 無法辨識的網址」。提出唯一一次要求後，Google 顯示「已要求建立索引」，確認加入優先檢索佇列。",
+    "indexingCheckedAt": "2026-12-15T09:01+08:00",
+    "indexingEvidence": "Search Console 正式網址於申請前顯示「網址不在 Google 服務中」和「Google 無法辨識的網址」。提出唯一一次要求後，Google 顯示「已要求建立索引」，確認加入優先檢索佇列。 2026-12-15 重新審查同一網址，Google 顯示「網址在 Google 服務中」及「網頁已編入索引」。索引申請維持 1 次。",
     "sitemap": {
       "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
       "publicStatus": 200,
