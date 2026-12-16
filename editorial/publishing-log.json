@@ -4,10 +4,10 @@
     "topicId": "event-goal",
     "url": "https://anson821012.github.io/anson-portfolio/notes/event-performance-attendance-qualified-followup/",
     "title": "活動成效怎麼看？把到場、有效對話與會後進度分開記",
-    "publication": "pending_deployment",
-    "indexRequest": "pending_deployment",
-    "indexRequestAttempts": 0,
-    "indexing": "unchecked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed",
     "sources": [
       "https://agriculture.canada.ca/en/international-trade/services-agri-food-exporters/trade-show-service/step-step-guide-successful-trade-show-preparation-delivery-and-follow",
       "https://www.trade.gov/feature-article/tips-trade-show-success-part-iii",
@@ -52,10 +52,73 @@
         "cases/content/"
       ],
       "removedFromFeaturedCards": "2026/10/30 綠食飯桌的首頁／成長頁固定卡替換為較新的署名。原文連結仍在公開署名列表及內容案例。",
-      "boundary": "公開證據僅支持活動手記的編輯署名。未把團隊活動的主辦、策劃、攝影或成果歸給蔡鈞佑。同名資料與缺少可核對角色的 YouTube 搜尋結果未採用。"
+      "boundary": "公開證據僅支持活動手記的編輯署名。未把團隊活動的主辦、策劃、攝影或成果歸給蔡鈞佑。同名資料與缺少可核對角色的 YouTube 搜尋結果未採用。",
+      "postDeploySourceStatus": {
+        "status": "ok",
+        "last_success": "2026-12-16T01:10:14.985761+00:00",
+        "last_attempt": "2026-12-16T01:10:14.985761+00:00",
+        "latestBylineDate": "2026-12-15",
+        "newBylineInAutomaticFeed": true
+      },
+      "verifiedLivePages": [
+        "首頁",
+        "growth/",
+        "about/",
+        "profile/",
+        "cases/content/"
+      ]
     },
     "deployment": {
-      "status": "pending"
+      "status": "success",
+      "workflowRunId": 49689971597,
+      "headSha": "fac0874e56791a2a753be0378d084412b1231f06",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/49689971597/attempts/2",
+      "pagesDeployment": "success",
+      "workflowConclusion": "success",
+      "workflowAttempt": 2,
+      "sourceRefresh": {
+        "content": "ok",
+        "search": "ok",
+        "revenue": "ok"
+      },
+      "firstAttempt": {
+        "pagesDeployment": "success",
+        "workflowConclusion": "failure",
+        "sourceRefreshError": "URLError"
+      },
+      "retryDeploymentAt": "2026-12-16T09:10:48+08:00"
+    },
+    "publishedAt": "2026-12-16T09:09:23+08:00",
+    "liveVerifiedAt": "2026-12-16T09:11:06+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/event-performance-attendance-qualified-followup/",
+    "commit": "fac0874e56791a2a753be0378d084412b1231f06",
+    "indexRequestResultRecordedAt": "2026-12-16T09:11:06+08:00",
+    "indexingCheckedAt": "2026-12-16T09:11:06+08:00",
+    "indexingEvidence": "Search Console 顯示正式網址尚未編入索引。提出一次要求後，Google 顯示「已要求建立索引」及已加入優先檢索佇列。",
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 98,
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-16T09:04+08:00",
+      "retryAttempts": 0,
+      "googleEvidence": "Search Console 12/12 的提交仍顯示「無法擷取」及 0 筆。昨日品牌故事文章與本篇均在可讀 XML 輸出；12/12 已診斷 Google 即時擷取成功並重試受理。公開檔與錯誤狀態迄今未發現修正項目，本次未重複提交。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "正式網址 HTTP 200、canonical、SEO 欄位、Article 日期、可讀全文與 FAQ、5 條相關站內連結、雙向閱讀入口、舊文章日期和公開 Sitemap 已核對。另查驗 5 個正式頁的原文連結、公開日期與編輯署名。"
     }
   },
   {
@@ -66,7 +129,7 @@
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed",
+    "indexing": "indexed",
     "sources": [
       "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/business-branding",
       "https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/",
@@ -128,8 +191,8 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/brand-story-real-choice-proof/",
     "commit": "4e6be7e96a9088e26ebc4e3bba2259a7756d4517",
     "indexRequestResultRecordedAt": "2026-12-15T09:07:30+08:00",
-    "indexingCheckedAt": "2026-12-15T09:07:30+08:00",
-    "indexingEvidence": "Search Console 顯示正式網址尚未編入索引，Google 無法辨識此網址。提出一次要求後，出現「已要求建立索引」並顯示加入優先檢索佇列。",
+    "indexingCheckedAt": "2026-12-16T09:04+08:00",
+    "indexingEvidence": "Search Console 顯示正式網址尚未編入索引，Google 無法辨識此網址。提出一次要求後，出現「已要求建立索引」並顯示加入優先檢索佇列。 2026-12-16 重新審查同一網址，Google 顯示「網址在 Google 服務中」及「網頁已編入索引」。索引申請維持 1 次。",
     "sitemap": {
       "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
       "publicStatus": 200,
