@@ -43,6 +43,99 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "event-performance-attendance-qualified-followup",
+    "title": "活動成效怎麼看？把到場、有效對話與會後進度分開記",
+    "category": "活動與企劃",
+    "published": "2026-12-16",
+    "modified": "2026-12-16",
+    "topicId": "event-goal",
+    "aiAssisted": true,
+    "description": "活動成效怎麼評估？用包材體驗會範例，設定到場、有效對話和會後追蹤指標，再用五欄交接表找出下次要調整的地方。",
+    "answer": "先定這場活動希望參與者做哪一件事，再用同一批資料記錄實際到場、符合條件的對話、約好的下一步，以及後來有沒有完成。品牌介紹活動可以看體驗完成情況，合作洽談才需要把有效對話和會後進度列為主要指標。",
+    "sections": [
+      [
+        "先問這場活動希望留下什麼",
+        "散場前，桌上有一疊名片，手機裡有幾張看起來很熱鬧的照片。等到下週有人問「有哪幾位要拿樣品」，大家才發現名片背面只寫了「好像有興趣」。如果下一場還想辦，我會先把希望留下的事寫成現場可以觀察的動作。",
+        "假設一家包材工作室辦小型試用會，想找正在比較出貨包材的店家一起試裝。現場主要目標可以訂為「約定一次試裝」，前面的到場與對話用來找卡點。如果活動的目的是教人辨認材質，我會改看體驗完成與一題實作結果。這兩種活動用不同的成功條件。"
+      ],
+      [
+        "記下有交集的對話，再看誰約好下一步",
+        "先選計數單位。到場可按人，後面的合作進度可按店家。若要算比例，兩邊先用同一種單位。這個虛構案例從頭到尾以不同店家計算，同一間店來兩位也只算一間。",
+        "第一個數字是實際到場。用簽到或現場核對得到的店家總數。第二個數字是有效對話。對方有具體包裝用途和大致更換時間，兩項都有記錄才算。第三個數字是雙方約好的下一步，例如同意先收兩種樣品、約了回覆日期。另開一欄記完成情況，讓收到回覆、試裝結束與正式下單各有位置。"
+      ],
+      [
+        "用兩個分母讀同一張表",
+        "假設有 30 家到場、12 家留下符合定義的對話、6 家約好收樣。有效對話占到場 12 ÷ 30，是 40%。在 12 家有效對話裡，有 6 家約了收樣，下一步約定率是 50%。這些數字都只是練習。",
+        "兩週後若有 3 家回報試裝結果，就記作 3／6。空白欄位要查是還沒輪到、寄出後等回覆，還是交接時漏掉。若到場多而有效對話少，下次先看邀請對象和現場怎麼問。若收樣約得多、約定日期過了卻沒跟進，先修負責人和提醒時間。"
+      ],
+      [
+        "現場只填接手的人會用到的五欄",
+        "每列先留「對象、談到的用途、約好的動作、負責同事、下次日期」。只在對方願意接續時留必要的聯絡方式。沒有下一步的對話，仍能以不含聯絡資料的方式記一條共通疑問，例如尺寸如何挑，留給下次做展示。",
+        "加拿大農業暨農業食品部的參展指南建議事先準備洽談紀錄與會後追蹤方式。美國國際貿易署也提醒展後回覆可延續當天談過的需求。小型活動可以先試一頁共用紀錄，收攤前讓接手的人念一筆，確認他找得到該做的事。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "我會先選一個活動後真的有人能接住的動作。現場如果只排一個人回覆，就把能承接的樣品和期限先問清楚。福韻公開的聖誕活動手記留下可閱讀的活動內容與編輯署名。回顧文章可以成為活動後的閱讀入口。若這場活動還有洽談目標，當天談過的需求和約定需要另一份工作紀錄，接手的同事才查得到。",
+        "你們活動散場時，最容易留在某位同事腦袋裡的是顧客的需求、答應的事，還是下次聯絡的日期？"
+      ]
+    ],
+    "takeaways": [
+      "先依活動目的定義現場要記的動作，並統一計數是以人還是以店家為單位。",
+      "把有效對話、已約定的動作與完成情況都記下來，比例加上分母。",
+      "散場前核對約定、負責人與日期，會後從停住的那一步找下一次要改的地方。"
+    ],
+    "faq": [
+      [
+        "活動 KPI 一定要看成交嗎？",
+        "要看活動目的。體驗教學可看體驗完成或能否做出指定步驟。以合作為目標的活動，可先看符合條件的對話、約定的下一步和在觀察期內完成的動作。"
+      ],
+      [
+        "收到名片就算有效名單嗎？",
+        "依事前定的條件判斷。假設是試裝合作，可以確認用途和更換時間，再另外核對對方是否願意接續。相同店家出現多次時可以合併，保留重要約定。"
+      ],
+      [
+        "活動結案報告什麼時候寫？",
+        "活動後可先保留到場數、有效對話與已約定的動作。等到原訂的回看日，再逐筆核對完成數量。還在進行的列出負責人與下次確認時間。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "加拿大農業暨農業食品部｜參展準備、會後追蹤與成效評估（2026-12-16 查核）",
+        "url": "https://agriculture.canada.ca/en/international-trade/services-agri-food-exporters/trade-show-service/step-step-guide-successful-trade-show-preparation-delivery-and-follow"
+      },
+      {
+        "title": "美國國際貿易署｜參展後如何延續現場洽談（2026-12-16 查核）",
+        "url": "https://www.trade.gov/feature-article/tips-trade-show-success-part-iii"
+      },
+      {
+        "title": "回到主幹｜行銷漏斗的四個階段",
+        "url": "../marketing-funnel-four-stages-guide/"
+      },
+      {
+        "title": "活動回顧｜挑一件事留給下次試",
+        "url": "../event-review-next-small-change/"
+      },
+      {
+        "title": "會前準備｜活動企劃書怎麼寫？",
+        "url": "../event-brief-for-execution/"
+      },
+      {
+        "title": "福韻官網｜聖誕交換禮物活動手記（2026-12-15 發布，編輯蔡鈞佑）",
+        "url": "https://www.fuyunlovemommy.com/blogs/news/2026-christmas-baby-gift-exchange-hankbaby"
+      },
+      {
+        "title": "公開案例｜內容編輯與跨平台整合",
+        "url": "../../cases/content/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "content"
+  },
+  {
     "slug": "brand-story-real-choice-proof",
     "title": "品牌故事怎麼寫？先寫一次真實選擇，再找顧客看得見的證據",
     "category": "品牌行銷",
@@ -887,6 +980,7 @@ export const notes = [
       {title:'Australian Government business.gov.au：Develop your marketing plan（2026-11-16 查核）',url:'https://business.gov.au/planning/business-plans/develop-your-marketing-plan'},
       {title:'下一步：顧客旅程的 5 個欄位',url:'../customer-journey-five-fields-guide/'},
       {title:'下一步：轉換率怎麼定義與計算？',url:'../conversion-rate-definition-calculation-guide/'},
+      {title:'實體活動實作｜到場、有效對話與會後進度',url:'../event-performance-attendance-qualified-followup/'},
       {title:'先讀：行銷策略怎麼做？',url:'../marketing-strategy-seven-steps/'},
       {title:'下一步：內容行銷成效怎麼看？',url:'../content-marketing-performance-four-levels/'},
       {title:'內容整合與影音企劃案例',url:'../../cases/content/'},
@@ -3135,6 +3229,10 @@ export const notes = [
       ]
     ],
     "sources": [
+      {
+        "title": "活動成效實作｜從到場記到會後進度",
+        "url": "../event-performance-attendance-qualified-followup/"
+      },
       {
         "title": "Anson 待辦事項：公開的回看視角、截止資訊與功能範圍（2026-10-03 查核）",
         "url": "../../cases/tasks/"

@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-16",
+    "topicId": "event-goal",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/event-performance-attendance-qualified-followup/",
+    "title": "活動成效怎麼看？把到場、有效對話與會後進度分開記",
+    "publication": "pending_deployment",
+    "indexRequest": "pending_deployment",
+    "indexRequestAttempts": 0,
+    "indexing": "unchecked",
+    "sources": [
+      "https://agriculture.canada.ca/en/international-trade/services-agri-food-exporters/trade-show-service/step-step-guide-successful-trade-show-preparation-delivery-and-follow",
+      "https://www.trade.gov/feature-article/tips-trade-show-success-part-iii",
+      "https://www.fuyunlovemommy.com/blogs/news/2026-christmas-baby-gift-exchange-hankbaby",
+      "https://anson821012.github.io/anson-portfolio/cases/content/"
+    ],
+    "sourcesCheckedAt": "2026-12-16",
+    "aiAssisted": true,
+    "editorialNotes": "原創虛構包材試用會以同一批店家為單位，說明到場、有效對話、約定與會後完成的分母及交接欄位。福韻手記僅作公開內容編輯與會後素材案例，未採用活動轉換數字。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-16",
+      "classification": "需求假設",
+      "period": "2026-09-15 至 2026-12-13",
+      "clicks": 16,
+      "impressions": 1008,
+      "visibleQueriesReviewed": 38,
+      "finding": "活動回顧查詢有 3 次曝光、0 次點擊。可見查詢沒有活動成效、活動 KPI、展會名單或會後追蹤。全站 72 篇筆記中已有活動企劃、資料備援和回顧會議；本篇處理如何定義、記錄與解讀活動數據和會後進度。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-16",
+      "found": "福韻官網文章〈寶寶在看禮物，媽咪在看寶寶｜福韻月子餐的聖誕交換禮物〉發布日期為 2026-12-15，正文署名為「福韻活動手記 2026.12.09 高雄楠梓 編輯/蔡鈞佑」。活動手記中的 12/09 為活動日期。六個分類的公開署名與網站上次成功快照比對，此篇網址為新增。",
+      "newEvidence": [
+        {
+          "source": "https://www.fuyunlovemommy.com/blogs/news/2026-christmas-baby-gift-exchange-hankbaby",
+          "published": "2026-12-15",
+          "eventDate": "2026-12-09",
+          "role": "內容編輯",
+          "credit": "福韻活動手記 2026.12.09 高雄楠梓 編輯/蔡鈞佑"
+        }
+      ],
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news/2026-christmas-baby-gift-exchange-hankbaby",
+        "https://podcasts.apple.com/tw/podcast/ep09-%E6%8A%B1%E5%AF%B6%E5%AF%B6%E6%8A%B1%E5%88%B0%E8%85%B0%E7%97%9B-%E6%89%8B%E9%BA%BB-%E5%AA%BD%E5%AA%BD%E6%89%8B-%E8%85%95%E9%9A%A7%E9%81%93%E8%88%87%E5%AD%A9%E5%AD%90-o-%E5%9E%8B%E8%85%BF%E4%B8%80%E6%AC%A1%E8%81%8A-ft-%E6%95%8F%E7%9B%9B%E7%B6%9C%E5%90%88%E9%86%AB%E9%99%A2-%E6%9E%97%E6%AE%BF%E9%96%94%E9%86%AB%E5%B8%AB/id1889491730?i=1000805003097",
+        "https://lnkd.in/p/grUEKaKC",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [
+        "首頁",
+        "growth/",
+        "about/",
+        "profile/",
+        "cases/content/"
+      ],
+      "removedFromFeaturedCards": "2026/10/30 綠食飯桌的首頁／成長頁固定卡替換為較新的署名。原文連結仍在公開署名列表及內容案例。",
+      "boundary": "公開證據僅支持活動手記的編輯署名。未把團隊活動的主辦、策劃、攝影或成果歸給蔡鈞佑。同名資料與缺少可核對角色的 YouTube 搜尋結果未採用。"
+    },
+    "deployment": {
+      "status": "pending"
+    }
+  },
+  {
     "date": "2026-12-15",
     "topicId": "brand-story-real-choice-proof",
     "url": "https://anson821012.github.io/anson-portfolio/notes/brand-story-real-choice-proof/",

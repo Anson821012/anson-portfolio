@@ -621,11 +621,21 @@
   {
     "id": "event-goal",
     "pillar": "活動與企劃",
-    "title": "活動很熱鬧，結束後品牌留下了什麼？",
-    "angle": "事前目標、現場資訊與後續回顧",
+    "title": "活動成效怎麼看？把到場、有效對話與會後進度分開記",
+    "angle": "用同一批活動紀錄核對到場、有效對話、約定與實際完成的下一步",
     "service": "brand-marketing",
     "case": "content",
-    "status": "planned"
+    "status": "published",
+    "priority": "search-long-tail",
+    "published": "2026-12-16",
+    "slug": "event-performance-attendance-qualified-followup",
+    "targetQueries": [
+      "活動成效",
+      "活動成效評估",
+      "活動 KPI",
+      "有效名單",
+      "會後追蹤"
+    ]
   },
   {
     "id": "event-brief",

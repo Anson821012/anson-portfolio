@@ -3,6 +3,7 @@ export const identityName = '蔡鈞佑 Anson Tsai';
 export const identityDescription = '蔡鈞佑 Anson Tsai 是麻煩整理所的 AI 與品牌營運整合者，協助中小企業從品牌行銷、SOP、資料與工作流程出發，規劃適合日常使用的 AI 轉型與數位工具。';
 export const blogTitle = '蔡鈞佑 Anson Tsai 的 AI 轉型與品牌整理筆記';
 export const pageFields = {
+  "notes/event-performance-attendance-qualified-followup/": {"seoTitle": "活動成效怎麼評估？到場、有效名單與會後追蹤範例｜蔡鈞佑 Anson Tsai", "description": "活動成效怎麼評估？用包材體驗會範例，設定到場、有效對話和會後追蹤指標，再用五欄交接表找出下次要調整的地方。", "tags": ["活動成效", "活動成效評估", "活動 KPI", "有效名單", "會後追蹤"]},
   "notes/brand-story-real-choice-proof/": {"seoTitle": "品牌故事怎麼寫？4 格寫作模板與品牌故事範例｜蔡鈞佑 Anson Tsai", "description": "品牌故事怎麼寫？用修鞋店範例完成一段品牌故事，整理原本的問題、做過的選擇、顧客看見的改變與證據，附官網短版與發布前檢查。", "tags": ["品牌故事", "品牌故事怎麼寫", "品牌故事範例", "品牌故事模板", "品牌文案"]},
   "notes/marketing-budget-test-spend-review/": {"seoTitle": "行銷預算怎麼分配？小型試跑與追加預算範例｜蔡鈞佑 Anson Tsai", "description": "中小企業怎麼分配行銷預算？用陶藝工作室的假設範例分開準備費、試跑費和保留預算，附詢問成本、預約成本與三種追加判斷。", "tags": ["行銷預算", "行銷預算分配", "行銷預算範例", "中小企業行銷", "行銷試跑"]},
   "notes/promotion-copywriting-offer-conditions-redemption/": {"seoTitle": "促銷文案怎麼寫？優惠條件、兌換方式與範例｜蔡鈞佑 Anson Tsai", "description": "促銷文案怎麼寫？用文具店範例整理優惠品項、適用條件、日期和兌換方式，再用三個情境檢查貼文、活動頁與門市能否接上。", "tags": ["促銷文案", "促銷文案範例", "優惠條件", "優惠兌換方式", "活動文案"]},
@@ -87,7 +88,7 @@ export const pageFields = {
   'cases/tasks/': {tags:['待辦管理','工作追蹤','操作工具','流程整理']},
   'cases/life/': {tags:['生活紀錄','個人網站','情感設計','使用者體驗']},
   'cases/quiz/': {tags:['互動問卷','品牌體驗','顧客溝通','內容設計']},
-  'cases/content/': {tags:['內容行銷','YouTube 企劃','品牌整合','福韻']},
+  'cases/content/': {description:'蔡鈞佑 Anson Tsai 的福韻官網編輯署名、聖誕活動手記與《女人不簡單》頻道企劃公開參與資料，附來源與角色範圍。',tags:['內容行銷','YouTube 企劃','活動內容編輯','福韻']},
   'cases/nutrition-care/': {seoTitle:'福韻每日飲食照護：AI 草稿與人工覆核案例｜蔡鈞佑 Anson Tsai', description:'蔡鈞佑 Anson Tsai 如何把顧客記餐、AI 候選草稿、資料告知與人工發布整理成可覆核的每日飲食照護流程。', tags:['每日飲食照護','AI 人工覆核','顧客體驗','資料告知']},
   'cases/team-intranet/': {seoTitle:'福韻團隊內網：員工入口、SOP 與權限設計｜蔡鈞佑 Anson Tsai', description:'從公告、新人導引、SOP、表單到角色權限，了解蔡鈞佑 Anson Tsai 如何整理福韻團隊內網與交接流程。', tags:['員工內網','公司 SOP','新人交接','權限設計']},
   'cases/line-cs-pilot/': {seoTitle:'福韻 LINE 客服知識審核台：人工核實再收錄｜蔡鈞佑 Anson Tsai', description:'把待確認問題、品牌核實答案與核准收錄分開，讓 AI 建議不會直接變成正式客服知識。', tags:['LINE 客服','客服知識庫','AI 人工審核','流程設計']},
