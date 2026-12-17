@@ -7,7 +7,7 @@
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed",
+    "indexing": "indexed",
     "sources": [
       "https://agriculture.canada.ca/en/international-trade/services-agri-food-exporters/trade-show-service/step-step-guide-successful-trade-show-preparation-delivery-and-follow",
       "https://www.trade.gov/feature-article/tips-trade-show-success-part-iii",
@@ -93,8 +93,8 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/event-performance-attendance-qualified-followup/",
     "commit": "fac0874e56791a2a753be0378d084412b1231f06",
     "indexRequestResultRecordedAt": "2026-12-16T09:11:06+08:00",
-    "indexingCheckedAt": "2026-12-16T09:11:06+08:00",
-    "indexingEvidence": "Search Console 顯示正式網址尚未編入索引。提出一次要求後，Google 顯示「已要求建立索引」及已加入優先檢索佇列。",
+    "indexingCheckedAt": "2026-12-17T11:12:37+08:00",
+    "indexingEvidence": "Search Console 顯示正式網址尚未編入索引。提出一次要求後，Google 顯示「已要求建立索引」及已加入優先檢索佇列。 2026-12-17 重新審查同一網址，Google 顯示「網址在 Google 服務中」及「網頁已編入索引」。索引申請維持 1 次。",
     "sitemap": {
       "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
       "publicStatus": 200,
@@ -102,9 +102,9 @@
       "containsArticle": true,
       "urlCount": 98,
       "googleStatus": "could_not_fetch",
-      "googleCheckedAt": "2026-12-16T09:04+08:00",
+      "googleCheckedAt": "2026-12-17T11:12:37+08:00",
       "retryAttempts": 0,
-      "googleEvidence": "Search Console 12/12 的提交仍顯示「無法擷取」及 0 筆。昨日品牌故事文章與本篇均在可讀 XML 輸出；12/12 已診斷 Google 即時擷取成功並重試受理。公開檔與錯誤狀態迄今未發現修正項目，本次未重複提交。"
+      "googleEvidence": "Search Console 12/12 的提交仍顯示「無法擷取」及 0 筆。昨日品牌故事文章與本篇均在可讀 XML 輸出；12/12 已診斷 Google 即時擷取成功並重試受理。公開檔與錯誤狀態迄今未發現修正項目，本次未重複提交。 2026-12-17 再查報表，仍顯示 12/12 提交無法擷取、0 筆。公開 XML 回應 200、含本篇與 98 筆網址，未重新提交。"
     },
     "validation": {
       "pythonTests": "19 passed",
