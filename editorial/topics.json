@@ -1,5 +1,24 @@
 [
   {
+    "id": "advertising-metrics-ctr-cpc-cpa-roas",
+    "pillar": "漏斗、數據與成效",
+    "title": "CTR、CPC、CPA、ROAS 是什麼？用兩組數字看懂廣告成效",
+    "angle": "用兩組同口徑的假設廣告算四項指標，從低 CPC 但高購買 CPA 判斷要查的步驟。",
+    "service": "brand-marketing",
+    "case": "quiz",
+    "status": "published",
+    "priority": "search-long-tail",
+    "published": "2026-12-25",
+    "slug": "advertising-metrics-ctr-cpc-cpa-roas",
+    "targetQueries": [
+      "CTR 是什麼",
+      "CPC 怎麼算",
+      "CPA 廣告",
+      "ROAS 公式",
+      "廣告成效指標"
+    ]
+  },
+  {
     "id": "brand-story-real-choice-proof",
     "pillar": "品牌與目標客群",
     "title": "品牌故事怎麼寫？先寫一次真實選擇，再找顧客看得見的證據",

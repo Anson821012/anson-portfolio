@@ -43,6 +43,102 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "advertising-metrics-ctr-cpc-cpa-roas",
+    "title": "CTR、CPC、CPA、ROAS 是什麼？用兩組數字看懂廣告成效",
+    "category": "SEO、網站與流量",
+    "published": "2026-12-25",
+    "modified": "2026-12-25",
+    "topicId": "advertising-metrics-ctr-cpc-cpa-roas",
+    "aiAssisted": true,
+    "description": "用兩組假設廣告算出 CTR、CPC、CPA 與 ROAS，看看點擊便宜時為什麼訂單仍可能更貴。附公式、轉換口徑與報表核對順序。",
+    "answer": "CTR 是點擊除以曝光，CPC 是廣告費除以點擊，CPA 是廣告費除以指定動作次數，ROAS 是歸因給廣告的轉換價值除以廣告費。前兩個幫你理解人怎麼點進來，後兩個要先確認你算的是購買、詢問，還是其他動作。",
+    "sections": [
+      [
+        "點擊比較便宜，怎麼反而每張訂單更貴？",
+        "假設一家文具店投放兩組桌面收納盒廣告。A 組的點擊比較多，每次又少花 4 元。照報表的前半截，A 組看起來很省。但店家這次想要的是訂單。往後多看兩欄，B 組反而用較少的廣告費帶來較多筆被歸到廣告的購買。",
+        "我會先請大家用同一個範圍算一次。兩組都取同一個期間、同樣的廣告管道，用完成購買來計算 CPA。這樣四個數字才有辦法放在一起看。"
+      ],
+      [
+        "四個縮寫各在算什麼？",
+        "CTR（點閱率）＝點擊次數 ÷ 曝光次數 × 100%。每 100 次曝光平均帶來幾次點擊。曝光按次數記，同一個人看到兩次可以算兩次。",
+        "CPC（平均每次點擊成本）＝廣告費 ÷ 點擊次數。看平均花多少錢買到一次點擊。",
+        "CPA（平均每次動作成本）＝廣告費 ÷ 指定動作次數。購買、表單送出或有效詢問都可各自計算。報表上寫「購買 CPA」或「有效詢問 CPA」，接手的人才知道分母。",
+        "ROAS（廣告投資報酬率）＝歸因給廣告的轉換價值 ÷ 廣告費。若轉換價值採訂單金額，ROAS 3 倍就是每花 1 元廣告費，報表歸入 3 元訂單金額。要算賺多少，還要另外核對退貨、成本、運費及其他費用。Google Ads 官方公式查核日期為 2026 年 12 月 25 日。"
+      ],
+      [
+        "把兩組廣告算一遍",
+        "A 組曝光 10,000 次、點擊 400 次、廣告費 3,200 元、購買 8 筆、歸因訂單金額 12,000 元。CTR 4%、CPC 8 元、購買 CPA 400 元、ROAS 3.75 倍。",
+        "B 組曝光 10,000 次、點擊 260 次、廣告費 3,120 元、購買 13 筆、歸因訂單金額 19,500 元。CTR 2.6%、CPC 12 元、購買 CPA 240 元、ROAS 6.25 倍。換算後，每 100 次點擊約有 5 次購買，A 組約有 2 次。數字為假設練習。",
+        "如果兩組的購買都核對得上，我會先看 A 組點進來的人在找什麼。廣告講的是收納靈感，點入後卻直接要求選尺寸和下單，兩邊可能接不順。也可以查手機上是否容易找到尺寸與運費。先挑一處查，下輪才知道要改哪裡。"
+      ],
+      [
+        "拿自己的報表練一次",
+        "把日期、活動和轉換動作寫在報表頂端。下方記曝光、點擊、花費、指定動作次數和轉換價值。然後挑一筆測試訂單，看一次付款是否只記一次。兩個平台若都認領同一筆訂單，回到訂單編號核對，再算實際總額。",
+        "若剛上線，買家還在考慮，先在表上註明結果未到觀察期。一次比較只用相同的轉換動作與歸因設定。對沒有金額可核對的詢問，先留下有效詢問數與成本，ROAS 可留空。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "我會先問這週想修的是進站前，還是進站後。要測廣告說法，CTR 能提示我哪一句比較有人願意點。要找買家，我會先看購買 CPA 和訂單，再回頭看掉在哪一步。公開的品牌問卷案例可以用來練習定義動作，填完問卷和送出合作詢問，各有自己的完成方式。",
+        "下次看到一欄寫「轉換」，你會先請同事打開報表，還是先請他告訴你那一格到底算了什麼？"
+      ]
+    ],
+    "takeaways": [
+      "比較前先對齊期間、轉換動作與歸因口徑。",
+      "CTR 和 CPC 幫你看點擊，CPA 和 ROAS 要回到事件與訂單確認。",
+      "有成本但沒有轉換時，記下花費與 0 筆，CPA 留空。"
+    ],
+    "faq": [
+      [
+        "CTR 高就代表廣告成效好嗎？",
+        "它表示每次曝光帶來的點擊比例較高。若目標是購買，再核對購買數與購買 CPA。"
+      ],
+      [
+        "CPA 和 CPC 差在哪？",
+        "CPC 的分母是點擊，CPA 的分母是指定動作。若動作定義為成功付款，就是每筆購買平均花多少廣告費。"
+      ],
+      [
+        "ROAS 3 倍就是賺 3 倍嗎？",
+        "若你以訂單金額作為轉換價值，3 倍表示每 1 元廣告費對應 3 元歸因訂單金額。實際損益還要看商品成本、履約、退貨與其他費用。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Google Ads 說明｜搜尋廣告的曝光、點閱率與平均點擊費用（2026-12-25 查核）",
+        "url": "https://support.google.com/google-ads/answer/9451527?hl=zh-TW_tw"
+      },
+      {
+        "title": "Google Ads 說明｜單次操作成本的公式（2026-12-25 查核）",
+        "url": "https://support.google.com/google-ads/answer/13278730?hl=zh-Hant"
+      },
+      {
+        "title": "Google Ads 說明｜ROAS 的公式與轉換價值（2026-12-25 查核）",
+        "url": "https://support.google.com/google-ads/answer/6268637?hl=zh-Hant"
+      },
+      {
+        "title": "回到主幹｜Google Ads 搜尋廣告新手指南",
+        "url": "../google-ads-search-advertising-beginner-guide/"
+      },
+      {
+        "title": "先定義動作｜轉換率怎麼算？",
+        "url": "../conversion-rate-definition-calculation-guide/"
+      },
+      {
+        "title": "找進站後的卡點｜到達網頁檢查",
+        "url": "../landing-page-ad-click-seven-checkpoints/"
+      },
+      {
+        "title": "公開案例｜品牌問卷與需求路由",
+        "url": "../../cases/quiz/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "quiz"
+  },
+  {
     "slug": "event-performance-attendance-qualified-followup",
     "title": "活動成效怎麼看？把到場、有效對話與會後進度分開記",
     "category": "活動與企劃",
@@ -1367,6 +1463,7 @@ export const notes = [
       ['沒有網站可以投搜尋廣告嗎？','部分活動可能有不同承接方式，但若要讓使用者完整理解產品、條件並追蹤網站行動，仍建議先準備可公開、可讀、可操作的到達網頁。實際可用活動類型與資格應以當日 Google Ads 介面及官方文件為準。']
     ],
     sources:[
+      {title:'廣告成效實作｜CTR、CPC、CPA、ROAS 公式與範例',url:'../advertising-metrics-ctr-cpc-cpa-roas/'},
       {title:'Google Ads：定義（2026-11-08 查核）',url:'https://support.google.com/google-ads/answer/6319?hl=zh-Hant'},
       {title:'Google Ads：關於廣告評級（2026-11-08 查核）',url:'https://support.google.com/google-ads/answer/1722122?hl=zh-Hant'},
       {title:'Google Ads 政策：到達網頁規定（2026-11-08 查核）',url:'https://support.google.com/adspolicy/answer/6368661?hl=zh-Hant'},

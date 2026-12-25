@@ -3,6 +3,7 @@ export const identityName = '蔡鈞佑 Anson Tsai';
 export const identityDescription = '蔡鈞佑 Anson Tsai 是麻煩整理所的 AI 與品牌營運整合者，協助中小企業從品牌行銷、SOP、資料與工作流程出發，規劃適合日常使用的 AI 轉型與數位工具。';
 export const blogTitle = '蔡鈞佑 Anson Tsai 的 AI 轉型與品牌整理筆記';
 export const pageFields = {
+  "notes/advertising-metrics-ctr-cpc-cpa-roas/": {"seoTitle": "CTR、CPC、CPA、ROAS 是什麼？廣告指標公式與範例｜蔡鈞佑 Anson Tsai", "description": "用兩組假設廣告算出 CTR、CPC、CPA 與 ROAS，看看點擊便宜時為什麼訂單仍可能更貴。附公式、轉換口徑與報表核對順序。", "tags": ["CTR", "CPC", "CPA", "ROAS", "廣告成效", "廣告指標"]},
   "notes/event-performance-attendance-qualified-followup/": {"seoTitle": "活動成效怎麼評估？到場、有效名單與會後追蹤範例｜蔡鈞佑 Anson Tsai", "description": "活動成效怎麼評估？用包材體驗會範例，設定到場、有效對話和會後追蹤指標，再用五欄交接表找出下次要調整的地方。", "tags": ["活動成效", "活動成效評估", "活動 KPI", "有效名單", "會後追蹤"]},
   "notes/brand-story-real-choice-proof/": {"seoTitle": "品牌故事怎麼寫？4 格寫作模板與品牌故事範例｜蔡鈞佑 Anson Tsai", "description": "品牌故事怎麼寫？用修鞋店範例完成一段品牌故事，整理原本的問題、做過的選擇、顧客看見的改變與證據，附官網短版與發布前檢查。", "tags": ["品牌故事", "品牌故事怎麼寫", "品牌故事範例", "品牌故事模板", "品牌文案"]},
   "notes/marketing-budget-test-spend-review/": {"seoTitle": "行銷預算怎麼分配？小型試跑與追加預算範例｜蔡鈞佑 Anson Tsai", "description": "中小企業怎麼分配行銷預算？用陶藝工作室的假設範例分開準備費、試跑費和保留預算，附詢問成本、預約成本與三種追加判斷。", "tags": ["行銷預算", "行銷預算分配", "行銷預算範例", "中小企業行銷", "行銷試跑"]},

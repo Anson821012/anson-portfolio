@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-25",
+    "topicId": "advertising-metrics-ctr-cpc-cpa-roas",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/advertising-metrics-ctr-cpc-cpa-roas/",
+    "title": "CTR、CPC、CPA、ROAS 是什麼？用兩組數字看懂廣告成效",
+    "publication": "pending_deployment",
+    "indexRequest": "not_attempted",
+    "indexRequestAttempts": 0,
+    "indexing": "not_checked",
+    "sources": [
+      "https://support.google.com/google-ads/answer/9451527?hl=zh-TW_tw",
+      "https://support.google.com/google-ads/answer/13278730?hl=zh-Hant",
+      "https://support.google.com/google-ads/answer/6268637?hl=zh-Hant"
+    ],
+    "sourcesCheckedAt": "2026-12-25",
+    "aiAssisted": true,
+    "editorialNotes": "文具電商假設案例對齊期間與付款事件，分辨低點擊成本與購買成本。問卷作為事件定義的練習來源。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-25",
+      "classification": "需求假設",
+      "period": "2026-09-24 至 2026-12-23",
+      "searchType": "網頁（文字）",
+      "clicks": 14,
+      "impressions": 1130,
+      "ctr": 0.012,
+      "averagePosition": 21.1,
+      "visibleQueriesReviewed": 45,
+      "finding": "可見查詢無廣告或四個縮寫。台灣公開搜尋呈現公式與範例意圖，無查證搜尋量。站內有搜尋廣告入門、轉換率、到達網頁與預算文章，沒有同組樣本合算並解讀四項指標的獨立頁。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-25",
+      "found": "福韻 2026-12-17 文章公開列蔡鈞佑為編輯，正式站首頁、growth 與公開資料已自動收錄。節目官方 RSS 最新可核對為既有 EP09。LinkedIn 讀到既有專業貼文。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news/postpartum-soup-with-home-meals",
+        "https://anchor.fm/s/110cac4c8/podcast/rss",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [],
+      "boundary": "其他同名或沒有可查角色的結果未採用。"
+    }
+  },
+  {
     "date": "2026-12-16",
     "topicId": "event-goal",
     "url": "https://anson821012.github.io/anson-portfolio/notes/event-performance-attendance-qualified-followup/",
