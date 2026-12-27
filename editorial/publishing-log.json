@@ -4,10 +4,10 @@
     "topicId": "marketing-portfolio-one-page-case-template",
     "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-portfolio-one-page-case-template/",
     "title": "行銷作品集怎麼做？用一頁案例說清楚你做了什麼",
-    "publication": "pending_deployment",
-    "indexRequest": "not_attempted",
-    "indexRequestAttempts": 0,
-    "indexing": "not_checked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed_at_inspection",
     "sources": [
       "https://careercenter.ucdavis.edu/resumes-and-materials/portfolios",
       "https://career.uga.edu/portfolios"
@@ -32,7 +32,59 @@
         "https://anson821012.github.io/anson-portfolio/data/content.json"
       ],
       "updatedPages": [],
-      "boundary": "研究中無法以作品或帳號確認的同名結果未採用。資料同步仍保留上次成功快照。"
+      "boundary": "研究中無法以作品或帳號確認的同名結果未採用。資料同步仍保留上次成功快照。",
+      "postDeploySourceStatus": {
+        "status": "error",
+        "last_attempt": "2026-12-27T15:01:51.968565+00:00",
+        "last_success": "2026-12-22T21:59:10.822635+00:00"
+      }
+    },
+    "indexRequestResultRecordedAt": "2026-12-28T02:38:00+08:00",
+    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪一次要求後，畫面顯示「已要求建立索引」及已加入優先檢索佇列。實際收錄仍待確認。",
+    "publishedAt": "2026-12-27T23:02:31+08:00",
+    "liveVerifiedAt": "2026-12-28T02:38:00+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/marketing-portfolio-one-page-case-template/",
+    "commit": "9fe8d89fa6f18736e0c54dcfce01b8d8015e61ab",
+    "deployment": {
+      "status": "success",
+      "workflowRunId": 52126877769,
+      "headSha": "9fe8d89fa6f18736e0c54dcfce01b8d8015e61ab",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/52126877769",
+      "pagesDeployment": "success",
+      "workflowConclusion": "failure",
+      "workflowAttempt": 1,
+      "sourceRefresh": {
+        "content": "error",
+        "search": "ok",
+        "revenue": "ok"
+      }
+    },
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 100,
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-28T02:38:00+08:00",
+      "retryAttempts": 1,
+      "googleSubmission": "accepted",
+      "googleReportSubmissionDate": "2026-12-27",
+      "googleEvidence": "公開 XML 可讀，含新文及 12/25 文章。Search Console 原 12/12 項目顯示無法擷取。本輪從正確資源提交 sitemap.xml 一次，顯示「已成功提交 Sitemap」。關閉提示後報表仍顯示 12/27 送出、無法擷取及 0 筆。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "正式頁面及入口為 HTTP 200。Canonical、robots、可見全文、FAQ、發布與修改日期、首頁與筆記入口、行銷企劃書雙向連結和 Sitemap 均已核對。"
     }
   },
   {
@@ -41,9 +93,9 @@
     "url": "https://anson821012.github.io/anson-portfolio/notes/advertising-metrics-ctr-cpc-cpa-roas/",
     "title": "CTR、CPC、CPA、ROAS 是什麼？用兩組數字看懂廣告成效",
     "publication": "published",
-    "indexRequest": "pending_browser_unavailable",
-    "indexRequestAttempts": 0,
-    "indexing": "not_checked",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed_at_inspection",
     "sources": [
       "https://support.google.com/google-ads/answer/9451527?hl=zh-TW_tw",
       "https://support.google.com/google-ads/answer/13278730?hl=zh-Hant",
@@ -87,8 +139,8 @@
     "liveVerifiedAt": "2026-12-27T09:28:00+08:00",
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/advertising-metrics-ctr-cpc-cpa-roas/",
     "commit": "8855fd9d111f66cc43218cc09c37554ae1b726c5",
-    "indexRequestResultRecordedAt": "2026-12-27T09:28:00+08:00",
-    "indexingEvidence": "搜尋主控台瀏覽器連線無法使用，這篇文章的索引狀態尚待查證，本輪未送出索引請求。",
+    "indexRequestResultRecordedAt": "2026-12-28T02:38:00+08:00",
+    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪一次要求後，畫面顯示「已要求建立索引」及已加入優先檢索佇列。實際收錄仍待確認。",
     "deployment": {
       "status": "success",
       "workflowRunId": 51806280563,
