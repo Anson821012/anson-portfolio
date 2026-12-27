@@ -4,8 +4,8 @@
     "topicId": "advertising-metrics-ctr-cpc-cpa-roas",
     "url": "https://anson821012.github.io/anson-portfolio/notes/advertising-metrics-ctr-cpc-cpa-roas/",
     "title": "CTR、CPC、CPA、ROAS 是什麼？用兩組數字看懂廣告成效",
-    "publication": "pending_deployment",
-    "indexRequest": "not_attempted",
+    "publication": "published",
+    "indexRequest": "pending_browser_unavailable",
     "indexRequestAttempts": 0,
     "indexing": "not_checked",
     "sources": [
@@ -37,7 +37,61 @@
         "https://anson821012.github.io/anson-portfolio/data/content.json"
       ],
       "updatedPages": [],
-      "boundary": "其他同名或沒有可查角色的結果未採用。"
+      "boundary": "其他同名或沒有可查角色的結果未採用。",
+      "postDeploySourceStatus": {
+        "status": "error",
+        "last_success": "2026-12-22T21:59:10.822635+00:00",
+        "last_attempt": "2026-12-27T00:51:24.584444+00:00",
+        "checkedAt": "2026-12-27T09:28:00+08:00",
+        "diagnosis": "福韻單一公開文章回應超過讀取大小上限。正式站仍保留前次成功快照，含 12/17 公開編輯署名。未重試部署。",
+        "diagnosticUrl": "https://www.fuyunlovemommy.com/blogs/%E5%9D%90%E6%9C%88%E5%AD%90qa/why-postpartum-rest-matters"
+      }
+    },
+    "publishedAt": "2026-12-25T23:22:04+08:00",
+    "liveVerifiedAt": "2026-12-27T09:28:00+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/advertising-metrics-ctr-cpc-cpa-roas/",
+    "commit": "8855fd9d111f66cc43218cc09c37554ae1b726c5",
+    "indexRequestResultRecordedAt": "2026-12-27T09:28:00+08:00",
+    "indexingEvidence": "搜尋主控台瀏覽器連線無法使用，這篇文章的索引狀態尚待查證，本輪未送出索引請求。",
+    "deployment": {
+      "status": "success",
+      "workflowRunId": 51806280563,
+      "headSha": "8855fd9d111f66cc43218cc09c37554ae1b726c5",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/51806280563",
+      "pagesDeployment": "success",
+      "workflowConclusion": "failure",
+      "workflowAttempt": 1,
+      "sourceRefresh": {
+        "content": "error",
+        "search": "ok",
+        "revenue": "ok"
+      }
+    },
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 99,
+      "publicCheckedAt": "2026-12-27T09:28:00+08:00",
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-25",
+      "retryAttempts": 0,
+      "googleEvidence": "先前於 2026-12-25 核對 Google Search Console，12/12 的 Sitemap 項目顯示「無法擷取」。本輪重新讀取公開 XML 並確認包含文章。Google 的報表本輪無法重查，未重送。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "正式網址與首頁、筆記首頁及 XML 重新核對；發布時已核對 canonical、robots、可讀本文、三則 FAQ 及相關站內入口。"
     }
   },
   {
