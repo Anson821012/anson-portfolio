@@ -43,6 +43,93 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "marketing-portfolio-one-page-case-template",
+    "title": "行銷作品集怎麼做？用一頁案例說清楚你做了什麼",
+    "category": "行銷職涯",
+    "published": "2026-12-27",
+    "modified": "2026-12-27",
+    "topicId": "marketing-portfolio-one-page-case-template",
+    "aiAssisted": true,
+    "description": "行銷作品集怎麼寫？用一頁案例模板整理情境、分工、決定、作品證據與結果，附轉職練習、無成效數字的寫法與公開案例。",
+    "answer": "先挑一件和目標職缺有關的工作，整理成一頁。寫清楚當時要解決什麼、你負責哪一段、做了哪個決定，放上一份可查看的交付物，再註明實際結果或驗證到哪裡。沒有正式專案也能用自己的實作練習，標出資料來源與完成範圍。",
+    "sections": [
+      [
+        "先用要找的工作挑作品",
+        "如果你要應徵內容企劃，手上剛好有十張活動照片、一份排程表和一篇改過三次的文案，我會先挑後面兩件。照片可以說明活動長什麼樣，排程表和前後兩版文案比較能說明你怎麼安排內容、為什麼改。",
+        "從職缺挑一項你能示範的工作。寫文章，可以放標題取捨、完稿與公開連結。做活動，可以放一段動線或報名流程的調整。首頁先放兩三件最貼近角色的案例，每一件講一個決定，讀者就知道該從哪裡看。",
+        "UC Davis 職涯中心建議挑與讀者需求相關的樣本，團隊合作也要列出其他人的貢獻。喬治亞大學職涯中心把課堂專案和個人作品都列入可用材料。先挑一件你能把過程說清楚的事，會比較好起步。"
+      ],
+      [
+        "一頁案例有五個位置",
+        "① 情境。當時是誰需要做什麼？用一兩句交代目標和限制。② 分工。寫自己具體完成的事，也把拍攝、設計、審核或共同企劃的夥伴列清楚。③ 取捨。挑一個有影響的選擇，補上你當時為什麼這樣做。",
+        "④ 證據。放一份最容易讀懂的東西，例如前後稿、發表連結，或有標註的流程圖。⑤ 結果與下一步。已上線、完成試讀、有資料待確認，都可以寫。若列數字，附期間、定義、比較基準與你能確認的貢獻。沒有成效資料，就寫能核對的交付、檢查範圍和接下來怎麼驗證。",
+        "可以直接填這一行。當時＿＿需要＿＿，我負責＿＿。我選擇＿＿，是因為＿＿。可看＿＿。目前驗證到＿＿，如果繼續做，我會查＿＿。"
+      ],
+      [
+        "轉職或沒做過正式專案，先交一件做完的小事",
+        "以假想的社區修繕工作坊為例，挑戰是讓第一次報名的人知道能帶什麼來修。你可以把自己寫的初稿和改稿並排。初稿只講「歡迎帶物品來」，改稿補上可受理的小物、每人件數和報名確認方式，再把這三處用箭頭標出。範例條件由你訂定，頁首寫明「自主練習，未上線」。",
+        "想增加一點證據，可以請一位朋友看成品，讓他指出可帶的物品和下一步怎麼報名。真的做完後，留下測試題目與改稿紀錄，清楚寫出只有一位試讀者。這能示範你怎麼找出看不懂的地方。"
+      ],
+      [
+        "團隊合作和保密作品，要先寫清楚能公開的範圍",
+        "福韻的公開跨平台內容案例就可以拿來對照。以《女人不簡單》EP09 為例，公開製作名單列我為頻道企劃，品牌行銷規劃與徐彥戎共同署名，攝影、剪輯和錄音另列製作團隊。放上公開來源，讀者可以查到每個角色，也知道我能回答這案子的哪一段。",
+        "有些專案只有公司內部能看。可以問清楚哪些成品和流程可公開，再用自己重畫、可公開的示意圖說明判斷。若拿不到公開同意，就換成一件自主練習。內部簡報上的客戶名字、聯絡資料和未公開數字不必為了作品集搬出來。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "我會請一位不熟專案的朋友看第一頁，再讓他用自己的話回答：「你在這案子裡做了什麼？我在哪裡看得出來？」如果對方只記得品牌很大、海報很好看，我會把分工挪到作品旁，補一張看得出取捨的前後稿。能讓人問出一個關於做法的問題，這頁就有方向了。",
+        "如果現在只能選一件作品，你想讓看作品的人問你哪個決定？"
+      ]
+    ],
+    "takeaways": [
+      "依照目標工作挑一件作品，先把貢獻和一個決定說清楚。",
+      "一頁放情境、分工、取捨、證據與結果。用公開交付物或試讀紀錄讓人查得到。",
+      "自主練習、團隊分工、未驗證結果直接標示。分享前在手機和未登入的視窗打開一次。"
+    ],
+    "faq": [
+      [
+        "沒有行銷工作經驗，可以放課堂作業或自主練習嗎？",
+        "可以。挑和目標工作有關的練習，標出情境與資料來源、自己完成的範圍、可查看的成品，以及有無上線或測試。"
+      ],
+      [
+        "作品集沒有點擊或營收數字怎麼寫？",
+        "可以寫已上線的頁面、實際交付、試讀紀錄或已知限制。若看不到成效資料，說明可以怎麼追蹤。"
+      ],
+      [
+        "行銷作品集做成 PDF 還是網站？",
+        "先依對方要求選。PDF 容易固定閱讀順序，網站適合查看影片、公開頁面和案例更新。送出前用手機和未登入的視窗確認文字、連結與權限。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "UC Davis Career Center｜作品集、工作樣本和貢獻說明（2026-12-27 查核）",
+        "url": "https://careercenter.ucdavis.edu/resumes-and-materials/portfolios"
+      },
+      {
+        "title": "University of Georgia Career Center｜職涯作品集與學生專案範例（2026-12-27 查核）",
+        "url": "https://career.uga.edu/portfolios"
+      },
+      {
+        "title": "公開案例｜福韻跨平台內容、頻道企劃與分工",
+        "url": "../../cases/content/"
+      },
+      {
+        "title": "案例裡的計畫怎麼寫｜行銷企劃書與 9 格模板",
+        "url": "../marketing-plan-nine-sections-template/"
+      },
+      {
+        "title": "做內容案例時可用的指標｜內容行銷成效",
+        "url": "../content-marketing-performance-four-levels/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "content"
+  },
+  {
     "slug": "advertising-metrics-ctr-cpc-cpa-roas",
     "title": "CTR、CPC、CPA、ROAS 是什麼？用兩組數字看懂廣告成效",
     "category": "SEO、網站與流量",
@@ -1696,6 +1783,7 @@ export const notes = [
     sources:[
       {title:'Australian Government business.gov.au：Develop your marketing plan（2026-11-02 查核）',url:'https://business.gov.au/planning/business-plans/develop-your-marketing-plan'},
       {title:'展開預算欄位｜小型試跑怎麼分配預算',url:'../marketing-budget-test-spend-review/'},
+      {title:'把自己的企劃整理成求職作品集',url:'../marketing-portfolio-one-page-case-template/'},
       {title:'American Marketing Association：Marketing Plan Template（2026-11-02 查核）',url:'https://www.ama.org/toolkits/marketing-plan-presentation/'},
       {title:'U.S. Small Business Administration：Marketing and sales（2026-11-02 查核）',url:'https://www.sba.gov/business-guide/manage-your-business/marketing-sales'},
       {title:'延伸閱讀：行銷策略怎麼做？',url:'../marketing-strategy-seven-steps/'},

@@ -1,5 +1,24 @@
 [
   {
+    "id": "marketing-portfolio-one-page-case-template",
+    "pillar": "AI 行銷與行銷職涯",
+    "title": "行銷作品集怎麼做？用一頁案例說清楚你做了什麼",
+    "angle": "用一頁五格和社區工作坊自主練習，說明個人貢獻、取捨與可核對的作品。",
+    "service": "brand-marketing",
+    "case": "content",
+    "status": "published",
+    "priority": "search-long-tail",
+    "published": "2026-12-27",
+    "slug": "marketing-portfolio-one-page-case-template",
+    "targetQueries": [
+      "行銷作品集",
+      "行銷作品集範例",
+      "行銷作品集怎麼做",
+      "行銷企劃作品集",
+      "無經驗行銷作品集"
+    ]
+  },
+  {
     "id": "advertising-metrics-ctr-cpc-cpa-roas",
     "pillar": "漏斗、數據與成效",
     "title": "CTR、CPC、CPA、ROAS 是什麼？用兩組數字看懂廣告成效",

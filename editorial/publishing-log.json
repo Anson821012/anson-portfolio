@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-27",
+    "topicId": "marketing-portfolio-one-page-case-template",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-portfolio-one-page-case-template/",
+    "title": "行銷作品集怎麼做？用一頁案例說清楚你做了什麼",
+    "publication": "pending_deployment",
+    "indexRequest": "not_attempted",
+    "indexRequestAttempts": 0,
+    "indexing": "not_checked",
+    "sources": [
+      "https://careercenter.ucdavis.edu/resumes-and-materials/portfolios",
+      "https://career.uga.edu/portfolios"
+    ],
+    "sourcesCheckedAt": "2026-12-27",
+    "aiAssisted": true,
+    "editorialNotes": "虛構社區修繕工作坊為自主練習。用公開福韻節目製作角色說明團隊署名邊界，未使用未公開成效。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-27",
+      "classification": "需求假設",
+      "period": "2026-09-24 至 2026-12-23",
+      "clicks": 14,
+      "ctr": 0.012,
+      "finding": "Search Console 確認既有網站三個月成效畫面；後續讀取逾時，未完整驗證作品集相關查詢量。台灣公開結果有作品集範例與做法。站內既有行銷企劃書、內容成效、公開案例與個人資料，無教讀者製作求職用行銷作品集的同意圖頁。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-27",
+      "found": "福韻官網 12/17 文章列蔡鈞佑為編輯，已在正式站首頁、growth 及 data/content.json。逐一查看 about、profile、cases/content 與站點地圖。節目 RSS 最新為本站已收錄的 EP09；公開搜尋找到同帳號既有 LinkedIn 貼文，未見可核實的新增作品角色。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news/postpartum-soup-with-home-meals",
+        "https://anchor.fm/s/110cac4c8/podcast/rss",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [],
+      "boundary": "研究中無法以作品或帳號確認的同名結果未採用。資料同步仍保留上次成功快照。"
+    }
+  },
+  {
     "date": "2026-12-25",
     "topicId": "advertising-metrics-ctr-cpc-cpa-roas",
     "url": "https://anson821012.github.io/anson-portfolio/notes/advertising-metrics-ctr-cpc-cpa-roas/",
