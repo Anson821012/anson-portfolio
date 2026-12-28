@@ -1,5 +1,24 @@
 [
   {
+    "id": "ai-marketing-first-reviewable-pilot",
+    "pillar": "AI 行銷與行銷職涯",
+    "title": "AI 行銷是什麼？從一個顧客問題開始試跑",
+    "angle": "用窗簾丈量問答區分資料、生成式草稿與人工確認，將準備和修稿也納入比較。",
+    "service": "ai-integration",
+    "case": "line-cs-pilot",
+    "status": "published",
+    "priority": "search-guide",
+    "published": "2026-12-28",
+    "slug": "ai-marketing-first-reviewable-pilot",
+    "targetQueries": [
+      "AI 行銷",
+      "AI 行銷是什麼",
+      "AI 行銷應用",
+      "中小企業 AI 行銷",
+      "AI 文案審核"
+    ]
+  },
+  {
     "id": "marketing-portfolio-one-page-case-template",
     "pillar": "AI 行銷與行銷職涯",
     "title": "行銷作品集怎麼做？用一頁案例說清楚你做了什麼",

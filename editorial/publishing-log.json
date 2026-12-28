@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-28",
+    "topicId": "ai-marketing-first-reviewable-pilot",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/ai-marketing-first-reviewable-pilot/",
+    "title": "AI 行銷是什麼？從一個顧客問題開始試跑",
+    "publication": "pending_deployment",
+    "indexRequest": "not_attempted",
+    "indexRequestAttempts": 0,
+    "indexing": "not_checked",
+    "sources": [
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+    ],
+    "sourcesCheckedAt": "2026-12-28",
+    "aiAssisted": true,
+    "editorialNotes": "窗簾店問答為假設演練。試跑用相同來源比較人工與 AI 輔助流程，未聲稱曾測得成效。福韻僅引用已公開的候選內容、審核分工。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-28",
+      "classification": "需求假設",
+      "finding": "繁中搜尋可見 AI 行銷定義和應用教學。已比對通用 AI 導入、內容規劃、草稿審核及 ChatGPT 廣告文章，新文聚焦行銷用途、單題試跑與整段工時。Chrome 暫不可用，當輪無可核實的查詢量。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-28",
+      "found": "核對福韻 6 個公開分類、27 篇文章。最新可核對署名仍為 12/17 編輯蔡鈞佑，已在首頁、growth 及公開同步資料。節目官方 RSS 最新仍為 EP09。比對 about、profile、cases/content、SEO 資料、Sitemap，並查看可查的本人 LinkedIn 公開搜尋結果。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news/postpartum-soup-with-home-meals",
+        "https://anchor.fm/s/110cac4c8/podcast/rss",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [],
+      "boundary": "沒有可確認且尚未收錄的新角色，不採用同名而無作品或帳號關聯者。"
+    }
+  },
+  {
     "date": "2026-12-27",
     "topicId": "marketing-portfolio-one-page-case-template",
     "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-portfolio-one-page-case-template/",
