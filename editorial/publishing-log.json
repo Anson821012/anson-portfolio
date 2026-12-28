@@ -4,10 +4,10 @@
     "topicId": "ai-marketing-first-reviewable-pilot",
     "url": "https://anson821012.github.io/anson-portfolio/notes/ai-marketing-first-reviewable-pilot/",
     "title": "AI 行銷是什麼？從一個顧客問題開始試跑",
-    "publication": "pending_deployment",
-    "indexRequest": "not_attempted",
-    "indexRequestAttempts": 0,
-    "indexing": "not_checked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed_at_inspection",
     "sources": [
       "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
       "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
@@ -18,7 +18,14 @@
     "searchDemandReview": {
       "checkedAt": "2026-12-28",
       "classification": "需求假設",
-      "finding": "繁中搜尋可見 AI 行銷定義和應用教學。已比對通用 AI 導入、內容規劃、草稿審核及 ChatGPT 廣告文章，新文聚焦行銷用途、單題試跑與整段工時。Chrome 暫不可用，當輪無可核實的查詢量。"
+      "finding": "繁中搜尋有 AI 行銷定義和應用教學。既有頁涵蓋通用 AI 導入、選題、草稿審核與 ChatGPT 廣告。本篇聚焦行銷用途、單題試跑和總工時。搜尋結果成效可見查詢中未出現 AI 行銷、AI 文案或 AI 轉型，分類為需求假設。",
+      "period": "2026-09-24 to 2026-12-23",
+      "searchType": "web",
+      "clicks": 14,
+      "impressions": 1130,
+      "ctr": 0.012,
+      "averagePosition": 21.1,
+      "visibleQueriesReviewed": 45
     },
     "publicInformationSync": {
       "checkedAt": "2026-12-28",
@@ -29,7 +36,58 @@
         "https://anson821012.github.io/anson-portfolio/data/content.json"
       ],
       "updatedPages": [],
-      "boundary": "沒有可確認且尚未收錄的新角色，不採用同名而無作品或帳號關聯者。"
+      "boundary": "沒有可確認且尚未收錄的新角色，不採用同名而無作品或帳號關聯者。",
+      "postDeploySourceStatus": {
+        "status": "error",
+        "last_attempt": "2026-12-28T08:08:48.386487+00:00",
+        "last_success": "2026-12-22T21:59:10.822635+00:00"
+      }
+    },
+    "publishedAt": "2026-12-28T15:28:47+08:00",
+    "liveVerifiedAt": "2026-12-28T21:06:19+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/ai-marketing-first-reviewable-pilot/",
+    "commit": "1953741193205e39ca117b8c247217e36c2d279f",
+    "indexRequestResultRecordedAt": "2026-12-28T21:06:19+08:00",
+    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪提出一次要求，Google 顯示「已要求建立索引」並加入優先檢索佇列。收錄尚待確認。",
+    "deployment": {
+      "status": "success",
+      "workflowRunId": 52248010134,
+      "headSha": "1953741193205e39ca117b8c247217e36c2d279f",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/52248010134",
+      "pagesDeployment": "success",
+      "workflowConclusion": "failure",
+      "workflowAttempt": 1,
+      "sourceRefresh": {
+        "content": "error",
+        "search": "ok",
+        "revenue": "ok"
+      }
+    },
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 101,
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-28T21:06:19+08:00",
+      "retryAttempts": 0,
+      "googleReportSubmissionDate": "2026-12-27",
+      "googleEvidence": "公開 XML 讀取成功，列出本篇。Search Console 12/27 已提交的同一項目仍顯示「無法擷取」及 0 個頁面。本輪未重送。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "正式頁 HTTP 200，核對 canonical、robots、SEO 摘要和標籤、三則 FAQ、首頁與筆記入口、三個相關閱讀回連以及公開 Sitemap。"
     }
   },
   {
@@ -40,7 +98,7 @@
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed_at_inspection",
+    "indexing": "indexed",
     "sources": [
       "https://careercenter.ucdavis.edu/resumes-and-materials/portfolios",
       "https://career.uga.edu/portfolios"
@@ -73,7 +131,7 @@
       }
     },
     "indexRequestResultRecordedAt": "2026-12-28T02:38:00+08:00",
-    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪一次要求後，畫面顯示「已要求建立索引」及已加入優先檢索佇列。實際收錄仍待確認。",
+    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪一次要求後，畫面顯示「已要求建立索引」及已加入優先檢索佇列。實際收錄仍待確認。 本輪以正式網址重新檢查，Search Console 顯示「網址在 Google 服務中」及「網頁已編入索引」。原索引申請保留 1 次，未再要求。",
     "publishedAt": "2026-12-27T23:02:31+08:00",
     "liveVerifiedAt": "2026-12-28T02:38:00+08:00",
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/marketing-portfolio-one-page-case-template/",
@@ -118,7 +176,8 @@
       "canonicalLive": true,
       "noindexAbsent": true,
       "pageChecks": "正式頁面及入口為 HTTP 200。Canonical、robots、可見全文、FAQ、發布與修改日期、首頁與筆記入口、行銷企劃書雙向連結和 Sitemap 均已核對。"
-    }
+    },
+    "indexingCheckedAt": "2026-12-28T21:06:19+08:00"
   },
   {
     "date": "2026-12-25",
@@ -128,7 +187,7 @@
     "publication": "published",
     "indexRequest": "accepted_priority_crawl_queue",
     "indexRequestAttempts": 1,
-    "indexing": "not_indexed_at_inspection",
+    "indexing": "indexed",
     "sources": [
       "https://support.google.com/google-ads/answer/9451527?hl=zh-TW_tw",
       "https://support.google.com/google-ads/answer/13278730?hl=zh-Hant",
@@ -173,7 +232,7 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/advertising-metrics-ctr-cpc-cpa-roas/",
     "commit": "8855fd9d111f66cc43218cc09c37554ae1b726c5",
     "indexRequestResultRecordedAt": "2026-12-28T02:38:00+08:00",
-    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪一次要求後，畫面顯示「已要求建立索引」及已加入優先檢索佇列。實際收錄仍待確認。",
+    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪一次要求後，畫面顯示「已要求建立索引」及已加入優先檢索佇列。實際收錄仍待確認。 本輪以正式網址重新檢查，Search Console 顯示「網址在 Google 服務中」及「網頁已編入索引」。原索引申請保留 1 次，未再要求。",
     "deployment": {
       "status": "success",
       "workflowRunId": 51806280563,
@@ -213,7 +272,8 @@
       "canonicalLive": true,
       "noindexAbsent": true,
       "pageChecks": "正式網址與首頁、筆記首頁及 XML 重新核對；發布時已核對 canonical、robots、可讀本文、三則 FAQ 及相關站內入口。"
-    }
+    },
+    "indexingCheckedAt": "2026-12-28T21:06:19+08:00"
   },
   {
     "date": "2026-12-16",
