@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-29",
+    "topicId": "brand-marketing-beginner-brand-promise",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/brand-marketing-beginner-brand-promise/",
+    "title": "品牌行銷是什麼？把一個選擇理由做到顧客記得",
+    "publication": "pending_deployment",
+    "indexRequest": "not_attempted",
+    "indexRequestAttempts": 0,
+    "indexing": "not_checked",
+    "sources": [
+      "https://www.ama.org/topics/brand-and-branding/",
+      "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/business-branding"
+    ],
+    "sourcesCheckedAt": "2026-12-29",
+    "aiAssisted": true,
+    "editorialNotes": "二手漫畫書店與試讀為假設。福韻公開案例只用以說明跨接點資訊銜接，不宣稱效果。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-29",
+      "classification": "需求假設",
+      "period": "2026-09-28 至 2026-12-27",
+      "searchType": "網頁",
+      "clicks": 13,
+      "impressions": 1150,
+      "ctr": 0.011,
+      "averagePosition": 21.2,
+      "visibleQueriesReviewed": 46,
+      "finding": "可見查詢包含品牌顧問合作流程、品牌故事與內容行銷，未出現品牌行銷。繁中公開搜尋可見入門、做法與範例，無驗證量。全站品牌定位、故事、形象及服務頁各有分工，尚無專講品牌行銷的入門與接點練習。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-29",
+      "found": "人工重讀福韻六個公開分類的 27 篇文章，確認 19 篇署名。最新為 12/17 編輯蔡鈞佑，該連結已在首頁與成長頁，也已收入公開同步資料。比對 about、profile、cases/content、既有 SEO 與 Sitemap。節目 RSS 最新仍是已收錄的 EP09。公開搜尋未發現其他可核對的新角色。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news/postpartum-soup-with-home-meals",
+        "https://anchor.fm/s/110cac4c8/podcast/rss",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [],
+      "boundary": "排除同名或無法用作品、帳號和明確署名歸屬的資料。"
+    }
+  },
+  {
     "date": "2026-12-28",
     "topicId": "ai-marketing-first-reviewable-pilot",
     "url": "https://anson821012.github.io/anson-portfolio/notes/ai-marketing-first-reviewable-pilot/",

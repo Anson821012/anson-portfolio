@@ -43,6 +43,96 @@ export const services = [
 
 export const notes = [
   {
+    "slug": "brand-marketing-beginner-brand-promise",
+    "title": "品牌行銷是什麼？把一個選擇理由做到顧客記得",
+    "category": "品牌行銷",
+    "published": "2026-12-29",
+    "modified": "2026-12-29",
+    "topicId": "brand-marketing-beginner-brand-promise",
+    "aiAssisted": true,
+    "description": "品牌行銷怎麼做？用二手書店的假設情境，練習定義顧客選擇理由、找出品牌證據，接到商品頁、社群和服務。",
+    "answer": "品牌行銷是讓一群顧客反覆看見、體會並記住選你的理由。先找一個會影響選擇、自己又做得到的差異，透過內容讓人認識，再用商品、服務和客服讓人核對。每個接點可以用不同方式說，做法要能對得上。",
+    "sections": [
+      [
+        "當顧客說得出你哪裡不一樣",
+        "假設同一套老漫畫，兩家二手書店都有。買家想選書況看得清楚的那家，免得到貨才發現封底黏了膠帶。店家若每次都拍出折角、書脊和有記號的書頁，顧客可能慢慢記得「那間店會先把書況說明白」。這句能被顧客說出口的話，值得當成品牌行銷的起點。",
+        "美國行銷協會把品牌行銷描述為在市場建立品牌，透過身分、價值和顧客認知形成差異。昆士蘭州政府的品牌指南也把顧客怎麼看你、實際接觸時有什麼體驗放在一起。小店想開始，可以先找一個顧客真正在意的選擇理由。"
+      ],
+      [
+        "定位、識別和促銷各自要解決什麼",
+        "品牌定位先決定你希望誰、在什麼情境下，因為什麼理由選你。品牌識別讓顧客認得出你，例如店名、配色和照片風格。品牌行銷把定位變成一次次能看懂、能確認的體驗。二手書店的配色能讓人認出是哪一家，書況照片讓他知道為什麼值得再點進來。",
+        "促銷可以和品牌行銷一起做。假設店家有套書活動，限時優惠能給讀者現在下單的理由。商品頁如果照樣拍出缺冊或折痕，讀者在折扣結束後，還記得這家店怎麼做事。"
+      ],
+      [
+        "用一款商品試一件能確認的差異",
+        "先寫下誰最在意這個差異。例子裡，可以從想補齊一套舊漫畫、買前會反覆問書況的讀者開始。把「認真挑書」改成能做的事，例如在套書商品頁標明冊數、缺冊、外觀痕跡，附實物照片。有膠帶就拍給對方看，讓讀者自己選。",
+        "接著挑三個接點。社群示範你拍哪些地方，商品頁放該套書的實際資料，客服收到問題時指出照片或補一張。三處各做一件事，顧客不用重問自己剛才看過的資訊。",
+        "最後找一位沒看過店家的人，請他看貼文和商品頁，再問兩句。你記得這家店做了什麼？你在哪裡看到這個做法？如果他只說「看起來很有質感」，回頭查書況欄是不是太後面，或者照片沒拍到他會注意的地方。"
+      ],
+      [
+        "衡量時，先留下顧客自己的說法",
+        "曝光可以看有沒有人看到。若想知道那個理由有沒有被理解，可以記下顧客用什麼詞描述你、看完後還問哪些重複問題，或回訪時有沒有提到同一個做法。把觀察日期與樣本數一起記。假設同時做了折扣，詢問增加還要一併檢視活動和流量來源。",
+        "福韻品牌互動問卷的公開案例，把作答、結果到諮詢接成一條路。這能拿來看接點如何延續上一段已提供的資訊。書店也可以確認商品頁說清楚的事，客服能否接著回答。"
+      ],
+      [
+        "Anson 會怎麼判斷",
+        "我會先挑一件團隊旺季也做得到的事。如果店裡一週只能替部分套書仔細拍照，就先做那一類，頁面把可核對的範圍寫明。等店員做得順、讀者看得懂，再想下一批要怎麼擴大。內容先說一個老闆願意長期維持的做法，下一次接觸才有機會讓顧客認出來。",
+        "如果把店名遮住，只留一張產品頁或一段客服回覆，你希望顧客從哪個細節認出你？"
+      ]
+    ],
+    "takeaways": [
+      "從顧客會拿來比較的一件事找選擇理由。",
+      "在社群、商品頁和回覆留下同一個可核對的做法。",
+      "用不提示答案的試讀，查顧客記住了什麼、證據在哪。"
+    ],
+    "faq": [
+      [
+        "品牌行銷和品牌定位有什麼不同？",
+        "定位先決定你希望哪一群人因什麼理由選你。品牌行銷再透過內容、商品和服務反覆把這個理由做給對方看。"
+      ],
+      [
+        "小店沒有廣告預算也能做品牌行銷嗎？",
+        "可以。先用商品資料、包裝、到店體驗或客服回覆做一個看得見的差異，並確定團隊能維持。"
+      ],
+      [
+        "怎麼檢查顧客有沒有記住品牌？",
+        "讓人看一個實際接點，請他用自己的話說出在意什麼、證據在哪。長期可觀察回訪、重複問題與詢問內容，再搭配期間和樣本數解讀。"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "American Marketing Association｜品牌、品牌行銷與差異（2026-12-29 查核）",
+        "url": "https://www.ama.org/topics/brand-and-branding/"
+      },
+      {
+        "title": "Business Queensland｜品牌認知、顧客經驗與一致性（2026-12-29 查核）",
+        "url": "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/business-branding"
+      },
+      {
+        "title": "延伸實作｜品牌定位的五個問題",
+        "url": "../brand-positioning-five-questions-positioning-statement/"
+      },
+      {
+        "title": "延伸實作｜從一件選擇寫品牌故事",
+        "url": "../brand-story-real-choice-proof/"
+      },
+      {
+        "title": "延伸實作｜從觸點盤點品牌形象",
+        "url": "../brand-image-beyond-logo-touchpoints/"
+      },
+      {
+        "title": "公開案例｜福韻品牌互動問卷與諮詢銜接",
+        "url": "../../cases/quiz/"
+      },
+      {
+        "title": "品牌行銷與內容整合服務",
+        "url": "../../services/brand-marketing/"
+      }
+    ],
+    "service": "brand-marketing",
+    "case": "quiz"
+  },
+  {
     "slug": "ai-marketing-first-reviewable-pilot",
     "title": "AI 行銷是什麼？從一個顧客問題開始試跑",
     "category": "AI 與行銷",
@@ -494,6 +584,10 @@ export const notes = [
       {
         "title": "品牌行銷與內容整合服務",
         "url": "../../services/brand-marketing/"
+      },
+      {
+        "title": "把品牌故事接到顧客經驗｜品牌行銷入門",
+        "url": "../brand-marketing-beginner-brand-promise/"
       }
     ],
     "service": "brand-marketing",
@@ -1430,7 +1524,11 @@ export const notes = [
       {title:'先讀：用 5 個欄位找出目標客群',url:'../target-audience-five-fields-not-everyone/'},
       {title:'延伸閱讀：Persona 人物誌怎麼寫',url:'../persona-six-fields-evidence-based-guide/'},
       {title:'延伸閱讀：STP 市場區隔、目標客群與定位',url:'../stp-segmentation-targeting-positioning-guide/'},
-      {title:'品牌內容與跨平台整合案例',url:'../../cases/content/'}
+      {title:'品牌內容與跨平台整合案例',url:'../../cases/content/'},
+      {
+        "title": "從定位接到行動｜品牌行銷入門",
+        "url": "../brand-marketing-beginner-brand-promise/"
+      }
     ],
     service:'brand-marketing',case:'content'
   },
@@ -2677,7 +2775,12 @@ export const notes = [
       ['需要一次重做整套顧客流程嗎？','不用。先走完一條高頻路徑，修正一個明確卡點，確認團隊做得到、顧客也更容易理解後，再延伸到其他服務與接點。']
     ],
     sources:[{title:'福韻品牌互動問卷：公開流程、製作動機與適用範圍（2026-10-16 查核）',url:'../../cases/quiz/'},
-      {title:'把顧客看得見的做法寫進品牌故事',url:'../brand-story-real-choice-proof/'}],
+      {title:'把顧客看得見的做法寫進品牌故事',url:'../brand-story-real-choice-proof/'},
+      {
+        "title": "接著練習｜把選擇理由放進品牌行銷",
+        "url": "../brand-marketing-beginner-brand-promise/"
+      }
+    ],
     service:'brand-marketing',case:'quiz'
   },
   {

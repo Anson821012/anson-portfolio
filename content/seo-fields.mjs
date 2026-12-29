@@ -3,6 +3,7 @@ export const identityName = '蔡鈞佑 Anson Tsai';
 export const identityDescription = '蔡鈞佑 Anson Tsai 是麻煩整理所的 AI 與品牌營運整合者，協助中小企業從品牌行銷、SOP、資料與工作流程出發，規劃適合日常使用的 AI 轉型與數位工具。';
 export const blogTitle = '蔡鈞佑 Anson Tsai 的 AI 轉型與品牌整理筆記';
 export const pageFields = {
+  "notes/brand-marketing-beginner-brand-promise/": {"seoTitle": "品牌行銷是什麼？品牌定位、區別與實作範例｜蔡鈞佑 Anson Tsai", "description": "品牌行銷怎麼做？用二手書店的假設情境，練習定義顧客選擇理由、找出品牌證據，接到商品頁、社群和服務。", "tags": ["品牌行銷", "品牌行銷是什麼", "品牌行銷怎麼做", "品牌行銷策略", "品牌行銷範例"]},
   "notes/ai-marketing-first-reviewable-pilot/": {"seoTitle": "AI 行銷是什麼？中小企業應用與小型試跑範例｜蔡鈞佑 Anson Tsai", "description": "AI 行銷能協助整理顧客問題、起草內容和回顧結果。用窗簾店的假設情境練習備資料、人工核對，並比較整段工時與錯誤。", "tags": ["AI 行銷", "AI 行銷是什麼", "AI 行銷應用", "中小企業 AI 行銷", "AI 文案審核"]},
   "notes/marketing-portfolio-one-page-case-template/": {"seoTitle": "行銷作品集怎麼做？一頁案例模板與轉職範例｜蔡鈞佑 Anson Tsai", "description": "行銷作品集怎麼寫？用一頁案例模板整理情境、分工、決定、作品證據與結果，附轉職練習、無成效數字的寫法與公開案例。", "tags": ["行銷作品集", "行銷作品集範例", "行銷作品集怎麼做", "行銷企劃作品集", "無經驗行銷作品集"]},
   "notes/advertising-metrics-ctr-cpc-cpa-roas/": {"seoTitle": "CTR、CPC、CPA、ROAS 是什麼？廣告指標公式與範例｜蔡鈞佑 Anson Tsai", "description": "用兩組假設廣告算出 CTR、CPC、CPA 與 ROAS，看看點擊便宜時為什麼訂單仍可能更貴。附公式、轉換口徑與報表核對順序。", "tags": ["CTR", "CPC", "CPA", "ROAS", "廣告成效", "廣告指標"]},
