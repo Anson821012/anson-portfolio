@@ -4,10 +4,10 @@
     "topicId": "brand-marketing-beginner-brand-promise",
     "url": "https://anson821012.github.io/anson-portfolio/notes/brand-marketing-beginner-brand-promise/",
     "title": "品牌行銷是什麼？把一個選擇理由做到顧客記得",
-    "publication": "pending_deployment",
-    "indexRequest": "not_attempted",
-    "indexRequestAttempts": 0,
-    "indexing": "not_checked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed_at_inspection",
     "sources": [
       "https://www.ama.org/topics/brand-and-branding/",
       "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/business-branding"
@@ -36,7 +36,58 @@
         "https://anson821012.github.io/anson-portfolio/data/content.json"
       ],
       "updatedPages": [],
-      "boundary": "排除同名或無法用作品、帳號和明確署名歸屬的資料。"
+      "boundary": "排除同名或無法用作品、帳號和明確署名歸屬的資料。",
+      "postDeploySourceStatus": {
+        "status": "error",
+        "last_attempt": "2026-12-29T02:07:38.629885+00:00",
+        "last_success": "2026-12-22T21:59:10.822635+00:00"
+      }
+    },
+    "publishedAt": "2026-12-29T10:08:29+08:00",
+    "liveVerifiedAt": "2026-12-29T10:10:46+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/brand-marketing-beginner-brand-promise/",
+    "commit": "ef7c2622a25f5eb6afcf8472deb481fdbcb2f806",
+    "indexRequestResultRecordedAt": "2026-12-29T10:10:46+08:00",
+    "indexingEvidence": "Search Console 檢查正式網址，初查顯示未編入索引。提出一次要求後，Google 顯示「已要求建立索引」及加入優先檢索佇列。收錄尚待確認。",
+    "deployment": {
+      "status": "success",
+      "workflowRunId": 52430558567,
+      "headSha": "ef7c2622a25f5eb6afcf8472deb481fdbcb2f806",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/52430558567",
+      "pagesDeployment": "success",
+      "workflowConclusion": "failure",
+      "workflowAttempt": 1,
+      "sourceRefresh": {
+        "content": "error",
+        "search": "ok",
+        "revenue": "ok"
+      }
+    },
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 102,
+      "googleStatus": "could_not_fetch",
+      "googleCheckedAt": "2026-12-29T10:10:46+08:00",
+      "retryAttempts": 0,
+      "googleReportSubmissionDate": "2026-12-27",
+      "googleEvidence": "Google 明細的 Sitemap 完整路徑與正式 XML 一致，顯示 12/27 上次讀取、0 筆及「無法讀取 Sitemap」。公開 XML 可讀並包含本篇，沒有重複提交。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "驗證正式頁 200、canonical、robots、摘要與標籤、三則 FAQ、首頁與筆記入口、三級相關閱讀回連、公開 Sitemap。"
     }
   },
   {
@@ -88,7 +139,7 @@
     "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/ai-marketing-first-reviewable-pilot/",
     "commit": "1953741193205e39ca117b8c247217e36c2d279f",
     "indexRequestResultRecordedAt": "2026-12-28T21:06:19+08:00",
-    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪提出一次要求，Google 顯示「已要求建立索引」並加入優先檢索佇列。收錄尚待確認。",
+    "indexingEvidence": "Search Console 初查顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。本輪提出一次要求，Google 顯示「已要求建立索引」並加入優先檢索佇列。收錄尚待確認。 本輪重查正式網址，仍顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。已受理的索引申請未重新提交。",
     "deployment": {
       "status": "success",
       "workflowRunId": 52248010134,
@@ -128,7 +179,8 @@
       "canonicalLive": true,
       "noindexAbsent": true,
       "pageChecks": "正式頁 HTTP 200，核對 canonical、robots、SEO 摘要和標籤、三則 FAQ、首頁與筆記入口、三個相關閱讀回連以及公開 Sitemap。"
-    }
+    },
+    "indexingCheckedAt": "2026-12-29T10:10:46+08:00"
   },
   {
     "date": "2026-12-27",
