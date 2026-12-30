@@ -1,5 +1,24 @@
 [
   {
+    "id": "marketing-kpi-goal-decision-template",
+    "pillar": "漏斗、數據與成效",
+    "title": "行銷 KPI 怎麼訂？先寫下這個數字會讓你改什麼",
+    "angle": "用共享會議室範例設有效詢問、基準與承接檢查，事前寫下何時修改做法。",
+    "service": "brand-marketing",
+    "case": "content",
+    "status": "published",
+    "priority": "search-long-tail",
+    "published": "2026-12-30",
+    "slug": "marketing-kpi-goal-decision-template",
+    "targetQueries": [
+      "行銷 KPI",
+      "行銷 KPI 怎麼訂",
+      "行銷 KPI 範例",
+      "行銷成效指標",
+      "行銷目標設定"
+    ]
+  },
+  {
     "id": "brand-marketing-beginner-brand-promise",
     "pillar": "品牌與目標客群",
     "title": "品牌行銷是什麼？把一個選擇理由做到顧客記得",

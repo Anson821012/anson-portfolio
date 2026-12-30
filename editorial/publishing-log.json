@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-30",
+    "topicId": "marketing-kpi-goal-decision-template",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-kpi-goal-decision-template/",
+    "title": "行銷 KPI 怎麼訂？先寫下這個數字會讓你改什麼",
+    "publication": "pending_deployment",
+    "indexRequest": "not_attempted",
+    "indexRequestAttempts": 0,
+    "indexing": "not_checked",
+    "sources": [
+      "https://www.business.qld.gov.au/running-business/marketing-sales/marketing/strategy-planning/writing-strategy-plan",
+      "https://business.gov.au/planning/business-plans/develop-your-marketing-plan"
+    ],
+    "sourcesCheckedAt": "2026-12-30",
+    "aiAssisted": true,
+    "editorialNotes": "會議室詢問與容量為假設練習，設一個主指標及一個回覆承接檢查，用門檻引導決定；福韻案例只參考公開交付與分工。",
+    "searchDemandReview": {
+      "checkedAt": "2026-12-30",
+      "classification": "需求假設",
+      "period": "2026-09-29 至 2026-12-28",
+      "searchType": "網頁",
+      "clicks": 13,
+      "impressions": 1150,
+      "ctr": 0.011,
+      "averagePosition": 21.2,
+      "visibleQueriesReviewed": 46,
+      "finding": "可見查詢有活動成效與輔助轉換，未出現 KPI 或行銷指標。繁中公開搜尋可見 KPI 的選擇、設定和範例；無月均搜尋量。既有企劃書有衡量欄位，內容、活動與廣告各有指標篇，新文處理跨渠道時的主 KPI、比較基準及事前決策。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2026-12-30",
+      "found": "檢視福韻六個公開分類、27 篇文章，核對 19 則署名。最近一筆仍是 12/17 編輯蔡鈞佑，已在首頁、成長頁與公開快照。已比對 about、profile、cases/content、SEO 資料及公開 Sitemap；官網連出的官方節目仍以 EP09 為最新可核對條目。YouTube、LinkedIn 及公開搜尋沒有發現尚未收錄且可歸屬的角色。",
+      "sources": [
+        "https://www.fuyunlovemommy.com/blogs/news/postpartum-soup-with-home-meals",
+        "https://anchor.fm/s/110cac4c8/podcast/rss",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [],
+      "boundary": "同名或角色證據不足者排除，沒有推定個人成效。"
+    }
+  },
+  {
     "date": "2026-12-29",
     "topicId": "brand-marketing-beginner-brand-promise",
     "url": "https://anson821012.github.io/anson-portfolio/notes/brand-marketing-beginner-brand-promise/",
