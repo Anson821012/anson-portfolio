@@ -1,5 +1,53 @@
 [
   {
+    "date": "2027-01-02",
+    "topicId": "marketing-interview-three-practice-questions",
+    "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-interview-three-practice-questions/",
+    "title": "行銷面試怎麼準備？用 3 種題目練習說出你的判斷",
+    "publication": "pending_deployment",
+    "indexRequest": "not_attempted",
+    "indexRequestAttempts": 0,
+    "indexing": "not_checked",
+    "sources": [
+      "https://careers.usc.edu/channels/prepare-for-an-interview/",
+      "https://career.utdallas.edu/career-resource-library/interviews/"
+    ],
+    "sourcesCheckedAt": "2027-01-02",
+    "aiAssisted": true,
+    "editorialNotes": "本篇聚焦行銷面談的口頭回答、追問與現場假設。文具店活動情境與 120／20／4 為假設練習。實績僅引用已公開的分工，保留結果查核範圍。",
+    "searchDemandReview": {
+      "checkedAt": "2027-01-02",
+      "classification": "需求假設",
+      "period": "2026-10-01 至 2026-12-31",
+      "searchType": "網頁",
+      "clicks": 13,
+      "impressions": 1170,
+      "ctr": 0.011,
+      "averagePosition": 21.2,
+      "visibleQueriesReviewed": 47,
+      "finding": "作品網站 Search Console 的可見查詢未見面試、作品集或求職。台灣繁中公開搜尋可見行銷面試題與案例演練內容，沒有月均搜尋量資料。既有作品集頁解決作品呈現，新文處理面談的回答、追問與即席案例，兩頁已互連。"
+    },
+    "publicInformationSync": {
+      "checkedAt": "2027-01-02",
+      "found": "核對福韻六個公開分類、27 篇文章及 19 則署名。福韻最新可核對官網署名仍為 2026/12/17 編輯蔡鈞佑，公開快照已收錄。官方節目 RSS 與 Apple Podcasts 公開資料均列出 2027/01/01 22:04 台北時間公開的 EP10。作品網站未曾收錄這集署名。",
+      "sources": [
+        "https://anchor.fm/s/110cac4c8/podcast/rss",
+        "https://open.spotify.com/episode/6PZgeduW9WikjeOmGpvXsr",
+        "https://podcasts.apple.com/tw/podcast/id1889491730?i=1000810441377",
+        "https://www.fuyunlovemommy.com/blogs/news/postpartum-soup-with-home-meals",
+        "https://anson821012.github.io/anson-portfolio/data/content.json"
+      ],
+      "updatedPages": [
+        "/",
+        "/about/",
+        "/growth/",
+        "/profile/",
+        "/cases/content/"
+      ],
+      "boundary": "EP10 頻道企劃為蔡鈞佑 Anson Tsai，品牌行銷規劃與徐彥戎 Ray Hsu 共同署名。攝影、剪輯、錄音及音訊剪輯另署 Y.T.Lin Studio。未從同名、沒有節目關聯的醫療資訊、未提供分工的頁面或節目上架推定其他角色與成效。"
+    }
+  },
+  {
     "date": "2026-12-30",
     "topicId": "marketing-kpi-goal-decision-template",
     "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-kpi-goal-decision-template/",

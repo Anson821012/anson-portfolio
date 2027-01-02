@@ -3,6 +3,7 @@ export const identityName = '蔡鈞佑 Anson Tsai';
 export const identityDescription = '蔡鈞佑 Anson Tsai 是麻煩整理所的 AI 與品牌營運整合者，協助中小企業從品牌行銷、SOP、資料與工作流程出發，規劃適合日常使用的 AI 轉型與數位工具。';
 export const blogTitle = '蔡鈞佑 Anson Tsai 的 AI 轉型與品牌整理筆記';
 export const pageFields = {
+  "notes/marketing-interview-three-practice-questions/": {"seoTitle": "行銷面試怎麼準備？行銷企劃 3 類面試題與回答範例｜蔡鈞佑 Anson Tsai", "description": "面試行銷企劃前，練三類問題：案例取捨、成效不如預期、臨場企劃。用文具店活動的假設範例練回答，也能在沒有完整數字時說清楚證據。", "tags": ["行銷面試", "行銷面試問題", "行銷企劃面試", "行銷面試回答範例", "STAR 面試"]},
   "notes/marketing-kpi-goal-decision-template/": {"seoTitle": "行銷 KPI 怎麼訂？目標、指標範本與小店範例｜蔡鈞佑 Anson Tsai", "description": "用共享會議室的假設情境，從行銷目標選一個 KPI，定義有效詢問、比較基準、門檻和負責人，附可照填的範本。", "tags": ["行銷 KPI", "行銷 KPI 怎麼訂", "行銷 KPI 範例", "行銷成效指標", "行銷目標設定"]},
   "notes/brand-marketing-beginner-brand-promise/": {"seoTitle": "品牌行銷是什麼？品牌定位、區別與實作範例｜蔡鈞佑 Anson Tsai", "description": "品牌行銷怎麼做？用二手書店的假設情境，練習定義顧客選擇理由、找出品牌證據，接到商品頁、社群和服務。", "tags": ["品牌行銷", "品牌行銷是什麼", "品牌行銷怎麼做", "品牌行銷策略", "品牌行銷範例"]},
   "notes/ai-marketing-first-reviewable-pilot/": {"seoTitle": "AI 行銷是什麼？中小企業應用與小型試跑範例｜蔡鈞佑 Anson Tsai", "description": "AI 行銷能協助整理顧客問題、起草內容和回顧結果。用窗簾店的假設情境練習備資料、人工核對，並比較整段工時與錯誤。", "tags": ["AI 行銷", "AI 行銷是什麼", "AI 行銷應用", "中小企業 AI 行銷", "AI 文案審核"]},
@@ -93,7 +94,7 @@ export const pageFields = {
   'cases/tasks/': {tags:['待辦管理','工作追蹤','操作工具','流程整理']},
   'cases/life/': {tags:['生活紀錄','個人網站','情感設計','使用者體驗']},
   'cases/quiz/': {tags:['互動問卷','品牌體驗','顧客溝通','內容設計']},
-  'cases/content/': {description:'蔡鈞佑 Anson Tsai 的福韻官網編輯署名、聖誕活動手記與《女人不簡單》頻道企劃公開參與資料，附來源與角色範圍。',tags:['內容行銷','YouTube 企劃','活動內容編輯','福韻']},
+  'cases/content/': {description:'蔡鈞佑 Anson Tsai 的福韻官網編輯署名、聖誕活動手記與《女人不簡單》EP10 頻道企劃、共同品牌行銷規劃公開署名，附來源與角色範圍。',tags:['內容行銷','YouTube 企劃','活動內容編輯','福韻']},
   'cases/nutrition-care/': {seoTitle:'福韻每日飲食照護：AI 草稿與人工覆核案例｜蔡鈞佑 Anson Tsai', description:'蔡鈞佑 Anson Tsai 如何把顧客記餐、AI 候選草稿、資料告知與人工發布整理成可覆核的每日飲食照護流程。', tags:['每日飲食照護','AI 人工覆核','顧客體驗','資料告知']},
   'cases/team-intranet/': {seoTitle:'福韻團隊內網：員工入口、SOP 與權限設計｜蔡鈞佑 Anson Tsai', description:'從公告、新人導引、SOP、表單到角色權限，了解蔡鈞佑 Anson Tsai 如何整理福韻團隊內網與交接流程。', tags:['員工內網','公司 SOP','新人交接','權限設計']},
   'cases/line-cs-pilot/': {seoTitle:'福韻 LINE 客服知識審核台：人工核實再收錄｜蔡鈞佑 Anson Tsai', description:'把待確認問題、品牌核實答案與核准收錄分開，讓 AI 建議不會直接變成正式客服知識。', tags:['LINE 客服','客服知識庫','AI 人工審核','流程設計']},
@@ -104,7 +105,7 @@ export const pageFields = {
   'notes/sop-handover/': {seoTitle:'SOP 寫好了，新人為什麼還是一直問？｜蔡鈞佑 Anson Tsai', description:'蔡鈞佑 Anson Tsai 以福韻薪資排班的資料設計，說明公司 SOP 需要補上哪些入口、判斷、例外及更新責任，讓中小企業數位轉型從可交接的流程開始。', tags:['公司 SOP','新人交接','中小企業數位轉型','流程改善']},
   'notes/daily-menu-system/': {seoTitle:'每日菜單為什麼需要前後台整合？｜蔡鈞佑 Anson Tsai', description:'蔡鈞佑 Anson Tsai 拆解福韻每日菜單的前後台設計：如何兼顧同事更新、顧客查閱及 PNG、Excel 輸出，讓同一份資料支援不同服務情境。', tags:['前後台整合','每日菜單','資料整合','數位工具設計']},
   'about/': {seoTitle:'蔡鈞佑 Anson Tsai 是誰？中小企業 AI 與品牌營運整合者', description:'認識蔡鈞佑 Anson Tsai 的品牌行銷、營運流程與 AI 整合方法，並查看福韻官網署名、公開公司資料與代表作品。', tags:['蔡鈞佑','Anson Tsai','中小企業 AI 轉型','品牌營運整合']},
-  'growth/': {seoTitle:'福韻品牌整合成果與公開署名｜蔡鈞佑 Anson Tsai', description:'查看福韻已核對的累計合約業績、Google 搜尋成效與蔡鈞佑最新官網編輯署名，附資料日期、統計口徑及團隊共同參與說明。', tags:['品牌成長','Google 搜尋成效','內容行銷','福韻']}
+  'growth/': {seoTitle:'福韻品牌整合成果與公開署名｜蔡鈞佑 Anson Tsai', description:'查看福韻已核對的累計合約業績、Google 搜尋成效與蔡鈞佑的官網編輯與節目企劃署名，附資料日期、統計口徑及團隊共同參與說明。', tags:['品牌成長','Google 搜尋成效','內容行銷','福韻']}
 };
 
 export function fieldsFor(page) {
