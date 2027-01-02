@@ -4,10 +4,10 @@
     "topicId": "marketing-interview-three-practice-questions",
     "url": "https://anson821012.github.io/anson-portfolio/notes/marketing-interview-three-practice-questions/",
     "title": "行銷面試怎麼準備？用 3 種題目練習說出你的判斷",
-    "publication": "pending_deployment",
-    "indexRequest": "not_attempted",
-    "indexRequestAttempts": 0,
-    "indexing": "not_checked",
+    "publication": "published",
+    "indexRequest": "accepted_priority_crawl_queue",
+    "indexRequestAttempts": 1,
+    "indexing": "not_indexed_at_inspection",
     "sources": [
       "https://careers.usc.edu/channels/prepare-for-an-interview/",
       "https://career.utdallas.edu/career-resource-library/interviews/"
@@ -44,8 +44,62 @@
         "/profile/",
         "/cases/content/"
       ],
-      "boundary": "EP10 頻道企劃為蔡鈞佑 Anson Tsai，品牌行銷規劃與徐彥戎 Ray Hsu 共同署名。攝影、剪輯、錄音及音訊剪輯另署 Y.T.Lin Studio。未從同名、沒有節目關聯的醫療資訊、未提供分工的頁面或節目上架推定其他角色與成效。"
-    }
+      "boundary": "EP10 頻道企劃為蔡鈞佑 Anson Tsai，品牌行銷規劃與徐彥戎 Ray Hsu 共同署名。攝影、剪輯、錄音及音訊剪輯另署 Y.T.Lin Studio。未從同名、沒有節目關聯的醫療資訊、未提供分工的頁面或節目上架推定其他角色與成效。",
+      "postDeploySourceStatus": {
+        "status": "error",
+        "last_attempt": "2027-01-02T02:57:41.507621+00:00",
+        "last_success": "2026-12-22T21:59:10.822635+00:00"
+      }
+    },
+    "publishedAt": "2027-01-02T10:58:39+08:00",
+    "liveVerifiedAt": "2027-01-02T13:09:41+08:00",
+    "liveUrl": "https://anson821012.github.io/anson-portfolio/notes/marketing-interview-three-practice-questions/",
+    "commit": "3bb609aa3d7e3002324888267695668a154e56af",
+    "deployment": {
+      "status": "success",
+      "workflowRunId": 53238870502,
+      "headSha": "3bb609aa3d7e3002324888267695668a154e56af",
+      "url": "https://github.com/Anson821012/anson-portfolio/actions/runs/53238870502",
+      "pagesDeployment": "success",
+      "workflowConclusion": "failure",
+      "workflowAttempt": 1,
+      "sourceRefresh": {
+        "content": "error",
+        "search": "ok",
+        "revenue": "ok"
+      }
+    },
+    "indexRequestStartedAt": "2027-01-02T13:09:41+08:00",
+    "indexingEvidence": "Search Console 初查正式網址顯示「網址不在 Google 服務中」及「Google 無法辨識的網址」。 提出一次要求，Google 顯示「已要求建立索引」及「已將網址加入優先檢索佇列」。收錄待確認。",
+    "sitemap": {
+      "publicUrl": "https://anson821012.github.io/anson-portfolio/sitemap.xml",
+      "publicStatus": 200,
+      "xmlValid": true,
+      "containsArticle": true,
+      "urlCount": 104,
+      "googleStatus": "could_not_fetch",
+      "retryAttempts": 0,
+      "googleCheckedAt": "2027-01-02T13:36:34+08:00",
+      "googleReportSubmissionDate": "2026-12-27",
+      "googleEvidence": "公開 Sitemap 為有效 XML，列出新文章。Search Console 12/27 的同一筆仍顯示「無法擷取」。本輪無重送。"
+    },
+    "validation": {
+      "pythonTests": "19 passed",
+      "nodeTests": "29 passed",
+      "build": "passed",
+      "syntax": "passed",
+      "gitDiff": "passed",
+      "articleLive": true,
+      "liveHTTP": 200,
+      "homeEntryLive": true,
+      "notesEntryLive": true,
+      "canonicalLive": true,
+      "noindexAbsent": true,
+      "pageChecks": "正式文章 HTML、可見 FAQ 與內部連結已核對。首頁、關於頁、成長紀錄、招募摘要與內容案例均可查到 EP10 署名，公開 Sitemap 可讀且包含新文。"
+    },
+    "indexRequestResultRecordedAt": "2027-01-02T13:36:34+08:00",
+    "indexingCheckedAt": "2027-01-02T13:36:34+08:00"
+
   },
   {
     "date": "2026-12-30",
